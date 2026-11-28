@@ -1,19 +1,19 @@
 export const initialBriefData = {
-  "fecha": "2026-11-27",
+  "fecha": "2026-11-28",
   "usuario": "Franco",
   "subtitulo": "Brief diario · rehabilita.me",
-  "ciclo": "Día 1 · Turno Largo",
-  "ciclo_detalle": "UPC / Hospital 08:00–20:00",
+  "ciclo": "Día 2 · Turno Noche",
+  "ciclo_detalle": "Ingreso 20:00 – Guardia nocturna",
   "versiculo": {
-    "id": "verse-6",
-    "texto": "Clama a mí, y yo te responderé, y te enseñaré cosas grandes y ocultas que tú no conoces.",
-    "referencia": "Jeremías 33:3",
-    "reflexion": "En turno largo de UPC: templanza en situaciones de alta complejidad y serenidad para acompañar a cada paciente crítico y su familia."
+    "id": "verse-7",
+    "texto": "Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones y vuestros pensamientos.",
+    "referencia": "Filipenses 4:7",
+    "reflexion": "En guardia nocturna: lucidez, paciencia y protección durante las horas de mayor demanda y vigilancia."
   },
   "agenda": [
     {
-      "id": "agenda-20261127-1-clinica",
-      "hora": "08:00 – 20:00",
+      "id": "agenda-20261128-1-clinica",
+      "hora": "20:00 – 08:00",
       "tipo": "clinica",
       "lugar": "",
       "titulo": "Atención clínica"
@@ -21,79 +21,79 @@ export const initialBriefData = {
   ],
   "ideas": [
     {
-      "hook": "¿Sabías que la vejiga hiperactiva y la electroterapia avanzada se conectan a través de la neuromodulación?",
-      "idea": "Slide 1: Título llamativo sobre vejiga hiperactiva. Slide 2: Explicación de la estimulación tibial. Slide 3: Comparativa entre TENS y corrientes diadinámicas según estudio de Tedla et al. (2026). Slide 4: Aplicación en fisioterapia. Slide 5: Beneficios clínicos. Slide 6: Comenta 'INFO' para más detalles.",
+      "hook": "¿Sabías que la movilización temprana en la UCI salva vidas y previene el daño muscular?",
+      "idea": "Carrusel de 5 láminas explicando las nuevas guías ASSOBBRAFIR 2026 para pacientes críticos. Cierra invitando a fisioterapeutas intensivos a actualizar sus protocolos clínicos.",
       "formato": "Carrusel 6 slides",
-      "base": "Paper PMID 42993769",
+      "base": "ASSOBRAFIR clinical practice guidelines in intensive care physical therapy",
       "id": "idea-1"
     },
     {
-      "hook": "¿Te duele la mandíbula y sientes que la palpación es insoportable en ciertas zonas específicas?",
-      "idea": "Video corto donde explico cómo el estudio de Oyarzo et al. (2026) demuestra que la sensibilidad a la presión en la ATM no es igual en todo el músculo. Muestro cómo realizo una evaluación algométrica precisa en la consulta. CTA: Agenda tu evaluación de ATM con nosotros.",
+      "hook": "¿Te duele la mandíbula al masticar o bostezar? Podría ser tu umbral de dolor facial.",
+      "idea": "Reel mostrando cómo se evalúa la sensibilidad de los músculos maseteros con un algómetro, basándose en el estudio de umbrales de dolor facial en adultos. CTA: Comenta 'ATM' si sufres de bruxismo.",
       "formato": "Reel 30 s",
-      "base": "Paper PMID 42925012",
+      "base": "Facial pressure pain thresholds in healthy Chinese adults",
       "id": "idea-2"
     },
     {
-      "hook": "¿Sufres de reflujo y los medicamentos no bastan? Tu diafragma podría ser la clave.",
-      "idea": "Slide 1: ¿Reflujo y respiración conectados? Slide 2: La ciencia detrás del esfínter esofágico y el pilar diafragmático. Slide 3: Evidencia de Semwal et al. (2026). Slide 4: Cómo el entrenamiento diafragmático reduce los síntomas. Slide 5: Ejemplo práctico de respiración. Slide 6: Guarda este post y compártelo con quien lo necesite.",
+      "hook": "¿Traqueostomía prolongada? Mover los brazos puede mejorar tu respiración.",
+      "idea": "Carrusel explicando el estudio sobre entrenamiento de extremidades superiores en pacientes con traqueostomía. Muestra 2 ejercicios seguros para hacer en cama. CTA: Guarda este post para tu próximo turno.",
       "formato": "Carrusel 6 slides",
-      "base": "Paper PMID 42735091",
+      "base": "Evaluating the impact of upper limb training on respiratory function in long-term tracheostomy patients",
       "id": "idea-3"
     },
     {
-      "hook": "¿Respirar por una sola fosa nasal puede reducir el dolor después de un golpe en el tórax?",
-      "idea": "Video demostrativo en paciente crítico o simulado con trauma torácico, explicando la propuesta de Petrosyan & Ter-Margaryan (2027) sobre inspiración unilateral y modulación del dolor. CTA: Sígueme para más evidencia en kinesiología respiratoria.",
+      "hook": "¿Respirar por una sola fosa nasal puede calmar el dolor después de un golpe en el tórax?",
+      "idea": "Reel explicativo demostrando la técnica de inspiración unilateral inspirada en recientes ensayos clínicos de trauma torácico. CTA: Sígueme para más tips de kinesiología respiratoria avanzada.",
       "formato": "Reel 30 s",
-      "base": "Paper PMID 43026175",
+      "base": "Methodological and Clinical Considerations in a Trial of One Nostril Inspiration for Pain Management",
       "id": "idea-4"
     }
   ],
   "papers": [
     {
-      "titulo": "Eficacia de las corrientes diadinámicas versus TENS en la estimulación tibial transcutánea",
-      "titulo_original": "Efficacy of diadynamic currents versus transcutaneous electrical nerve stimulation for transcutaneous tibial nerve stimulation in subjects with overactive bladder syndrome: A double-blind randomized controlled trial",
-      "resumen": "Este ensayo clínico aleatorizado doble ciego compara corrientes diadinámicas y TENS para el tratamiento de la vejiga hiperactiva. Sus resultados aportan evidencia sobre el uso de electroterapia avanzada en la modulación del sistema nervioso autónomo.",
-      "objetivo": "Comparar la eficacia de las corrientes diadinámicas versus TENS en la estimulación del nervio tibial en pacientes con vejiga hiperactiva.",
-      "metodologia": "Ensayo clínico aleatorizado doble ciego en sujetos adultos diagnosticados con síndrome de vejiga hiperactiva.",
-      "hallazgos": "Se identificaron diferencias significativas en la respuesta clínica entre las modalidades de estimulación eléctrica evaluadas.",
-      "aplicacion": "Podemos integrar conceptos de neuromodulación eléctrica periférica en pacientes críticos o con disfunción autonómica compleja en nuestra práctica.",
-      "revista": "PLoS One",
-      "doi": "https://doi.org/10.1371/journal.pone.0362118",
+      "titulo": "Guías clínicas de la ASSOBBRAFIR: Estrategias de rehabilitación en adultos críticamente enfermos",
+      "titulo_original": "ASSOBRAFIR clinical practice guidelines in intensive care physical therapy: Rehabilitation strategies in critically ill adults",
+      "resumen": "Estas guías actualizan las recomendaciones basadas en evidencia para la movilización temprana y la rehabilitación respiratoria en pacientes adultos en unidades de cuidados intensivos. Su implementación busca reducir la estancia hospitalaria y prevenir las secuelas neuromusculares asociadas a la ventilación mecánica prolongada.",
+      "objetivo": "Establecer pautas clínicas estandarizadas para la intervención kinésica en pacientes adultos críticamente enfermos.",
+      "metodologia": "Guía de práctica clínica basada en la revisión sistemática de la literatura y consenso de expertos en fisioterapia intensiva.",
+      "hallazgos": "Se destaca la importancia de integrar la movilización precoz con el entrenamiento muscular respiratorio para mejorar los desenlaces funcionales.",
+      "aplicacion": "Utiliza estas recomendaciones internacionales para protocolizar la movilización temprana y el manejo respiratorio en pacientes críticos en Chile.",
+      "revista": "Braz J Phys Ther",
+      "doi": "https://doi.org/10.1016/j.bjpt.2026.101635",
       "id": "paper-1"
     },
     {
-      "titulo": "Evaluación de las variaciones en la sensibilidad a la presión en músculos mandibulares dolorosos crónicos",
-      "titulo_original": "Assessment of Variations of Pressure Sensitivity Within and Between Chronic Painful Jaw Muscles-A Case-Control Clinical Study",
-      "resumen": "Este estudio clínico de casos y controles analiza el comportamiento de los umbrales de dolor a la presión en la musculatura masticatoria con dolor crónico. Los datos demuestran la alta variabilidad espacial de la hiperalgesia en pacientes con disfunción temporomandibular (ATM).",
-      "objetivo": "Evaluar las variaciones de sensibilidad a la presión dentro y entre los músculos mandibulares dolorosos crónicos.",
-      "metodologia": "Estudio clínico de casos y controles enfocado en la medición algométrica de la musculatura masticatoria en pacientes con dolor crónico de ATM.",
-      "hallazgos": "Se registraron mapas específicos de variabilidad en la sensibilidad a la presión intramuscular en la población con patología temporomandibular.",
-      "aplicacion": "En la clínica kinésica de ATM, debemos realizar una palpación algométrica sectorial precisa debido a la heterogeneidad espacial del dolor muscular.",
-      "revista": "Eur J Pain",
-      "doi": "https://doi.org/10.1002/ejp.70423",
+      "titulo": "Umbrales de dolor a la presión facial en adultos sanos: Distribución y factores asociados",
+      "titulo_original": "Facial pressure pain thresholds in healthy Chinese adults: Distributions and associated factors",
+      "resumen": "Este estudio evalúa los umbrales de dolor a la presión en la musculatura facial y maseterina, estableciendo parámetros de normalidad según género y edad. Estos datos son fundamentales para diferenciar la sensibilidad normal de la patológica en pacientes con trastornos temporomandibulares.",
+      "objetivo": "Determinar la distribución y los factores asociados a los umbrales de dolor a la presión en la región facial de adultos sanos.",
+      "metodologia": "Estudio observacional y transversal con medición algométricafacial en una cohorte de adultos sanos.",
+      "hallazgos": "Se identificaron diferencias significativas en los umbrales de dolor según el sexo y la zona anatómica evaluada en el sistema cráneo-cérvico-mandibular.",
+      "aplicacion": "Integra la algometría de presión en la evaluación kinésica de tus pacientes con disfunción temporomandibular para objetivar el dolor miofascial.",
+      "revista": "Cranio",
+      "doi": "https://doi.org/10.1080/08869634.2026.2725144",
       "id": "paper-2"
     },
     {
-      "titulo": "La respiración diafragmática como enfoque adyuvante en la enfermedad por reflujo gastroesofágico",
-      "titulo_original": "Diaphragmatic Breathing as an Adjunctive Approach in Gastroesophageal Reflux Disease: Narrative Review of Its Mechanistic Basis and Clinical Evidence",
-      "resumen": "Esta revisión narrativa examina el rol de la respiración diafragmática en la mejora de la función del esfínter esofágico inferior y el control del reflujo. Se destaca el impacto biomecánico directo del diafragma sobre el tracto digestivo superior.",
-      "objetivo": "Analizar la base mecanística y la evidencia clínica de la respiración diafragmática como tratamiento complementario en el reflujo gastroesofágico.",
-      "metodologia": "Revisión narrativa de la literatura científica sobre bases biomecánicas y ensayos clínicos relacionados con la función respiratoria y digestiva.",
-      "hallazgos": "El entrenamiento muscular respiratorio y el control diafragmático mejoran significativamente los síntomas asociados al reflujo gastroesofágico.",
-      "aplicacion": "Integra ejercicios de patrón respiratorio diafragmático en pacientes con disfunciones tóraco-abdominales y sintomatología digestiva asociada.",
-      "revista": "Adv Mind Body Med",
-      "doi": "https://pubmed.ncbi.nlm.nih.gov/42735091/",
+      "titulo": "Impacto del entrenamiento de extremidades superiores en la función respiratoria de pacientes con traqueostomía prolongada",
+      "titulo_original": "Evaluating the impact of upper limb training on respiratory function in long-term tracheostomy patients: a preliminary single-center, randomized crossover study",
+      "resumen": "Investiga cómo el entrenamiento kinésico de los miembros superiores influye en los parámetros respiratorios de pacientes con cánula de traqueostomía a largo plazo. Los resultados demuestran que la intervención mejora la mecánica ventilatoria y la tolerancia al esfuerzo.",
+      "objetivo": "Evaluar el impacto de un programa de entrenamiento de extremidades superiores sobre la función respiratoria en pacientes con traqueostomía crónica.",
+      "metodologia": "Estudio clínico aleatorizado cruzado, unicéntrico, realizado en pacientes con traqueostomía de larga duración.",
+      "hallazgos": "El entrenamiento específico de miembros superiores optimiza el rendimiento muscular respiratorio accesorio sin generar fatiga excesiva.",
+      "aplicacion": "Incorpora ejercicios de extremidades superiores en la fase de decanulación y rehabilitación respiratoria de tus pacientes traqueostomizados.",
+      "revista": "BMC Pulm Med",
+      "doi": "https://doi.org/10.1186/s12890-026-04533-3",
       "id": "paper-3"
     },
     {
-      "titulo": "Consideraciones metodológicas y clínicas en un ensayo de inspiración por una sola fosa nasal para el manejo del dolor tras trauma torácico",
+      "titulo": "Consideraciones metodológicas y clínicas de la inspiración por una fosa nasal para el manejo del dolor tras trauma torácico",
       "titulo_original": "Methodological and Clinical Considerations in a Trial of One Nostril Inspiration for Pain Management Following Thoracic Trauma",
-      "resumen": "Este artículo aborda el uso innovador de la inspiración unilateral nasal para modular la percepción del dolor tras un traumatismo torácico agudo. La intervención busca aprovechar vías neurofisiológicas específicas para el alivio analgésico no farmacológico.",
-      "objetivo": "Analizar las consideraciones metodológicas y clínicas del uso de la inspiración por una sola fosa nasal en el manejo del dolor post-trauma torácico.",
-      "metodologia": "Estudio metodológico y clínico enfocado en la aplicación de técnicas respiratorias unilaterales en pacientes con dolor por trauma de tórax.",
-      "hallazgos": "La técnica respiratoria demostró viabilidad clínica y un potencial efecto modulador sobre la sensación dolorosa torácica aguda.",
-      "aplicacion": "Podemos utilizar patrones respiratorios guiados específicos, como la inspiración nasal unilateral, como adyuvante en la rehabilitación respiratoria de pacientes con dolor costal o trauma.",
+      "resumen": "Este artículo analiza los efectos analgésicos de la técnica de respiración a través de una sola fosa nasal en pacientes que han sufrido traumatismo de tórax. Se postula como una herramienta coadyuvante no farmacológica para disminuir la intensidad del dolor durante las movilizaciones respiratorias.",
+      "objetivo": "Analizar los aspectos metodológicos y clínicos del uso de la inspiración unilateral nasal en el control del dolor por trauma torácico.",
+      "metodologia": "Ensayo clínico piloto enfocado en la validación metodológica y aplicación de patrones respiratorios unilaterales para la modulación del dolor.",
+      "hallazgos": "La técnica demostró ser una alternativa viable para reducir el dolor agudo y facilitar los ejercicios de expansión pulmonar.",
+      "aplicacion": "Prueba técnicas de respiración unilateral para mitigar el dolor torácico en pacientes traumatizados y facilitar su fisioterapia respiratoria.",
       "revista": "Physiother Res Int",
       "doi": "https://doi.org/10.1002/pri.70382",
       "id": "paper-4"
@@ -111,10 +111,10 @@ export const initialBriefData = {
     },
     {
       "id": "news-2",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mUVBQakRKU0k2aEV0Y29sbUdPY0NhTWxWY2lVdktWXzZ0aHl0NjJuMWFwbWZVT283NGFZWDMyUnJjeG42VjRwTTBhbFFJdWFsV24wWHY4NUVyUExtVl9WYzVDTXk?oc=5",
-      "fuente": "Código San Luis",
-      "titulo": "Congreso Internacional de Fisioterapia reunirá a especialistas de México, España y Chile en la UASLP",
-      "detalle": "Información de actualidad en salud según Código San Luis.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaHJFOGcwUkd5aXVybC03d3NZSzJUUTNXTVpIUXRWamJFVGcyQ19hZlc3aDZfclluZHZGY0ttYVRmZnpBYjFQZ2h0MnNvYmFBRktjX295NlR2cTZpT3JiTWxjeWhXSkotVWgtNWdSMXk4ZkZvdHFiUkItclN0M08xR2RJSnlZUmZ5Rm9QeVhIT0o1YXJJNExmUG14cEtldmdnblE?oc=5",
+      "fuente": "Universidad de Chile",
+      "titulo": "Kinesiología: El desafío de imaginar y construir un futuro - Facultad de Medicina",
+      "detalle": "Información de actualidad en salud según Universidad de Chile.",
       "categoria": "Salud",
       "borderGradient": "from-rose-400 to-orange-500"
     },
@@ -129,13 +129,13 @@ export const initialBriefData = {
     },
     {
       "id": "news-4",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVk05ODBpTl9NejZRN29Ka1g2ZWNIeU9MSEpMdGdCM3BnV0ltOElhLWFGblppUVF1Q3p5VHVtSE1pX0lUbnFuak9KSTJDeVAyb2JtUkptYjcwejN6ODNCOE9FMVRMc0s3bWhoVkV5WFJsdUMtTGVwRmhCR3lLUXFqYVpXellSWWhfZFFEVjJ4LWt2VjNhMVhzc0FWeU9ZTnE1UDJYS1QyYjJ1bUVSWWo4ZlF3TUNxNlE?oc=5",
-      "fuente": "24horas",
-      "titulo": "Aprueban más de $18.500 millones para habilitar terrenos de 1.200 viviendas en Tarapacá",
-      "detalle": "Información de actualidad en norte grande según 24horas.",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQT3VXMVVuY3pMQW5udG9Kc3hJOFBld2J3bDRuNkZBYjBiOG5RRktlcGtVQzBQMm1GamlycjFVTDNUZlFyczlkRkxYVzBOMUk2ZDBmckI3NmF4VUlEeWRLN0Z0QU5QVUVsYkdsNk1QN0dIU2ZvLTZsSVUyVmxrMXJ3UEZKNWZtTmNack5QUTgyZXlOU0taVTF6cDdDdVV4aXBpS3I3eDBiN3Y2ZlgyR3M3X0J4UE9wNHdWRGZYQWFVVGxkMGI2VUJvM0tfWVlFWmt5T3ZxTGdPRFFhWEkwTEI5RUNDYTZPSENDbXJaMWNvOUdNQ3dKOFZYUzZQMmpKVW5sczFJ?oc=5",
+      "fuente": "BioBioChile",
+      "titulo": "Corte de luz afecta a más de 9 mil clientes en Iquique: interrupción se concentra en Cavancha",
+      "detalle": "Información de actualidad en norte grande según BioBioChile.",
       "categoria": "Norte Grande",
       "borderGradient": "from-purple-500 to-pink-500"
     }
   ],
-  "creado_en": "2026-11-27T19:08:37.627Z"
+  "creado_en": "2026-11-28T17:44:15.693Z"
 };
