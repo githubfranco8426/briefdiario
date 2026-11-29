@@ -1,101 +1,101 @@
 export const initialBriefData = {
-  "fecha": "2026-11-28",
+  "fecha": "2026-11-29",
   "usuario": "Franco",
   "subtitulo": "Brief diario · rehabilita.me",
-  "ciclo": "Día 2 · Turno Noche",
-  "ciclo_detalle": "Ingreso 20:00 – Guardia nocturna",
+  "ciclo": "Día 3 · Saliente / Libre",
+  "ciclo_detalle": "Recuperación y fichas clínicas",
   "versiculo": {
-    "id": "verse-7",
-    "texto": "Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones y vuestros pensamientos.",
-    "referencia": "Filipenses 4:7",
-    "reflexion": "En guardia nocturna: lucidez, paciencia y protección durante las horas de mayor demanda y vigilancia."
+    "id": "verse-1",
+    "texto": "Mira que te mando que te esfuerces y seas valiente; no temas ni desmayes, porque Jehová tu Dios estará contigo en dondequiera que vayas.",
+    "referencia": "Josué 1:9",
+    "reflexion": "Día saliente de guardia: tiempo para descansar el cuerpo, renovar el espíritu y organizar fichas clínicas con calma."
   },
   "agenda": [
     {
-      "id": "agenda-20261128-1-clinica",
-      "hora": "20:00 – 08:00",
-      "tipo": "clinica",
+      "id": "agenda-20261129-1-personal",
+      "hora": "08:00 – 08:15",
+      "tipo": "personal",
       "lugar": "",
-      "titulo": "Atención clínica"
+      "titulo": "Compromiso personal"
     }
   ],
   "ideas": [
     {
-      "hook": "¿Sabías que la movilización temprana en la UCI salva vidas y previene el daño muscular?",
-      "idea": "Carrusel de 5 láminas explicando las nuevas guías ASSOBBRAFIR 2026 para pacientes críticos. Cierra invitando a fisioterapeutas intensivos a actualizar sus protocolos clínicos.",
+      "hook": "¿Sabías que la fisioterapia respiratoria y motora es clave antes de un trasplante de médula?",
+      "idea": "Carrusel explicando cómo el ejercicio previene complicaciones pulmonares y debilidad en pacientes hematológicos críticos. CTA: Guarda este post si conoces a alguien en proceso de trasplante.",
       "formato": "Carrusel 6 slides",
-      "base": "ASSOBRAFIR clinical practice guidelines in intensive care physical therapy",
+      "base": "Transplant Cell Ther (PMID: 42567275)",
       "id": "idea-1"
     },
     {
-      "hook": "¿Te duele la mandíbula al masticar o bostezar? Podría ser tu umbral de dolor facial.",
-      "idea": "Reel mostrando cómo se evalúa la sensibilidad de los músculos maseteros con un algómetro, basándose en el estudio de umbrales de dolor facial en adultos. CTA: Comenta 'ATM' si sufres de bruxismo.",
+      "hook": "¿Entrenar tus pulmones puede ayudar a aliviar el dolor de rodilla?",
+      "idea": "Reel dinámico mostrando cómo el entrenamiento muscular inspiratorio (IMT) mejora la función en pacientes que esperan cirugía de rodilla. CTA: Comenta 'RESPIRA' para recibir la rutina.",
       "formato": "Reel 30 s",
-      "base": "Facial pressure pain thresholds in healthy Chinese adults",
+      "base": "Arch Phys Med Rehabil (PMID: 42002253)",
       "id": "idea-2"
     },
     {
-      "hook": "¿Traqueostomía prolongada? Mover los brazos puede mejorar tu respiración.",
-      "idea": "Carrusel explicando el estudio sobre entrenamiento de extremidades superiores en pacientes con traqueostomía. Muestra 2 ejercicios seguros para hacer en cama. CTA: Guarda este post para tu próximo turno.",
+      "hook": "¿Qué tan rápido vuelve a caminar un paciente crítico tras salir de soporte vital cardíaco?",
+      "idea": "Carrusel analizando la importancia pronóstica de la marcha precoz tras un infarto agudo de miocardio severo. CTA: Comparte esto con colegas de la salud.",
       "formato": "Carrusel 6 slides",
-      "base": "Evaluating the impact of upper limb training on respiratory function in long-term tracheostomy patients",
+      "base": "Prog Rehabil Med (PMID: 42523488)",
       "id": "idea-3"
     },
     {
-      "hook": "¿Respirar por una sola fosa nasal puede calmar el dolor después de un golpe en el tórax?",
-      "idea": "Reel explicativo demostrando la técnica de inspiración unilateral inspirada en recientes ensayos clínicos de trauma torácico. CTA: Sígueme para más tips de kinesiología respiratoria avanzada.",
+      "hook": "¿Sigues con fatiga y ahogo por el Long COVID y no sabes qué hacer?",
+      "idea": "Reel explicando qué dice la ciencia actual sobre la efectividad de la rehabilitación respiratoria graduada. CTA: Agenda tu evaluación kinésica en el link de la bio.",
       "formato": "Reel 30 s",
-      "base": "Methodological and Clinical Considerations in a Trial of One Nostril Inspiration for Pain Management",
+      "base": "J Community Hosp Intern Med Perspect (PMID: 42630997)",
       "id": "idea-4"
     }
   ],
   "papers": [
     {
-      "titulo": "Guías clínicas de la ASSOBBRAFIR: Estrategias de rehabilitación en adultos críticamente enfermos",
-      "titulo_original": "ASSOBRAFIR clinical practice guidelines in intensive care physical therapy: Rehabilitation strategies in critically ill adults",
-      "resumen": "Estas guías actualizan las recomendaciones basadas en evidencia para la movilización temprana y la rehabilitación respiratoria en pacientes adultos en unidades de cuidados intensivos. Su implementación busca reducir la estancia hospitalaria y prevenir las secuelas neuromusculares asociadas a la ventilación mecánica prolongada.",
-      "objetivo": "Establecer pautas clínicas estandarizadas para la intervención kinésica en pacientes adultos críticamente enfermos.",
-      "metodologia": "Guía de práctica clínica basada en la revisión sistemática de la literatura y consenso de expertos en fisioterapia intensiva.",
-      "hallazgos": "Se destaca la importancia de integrar la movilización precoz con el entrenamiento muscular respiratorio para mejorar los desenlaces funcionales.",
-      "aplicacion": "Utiliza estas recomendaciones internacionales para protocolizar la movilización temprana y el manejo respiratorio en pacientes críticos en Chile.",
-      "revista": "Braz J Phys Ther",
-      "doi": "https://doi.org/10.1016/j.bjpt.2026.101635",
+      "titulo": "El Rol de la Fisioterapia a lo largo de la Trayectoria de Trasplante en Progenitores Hematopoyéticos",
+      "titulo_original": "The Role of Physical Therapy Across the Transplant Trajectory in Allogeneic Hematopoietic Stem Cell Transplantation, A Systematic Review and Clinical Framework",
+      "resumen": "Esta revisión sistemática establece un marco clínico para guiar la intervención kinésica en pacientes sometidos a trasplante alogénico de células madre hematopoyéticas. Destaca que la movilización temprana y el ejercicio estructurado mejoran significativamente la recuperación funcional en pacientes críticos y complejos.",
+      "objetivo": "Evaluar el impacto de la terapia física durante todo el proceso de trasplante de células madre hematopoyéticas alogénicas.",
+      "metodologia": "Revisión sistemática de literatura científica enfocada en intervenciones de fisioterapia en pacientes sometidos a trasplante.",
+      "hallazgos": "Se demostró que la implementación de un marco de fisioterapia estructurado optimiza la capacidad funcional y reduce las complicaciones asociadas al reposo prolongado.",
+      "aplicacion": "Integra protocolos de ejercicio precoz y rehabilitación respiratoria desde el ingreso hospitalario en pacientes hematológicos complejos.",
+      "revista": "Transplant Cell Ther",
+      "doi": "https://doi.org/10.1016/j.jtct.2026.07.024",
       "id": "paper-1"
     },
     {
-      "titulo": "Umbrales de dolor a la presión facial en adultos sanos: Distribución y factores asociados",
-      "titulo_original": "Facial pressure pain thresholds in healthy Chinese adults: Distributions and associated factors",
-      "resumen": "Este estudio evalúa los umbrales de dolor a la presión en la musculatura facial y maseterina, estableciendo parámetros de normalidad según género y edad. Estos datos son fundamentales para diferenciar la sensibilidad normal de la patológica en pacientes con trastornos temporomandibulares.",
-      "objetivo": "Determinar la distribución y los factores asociados a los umbrales de dolor a la presión en la región facial de adultos sanos.",
-      "metodologia": "Estudio observacional y transversal con medición algométricafacial en una cohorte de adultos sanos.",
-      "hallazgos": "Se identificaron diferencias significativas en los umbrales de dolor según el sexo y la zona anatómica evaluada en el sistema cráneo-cérvico-mandibular.",
-      "aplicacion": "Integra la algometría de presión en la evaluación kinésica de tus pacientes con disfunción temporomandibular para objetivar el dolor miofascial.",
-      "revista": "Cranio",
-      "doi": "https://doi.org/10.1080/08869634.2026.2725144",
+      "titulo": "Efectos Preliminares del Entrenamiento de Músculos Inspiratorios en Osteoartritis de Rodilla",
+      "titulo_original": "Feasibility and Preliminary Effects of Inspiratory Muscle Training in Patients With Knee Osteoarthritis Awaiting Total Knee Arthroplasty: An 8-Week, Pilot Randomized Controlled Trial",
+      "resumen": "Este ensayo clínico piloto evaluó la viabilidad del entrenamiento muscular inspiratorio (IMT) en pacientes con artrosis severa de rodilla a la espera de cirugía. Los resultados sugieren mejoras funcionales y respiratorias prometedoras tras ocho semanas de intervención.",
+      "objetivo": "Determinar la viabilidad y los efectos preliminares del entrenamiento de los músculos inspiratorios en pacientes con osteoartritis de rodilla.",
+      "metodologia": "Ensayo clínico aleatorizado controlado piloto de 8 semanas de duración en pacientes en lista de espera para artroplastia total de rodilla.",
+      "hallazgos": "El entrenamiento muscular inspiratorio demostró ser una intervención factible y efectiva para mejorar la capacidad funcional previa a la cirugía.",
+      "aplicacion": "Incorpora el entrenamiento muscular inspiratorio en la prehabilitación de pacientes osteoarticulares con limitaciones severas de movilidad.",
+      "revista": "Arch Phys Med Rehabil",
+      "doi": "https://doi.org/10.1016/j.apmr.2026.04.011",
       "id": "paper-2"
     },
     {
-      "titulo": "Impacto del entrenamiento de extremidades superiores en la función respiratoria de pacientes con traqueostomía prolongada",
-      "titulo_original": "Evaluating the impact of upper limb training on respiratory function in long-term tracheostomy patients: a preliminary single-center, randomized crossover study",
-      "resumen": "Investiga cómo el entrenamiento kinésico de los miembros superiores influye en los parámetros respiratorios de pacientes con cánula de traqueostomía a largo plazo. Los resultados demuestran que la intervención mejora la mecánica ventilatoria y la tolerancia al esfuerzo.",
-      "objetivo": "Evaluar el impacto de un programa de entrenamiento de extremidades superiores sobre la función respiratoria en pacientes con traqueostomía crónica.",
-      "metodologia": "Estudio clínico aleatorizado cruzado, unicéntrico, realizado en pacientes con traqueostomía de larga duración.",
-      "hallazgos": "El entrenamiento específico de miembros superiores optimiza el rendimiento muscular respiratorio accesorio sin generar fatiga excesiva.",
-      "aplicacion": "Incorpora ejercicios de extremidades superiores en la fase de decanulación y rehabilitación respiratoria de tus pacientes traqueostomizados.",
-      "revista": "BMC Pulm Med",
-      "doi": "https://doi.org/10.1186/s12890-026-04533-3",
+      "titulo": "Significado Pronóstico de la Recuperación de la Marcha Tras el Destete de Soporte Circulatorio Mecánico en Infarto Agudo de Miocardio",
+      "titulo_original": "Prognostic Significance of Gait Recovery after Mechanical Circulatory Support Weaning in Acute Myocardial Infarction: A 14-Day Landmark Analysis",
+      "resumen": "Este estudio analizó el impacto pronóstico de la recuperación temprana de la marcha en pacientes críticos tras el retiro de soporte circulatorio mecánico por infarto. Se evidenció que la deambulación precoz es un marcador clave de supervivencia y éxito en la unidad de cuidados intensivos.",
+      "objetivo": "Evaluar la importancia pronóstica de la recuperación de la marcha tras el destete de soporte circulatorio mecánico en infarto agudo de miocardio.",
+      "metodologia": "Análisis de hitos temporales a 14 días en pacientes críticos post-infarto con asistencia circulatoria mecánica previa.",
+      "hallazgos": "La pronta recuperación de la capacidad de marcha se asoció fuertemente con mejores resultados clínicos a corto y mediano plazo.",
+      "aplicacion": "Prioriza la evaluación y reeducación de la marcha de forma ultra precoz al retirar soportes mecánicos avanzados en pacientes cardiovasculares críticos.",
+      "revista": "Prog Rehabil Med",
+      "doi": "https://doi.org/10.2490/prm.20260038",
       "id": "paper-3"
     },
     {
-      "titulo": "Consideraciones metodológicas y clínicas de la inspiración por una fosa nasal para el manejo del dolor tras trauma torácico",
-      "titulo_original": "Methodological and Clinical Considerations in a Trial of One Nostril Inspiration for Pain Management Following Thoracic Trauma",
-      "resumen": "Este artículo analiza los efectos analgésicos de la técnica de respiración a través de una sola fosa nasal en pacientes que han sufrido traumatismo de tórax. Se postula como una herramienta coadyuvante no farmacológica para disminuir la intensidad del dolor durante las movilizaciones respiratorias.",
-      "objetivo": "Analizar los aspectos metodológicos y clínicos del uso de la inspiración unilateral nasal en el control del dolor por trauma torácico.",
-      "metodologia": "Ensayo clínico piloto enfocado en la validación metodológica y aplicación de patrones respiratorios unilaterales para la modulación del dolor.",
-      "hallazgos": "La técnica demostró ser una alternativa viable para reducir el dolor agudo y facilitar los ejercicios de expansión pulmonar.",
-      "aplicacion": "Prueba técnicas de respiración unilateral para mitigar el dolor torácico en pacientes traumatizados y facilitar su fisioterapia respiratoria.",
-      "revista": "Physiother Res Int",
-      "doi": "https://doi.org/10.1002/pri.70382",
+      "titulo": "Revisión Sistemática de Ensayos Clínicos Aleatorizados para el Tratamiento del Síndrome de Long COVID",
+      "titulo_original": "Systematic Review of Randomized Clinical Trials for the Treatment of Long COVID Syndrome",
+      "resumen": "Esta revisión examina los ensayos clínicos disponibles para el manejo del Long COVID, sintetizando estrategias terapéuticas efectivas. Los hallazgos subrayan la necesidad de enfoques multidisciplinarios, combinando rehabilitación respiratoria y acondicionamiento gradual.",
+      "objetivo": "Sintetizar la evidencia de ensayos clínicos aleatorizados enfocados en el tratamiento del síndrome de Long COVID.",
+      "metodologia": "Revisión sistemática de literatura basada exclusivamente en ensayos clínicos aleatorizados sobre intervenciones para el Long COVID.",
+      "hallazgos": "Se identificó una alta heterogeneidad en los tratamientos, destacando los programas de rehabilitación personalizada como los de mayor beneficio sintomático.",
+      "aplicacion": "Diseña programas de rehabilitación respiratoria y tolerancia al esfuerzo altamente individualizados para pacientes con fatiga crónica post-COVID.",
+      "revista": "J Community Hosp Intern Med Perspect",
+      "doi": "https://doi.org/10.55729/2000-9666.1612",
       "id": "paper-4"
     }
   ],
@@ -129,13 +129,13 @@ export const initialBriefData = {
     },
     {
       "id": "news-4",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQT3VXMVVuY3pMQW5udG9Kc3hJOFBld2J3bDRuNkZBYjBiOG5RRktlcGtVQzBQMm1GamlycjFVTDNUZlFyczlkRkxYVzBOMUk2ZDBmckI3NmF4VUlEeWRLN0Z0QU5QVUVsYkdsNk1QN0dIU2ZvLTZsSVUyVmxrMXJ3UEZKNWZtTmNack5QUTgyZXlOU0taVTF6cDdDdVV4aXBpS3I3eDBiN3Y2ZlgyR3M3X0J4UE9wNHdWRGZYQWFVVGxkMGI2VUJvM0tfWVlFWmt5T3ZxTGdPRFFhWEkwTEI5RUNDYTZPSENDbXJaMWNvOUdNQ3dKOFZYUzZQMmpKVW5sczFJ?oc=5",
-      "fuente": "BioBioChile",
-      "titulo": "Corte de luz afecta a más de 9 mil clientes en Iquique: interrupción se concentra en Cavancha",
-      "detalle": "Información de actualidad en norte grande según BioBioChile.",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVWozMGw2VDBvVGEzU0dqQ2psYnJZeXdoajRWRXRWQ00yTEg1WG9yMVBwLVR5M3RidGZtRzE3VmR3MC1GdUhFS0RmLUFjU243NzhVSzVNYVA3SUlaaFp2SExCMmt1T0JDVHFxM3FsSnQ2NXJ4eUVEWnFoMlJfTVlLbzNPQzVZNzg4UjBJSGMyRzVjNnQ1S1lYOFZB?oc=5",
+      "fuente": "revistadeeducacion.cl",
+      "titulo": "Liceo Bicentenario Nirvana, de Alto Hospicio: Estrategias para mejorar en el Simce",
+      "detalle": "Información de actualidad en norte grande según revistadeeducacion.cl.",
       "categoria": "Norte Grande",
       "borderGradient": "from-purple-500 to-pink-500"
     }
   ],
-  "creado_en": "2026-11-28T17:44:15.693Z"
+  "creado_en": "2026-11-29T18:09:49.454Z"
 };
