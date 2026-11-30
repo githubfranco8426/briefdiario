@@ -1,101 +1,115 @@
 export const initialBriefData = {
-  "fecha": "2026-11-29",
+  "fecha": "2026-11-30",
   "usuario": "Franco",
   "subtitulo": "Brief diario · rehabilita.me",
-  "ciclo": "Día 3 · Saliente / Libre",
-  "ciclo_detalle": "Recuperación y fichas clínicas",
+  "ciclo": "Día 4 · Segundo libre",
+  "ciclo_detalle": "Consultas 09:00–19:00",
   "versiculo": {
-    "id": "verse-1",
-    "texto": "Mira que te mando que te esfuerces y seas valiente; no temas ni desmayes, porque Jehová tu Dios estará contigo en dondequiera que vayas.",
-    "referencia": "Josué 1:9",
-    "reflexion": "Día saliente de guardia: tiempo para descansar el cuerpo, renovar el espíritu y organizar fichas clínicas con calma."
+    "id": "verse-2",
+    "texto": "Pero los que esperan a Jehová tendrán nuevas fuerzas; levantarán alas como las águilas; correrán, y no se cansarán; caminarán, y no se fatigarán.",
+    "referencia": "Isaías 40:31",
+    "reflexion": "Tu labor en rehabilitación exige paciencia y resistencia; recuerda que la renovación física y vocacional se recibe paso a paso cada mañana."
   },
   "agenda": [
     {
-      "id": "agenda-20261129-1-personal",
-      "hora": "08:00 – 08:15",
-      "tipo": "personal",
+      "id": "agenda-2026-11-30-1-clinica",
+      "hora": "09:00 – 19:00",
+      "tipo": "clinica",
       "lugar": "",
-      "titulo": "Compromiso personal"
+      "titulo": "Atención clínica"
+    },
+    {
+      "id": "agenda-2026-11-30-2-domicilio",
+      "hora": "11:30 – 12:30",
+      "tipo": "domicilio",
+      "lugar": "",
+      "titulo": "Atención a domicilio"
+    },
+    {
+      "id": "agenda-2026-11-30-3-seguimiento",
+      "hora": "17:00 – 18:00",
+      "tipo": "seguimiento",
+      "lugar": "",
+      "titulo": "Seguimiento profesional"
     }
   ],
   "ideas": [
     {
-      "hook": "¿Sabías que la fisioterapia respiratoria y motora es clave antes de un trasplante de médula?",
-      "idea": "Carrusel explicando cómo el ejercicio previene complicaciones pulmonares y debilidad en pacientes hematológicos críticos. CTA: Guarda este post si conoces a alguien en proceso de trasplante.",
+      "hook": "¿Te truena la mandíbula o te duele la cara al comer y no sabes por qué?",
+      "idea": "Slide 1: Presenta el problema del dolor facial y de la ATM. Slide 2-3: Explica cómo la sensibilidad térmica y mecánica afecta el nervio trigémino según nueva evidencia en Eur J Pain. Slide 4: Relaciona el estrés y la tensión muscular con los síntomas. Slide 5: Da un tip kinésico de autocuidado mandibular. Slide 6: CTA comentando 'ATM' para recibir una guía de relajación.",
       "formato": "Carrusel 6 slides",
-      "base": "Transplant Cell Ther (PMID: 42567275)",
+      "base": "Urata et al., 2027 (PMID: 43108644)",
       "id": "idea-1"
     },
     {
-      "hook": "¿Entrenar tus pulmones puede ayudar a aliviar el dolor de rodilla?",
-      "idea": "Reel dinámico mostrando cómo el entrenamiento muscular inspiratorio (IMT) mejora la función en pacientes que esperan cirugía de rodilla. CTA: Comenta 'RESPIRA' para recibir la rutina.",
+      "hook": "¿Sabías que la fisioterapia también ayuda a tratar el estreñimiento infantil?",
+      "idea": "0-10s: Rompe el mito de que el estreñimiento en niños solo se trata con fármacos. 10-20s: Explica los hallazgos recientes sobre fisioterapia adjunta en pediatría. 20-30s: Muestra cómo la terapia física abdominal mejora la calidad de vida y haz un llamado a consultar con especialistas. CTA: Síguenos para más consejos de salud infantil.",
       "formato": "Reel 30 s",
-      "base": "Arch Phys Med Rehabil (PMID: 42002253)",
+      "base": "Önder et al., 2026 (PMID: 43065665)",
       "id": "idea-2"
     },
     {
-      "hook": "¿Qué tan rápido vuelve a caminar un paciente crítico tras salir de soporte vital cardíaco?",
-      "idea": "Carrusel analizando la importancia pronóstica de la marcha precoz tras un infarto agudo de miocardio severo. CTA: Comparte esto con colegas de la salud.",
-      "formato": "Carrusel 6 slides",
-      "base": "Prog Rehabil Med (PMID: 42523488)",
+      "hook": "La respiración se entrena: así es como frenamos el avance de la ELA.",
+      "idea": "0-10s: Introduce el desafío respiratorio en pacientes con Esclerosis Lateral Amiotrófica. 10-20s: Cita el nuevo metaanálisis sobre entrenamiento muscular respiratorio. 20-30s: Destaca la importancia del kinesiólogo respiratorio en el paciente crítico y domiciliario. CTA: Comparte este video con alguien que lo necesite.",
+      "formato": "Reel 30 s",
+      "base": "Lei et al., 2026 (PMID: 42455190)",
       "id": "idea-3"
     },
     {
-      "hook": "¿Sigues con fatiga y ahogo por el Long COVID y no sabes qué hacer?",
-      "idea": "Reel explicando qué dice la ciencia actual sobre la efectividad de la rehabilitación respiratoria graduada. CTA: Agenda tu evaluación kinésica en el link de la bio.",
-      "formato": "Reel 30 s",
-      "base": "J Community Hosp Intern Med Perspect (PMID: 42630997)",
+      "hook": "¿Sigues con fatiga extrema y falta de aire meses después del COVID?",
+      "idea": "Slide 1: Identifica el problema del Long-COVID. Slide 2: Presenta el enfoque basado en la evidencia publicado en Braz J Phys Ther. Slide 3: Explica qué es el 'pacing' o gestión de la energía. Slide 4: Por qué el ejercicio desadaptado puede empeorar los síntomas. Slide 5: La importancia de la rehabilitación kinésica respiratoria personalizada. Slide 6: CTA invitando a agendar una evaluación kinésica.",
+      "formato": "Carrusel 6 slides",
+      "base": "Reeves et al., 2026 (PMID: 42320154)",
       "id": "idea-4"
     }
   ],
   "papers": [
     {
-      "titulo": "El Rol de la Fisioterapia a lo largo de la Trayectoria de Trasplante en Progenitores Hematopoyéticos",
-      "titulo_original": "The Role of Physical Therapy Across the Transplant Trajectory in Allogeneic Hematopoietic Stem Cell Transplantation, A Systematic Review and Clinical Framework",
-      "resumen": "Esta revisión sistemática establece un marco clínico para guiar la intervención kinésica en pacientes sometidos a trasplante alogénico de células madre hematopoyéticas. Destaca que la movilización temprana y el ejercicio estructurado mejoran significativamente la recuperación funcional en pacientes críticos y complejos.",
-      "objetivo": "Evaluar el impacto de la terapia física durante todo el proceso de trasplante de células madre hematopoyéticas alogénicas.",
-      "metodologia": "Revisión sistemática de literatura científica enfocada en intervenciones de fisioterapia en pacientes sometidos a trasplante.",
-      "hallazgos": "Se demostró que la implementación de un marco de fisioterapia estructurado optimiza la capacidad funcional y reduce las complicaciones asociadas al reposo prolongado.",
-      "aplicacion": "Integra protocolos de ejercicio precoz y rehabilitación respiratoria desde el ingreso hospitalario en pacientes hematológicos complejos.",
-      "revista": "Transplant Cell Ther",
-      "doi": "https://doi.org/10.1016/j.jtct.2026.07.024",
+      "titulo": "Efectos de la estimulación térmica y mecánica combinada en la sensibilidad al dolor oral y facial",
+      "titulo_original": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation in Oral Mucosa and Facial Skin of Young Adult Participants",
+      "resumen": "Este estudio investigó cómo la estimulación térmica y mecánica altera la sensibilidad al dolor en la mucosa oral y la piel facial en adultos jóvenes. Los resultados aportan evidencia sobre los mecanismos de modulación del dolor trigeminal, clave para la comprensión de patologías como la disfunción temporomandibular.",
+      "objetivo": "Evaluar los efectos de la estimulación térmica y mecánica combinada sobre la sensibilidad al dolor y la sumación temporal en la mucosa oral y la piel facial.",
+      "metodologia": "Estudio experimental controlado realizado en adultos jóvenes sanos mediante pruebas cuantitativas de sensibilidad sensorial y térmica en la región craneofacial.",
+      "hallazgos": "La combinación de estímulos térmicos y mecánicos modifica de manera significativa la percepción del dolor y los procesos de sumación temporal en el territorio trigeminal.",
+      "aplicacion": "Integra pruebas de sensibilidad térmica y mecánica en la evaluación clínica de pacientes con dolor oroesfacial y trastornos de la ATM para optimizar el abordaje kinésico.",
+      "revista": "Eur J Pain",
+      "doi": "https://doi.org/10.1002/ejp.70471",
       "id": "paper-1"
     },
     {
-      "titulo": "Efectos Preliminares del Entrenamiento de Músculos Inspiratorios en Osteoartritis de Rodilla",
-      "titulo_original": "Feasibility and Preliminary Effects of Inspiratory Muscle Training in Patients With Knee Osteoarthritis Awaiting Total Knee Arthroplasty: An 8-Week, Pilot Randomized Controlled Trial",
-      "resumen": "Este ensayo clínico piloto evaluó la viabilidad del entrenamiento muscular inspiratorio (IMT) en pacientes con artrosis severa de rodilla a la espera de cirugía. Los resultados sugieren mejoras funcionales y respiratorias prometedoras tras ocho semanas de intervención.",
-      "objetivo": "Determinar la viabilidad y los efectos preliminares del entrenamiento de los músculos inspiratorios en pacientes con osteoartritis de rodilla.",
-      "metodologia": "Ensayo clínico aleatorizado controlado piloto de 8 semanas de duración en pacientes en lista de espera para artroplastia total de rodilla.",
-      "hallazgos": "El entrenamiento muscular inspiratorio demostró ser una intervención factible y efectiva para mejorar la capacidad funcional previa a la cirugía.",
-      "aplicacion": "Incorpora el entrenamiento muscular inspiratorio en la prehabilitación de pacientes osteoarticulares con limitaciones severas de movilidad.",
-      "revista": "Arch Phys Med Rehabil",
-      "doi": "https://doi.org/10.1016/j.apmr.2026.04.011",
+      "titulo": "Efectos de la fisioterapia adjunta en los resultados clínicos de niños con estreñimiento funcional",
+      "titulo_original": "Effects of Adjunctive Physiotherapy on Clinical Outcomes in Children with Functional Constipation: A Randomized Controlled Study",
+      "resumen": "Se evaluó el impacto de la fisioterapia como tratamiento complementario en niños con estreñimiento funcional mediante un ensayo clínico controlado. Los datos demuestran mejoras clínicas significativas en la función evacuatoria gracias a intervenciones físicas dirigidas.",
+      "objetivo": "Determinar la eficacia de la fisioterapia adjunta en la mejora de los resultados clínicos en población pediátrica con estreñimiento funcional.",
+      "metodologia": "Ensayo clínico aleatorizado y controlado en niños diagnosticados con estreñimiento funcional, comparando el manejo médico estándar frente al tratamiento médico combinado con fisioterapia.",
+      "hallazgos": "La inclusión de fisioterapia mejoró notablemente la frecuencia y sintomatología asociada al estreñimiento funcional en comparación con la terapia convencional sola.",
+      "aplicacion": "Considera la integración de técnicas de terapia física abdominopélvica en el manejo integral de pacientes pediátricos con trastornos gastrointestinales funcionales.",
+      "revista": "Pediatr Gastroenterol Hepatol Nutr",
+      "doi": "https://doi.org/10.5223/pghn.2026.29.6.492",
       "id": "paper-2"
     },
     {
-      "titulo": "Significado Pronóstico de la Recuperación de la Marcha Tras el Destete de Soporte Circulatorio Mecánico en Infarto Agudo de Miocardio",
-      "titulo_original": "Prognostic Significance of Gait Recovery after Mechanical Circulatory Support Weaning in Acute Myocardial Infarction: A 14-Day Landmark Analysis",
-      "resumen": "Este estudio analizó el impacto pronóstico de la recuperación temprana de la marcha en pacientes críticos tras el retiro de soporte circulatorio mecánico por infarto. Se evidenció que la deambulación precoz es un marcador clave de supervivencia y éxito en la unidad de cuidados intensivos.",
-      "objetivo": "Evaluar la importancia pronóstica de la recuperación de la marcha tras el destete de soporte circulatorio mecánico en infarto agudo de miocardio.",
-      "metodologia": "Análisis de hitos temporales a 14 días en pacientes críticos post-infarto con asistencia circulatoria mecánica previa.",
-      "hallazgos": "La pronta recuperación de la capacidad de marcha se asoció fuertemente con mejores resultados clínicos a corto y mediano plazo.",
-      "aplicacion": "Prioriza la evaluación y reeducación de la marcha de forma ultra precoz al retirar soportes mecánicos avanzados en pacientes cardiovasculares críticos.",
-      "revista": "Prog Rehabil Med",
-      "doi": "https://doi.org/10.2490/prm.20260038",
+      "titulo": "Efectos del entrenamiento de los músculos respiratorios en pacientes con esclerosis lateral amiotrófica",
+      "titulo_original": "Effects of respiratory muscle training on respiratory function in patients with amyotrophic lateral sclerosis: a systematic review and meta-analysis",
+      "resumen": "Esta revisión sistemática y metaanálisis analizó el impacto del entrenamiento muscular respiratorio sobre la función pulmonar en pacientes con ELA. La evidencia confirma que estas intervenciones son efectivas para preservar la capacidad respiratoria en enfermedades neuromusculares progresivas.",
+      "objetivo": "Sintetizar la evidencia sobre los efectos del entrenamiento de los músculos respiratorios en la función respiratoria de pacientes con esclerosis lateral amiotrófica.",
+      "metodologia": "Revisión sistemática con metaanálisis de ensayos clínicos que evaluaron programas de entrenamiento muscular respiratorio en pacientes diagnosticados con ELA.",
+      "hallazgos": "El entrenamiento de la musculatura respiratoria mejora significativamente los parámetros de función pulmonar y la fuerza muscular en esta población vulnerable.",
+      "aplicacion": "Implementa protocolos seguros de entrenamiento muscular inspiratorio en pacientes con ELA dentro del equipo de cuidados respiratorios domiciliarios o clínicos en Chile.",
+      "revista": "J Neurol",
+      "doi": "https://doi.org/10.1007/s00415-026-13982-z",
       "id": "paper-3"
     },
     {
-      "titulo": "Revisión Sistemática de Ensayos Clínicos Aleatorizados para el Tratamiento del Síndrome de Long COVID",
-      "titulo_original": "Systematic Review of Randomized Clinical Trials for the Treatment of Long COVID Syndrome",
-      "resumen": "Esta revisión examina los ensayos clínicos disponibles para el manejo del Long COVID, sintetizando estrategias terapéuticas efectivas. Los hallazgos subrayan la necesidad de enfoques multidisciplinarios, combinando rehabilitación respiratoria y acondicionamiento gradual.",
-      "objetivo": "Sintetizar la evidencia de ensayos clínicos aleatorizados enfocados en el tratamiento del síndrome de Long COVID.",
-      "metodologia": "Revisión sistemática de literatura basada exclusivamente en ensayos clínicos aleatorizados sobre intervenciones para el Long COVID.",
-      "hallazgos": "Se identificó una alta heterogeneidad en los tratamientos, destacando los programas de rehabilitación personalizada como los de mayor beneficio sintomático.",
-      "aplicacion": "Diseña programas de rehabilitación respiratoria y tolerancia al esfuerzo altamente individualizados para pacientes con fatiga crónica post-COVID.",
-      "revista": "J Community Hosp Intern Med Perspect",
-      "doi": "https://doi.org/10.55729/2000-9666.1612",
+      "titulo": "Manejo fisioterapéutico del Long-COVID: un enfoque basado en la evidencia",
+      "titulo_original": "Physiotherapy management of Long-COVID: an evidence-based approach",
+      "resumen": "Este artículo de enfoque basado en la evidencia revisa las mejores prácticas fisioterapéuticas para el manejo integral de pacientes con Long-COVID. Se destacan estrategias de rehabilitación cardiopulmonar y pacing energético adaptadas a la fatiga crónica post-infección.",
+      "objetivo": "Establecer recomendaciones basadas en evidencia para la práctica de la fisioterapia en el abordaje clínico del síndrome de Long-COVID.",
+      "metodologia": "Revisión integral de la literatura científica reciente sobre intervenciones de rehabilitación física y respiratoria en pacientes adultos con secuelas prolongadas por COVID-19.",
+      "hallazgos": "Un enfoque estructurado de rehabilitación que incluye ejercicio dosificado y manejo de la fatiga mejora sustancialmente la capacidad funcional y calidad de vida.",
+      "aplicacion": "Adapta las pautas de reentrenamiento al esfuerzo y control respiratorio en pacientes chilenos que presentan fatiga crónica y disnea persistente por Long-COVID.",
+      "revista": "Braz J Phys Ther",
+      "doi": "https://doi.org/10.1016/j.bjpt.2026.101609",
       "id": "paper-4"
     }
   ],
@@ -120,22 +134,22 @@ export const initialBriefData = {
     },
     {
       "id": "news-3",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPb2hTOTRvOXlrak95UFRjMEZXTllwR2RNNFB0Nk52Um0xMmJtWFg3dGF3NnRSWjZkakFpeUl3VjUyS082S0JUSGxGNTBBWjZnMGdNYlJKSjJ3dkI3eVFxRUJ0bkhNUjQtMS1mTUNkTFhSOHhNMzRLMTcxSW9MQnFvY1ExYkIyNTJreHhWRVd4SmpSLUtGLThOWFEzSDlDQTJNZ2lxUWJ1RWJBMU1xZXIzSXFlWTNTbFppNnR1YUIzUHVaUUdJWWxkYUNtYVhRNjBHeVFCSjd3cDFWUDUwemFHYUZ2VUE2QTFPSHBmenc4YXZQVXp6NjUxMmZNV3B4UnpzY1F0bXhDZWZaVE9Sc09nRWZCS2xEQUhoZmJLVVZ2akY5dVA5Q3hUX3RsSkdhMktzckxyeUNYMU01c1BHdE5tb2o0SUpGekFwbHAxUnZ3bjRNQ0Vkcnc?oc=5",
-      "fuente": "Ministerio de Ciencia, Tecnología, Conocimiento e Innovación",
-      "titulo": "Artículo: Ministerio De Ciencia, Tecnología, Conocimiento E Innovación Y Elevenlabs, Empresa Líder Mundial En Investigación Y Productos De Ia, Firman Mou Para Ampliar El Acceso A La Ia De Las Startups Chilenas",
-      "detalle": "Información de actualidad en ia · mercados según Ministerio de Ciencia, Tecnología, Conocimiento e Innovación.",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNM0FaME8tSVlXMnZaTDNuNk9Ga0loaHZRWGJNc1ctMkxCWFJ1TThpTUk5LUFpam91OUZKVC1wYS1TejFWYVRIZEZZRG5JOVpwd0VlcWlhUktQT2lnLXBuSnB4VE5GTzJpLUs4aTNHSjNNZW5Dd202TzhIM3YyTHprZTN3WFRxMmJyV0lkWGRBX0g4cHV5WkF3eVltNnRpU1BXdUZvUnVMcjE0eDRHMDV0UTRlRFlmVEVXLUQzcjBMYTRzaUNwdlk3SDBVbW1EZw?oc=5",
+      "fuente": "Fundación Chile | FCh",
+      "titulo": "IA y satélites para detectar vertederos ilegales",
+      "detalle": "Información de actualidad en ia · mercados según Fundación Chile | FCh.",
       "categoria": "IA · Mercados",
       "borderGradient": "from-cyan-400 to-blue-500"
     },
     {
       "id": "news-4",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVWozMGw2VDBvVGEzU0dqQ2psYnJZeXdoajRWRXRWQ00yTEg1WG9yMVBwLVR5M3RidGZtRzE3VmR3MC1GdUhFS0RmLUFjU243NzhVSzVNYVA3SUlaaFp2SExCMmt1T0JDVHFxM3FsSnQ2NXJ4eUVEWnFoMlJfTVlLbzNPQzVZNzg4UjBJSGMyRzVjNnQ1S1lYOFZB?oc=5",
-      "fuente": "revistadeeducacion.cl",
-      "titulo": "Liceo Bicentenario Nirvana, de Alto Hospicio: Estrategias para mejorar en el Simce",
-      "detalle": "Información de actualidad en norte grande según revistadeeducacion.cl.",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVDJhQ0pZb3R4UTZtU19YbllMNFNuazg5MVpQZ09PRS1EcURhN3BzOGlrVHp5eEdrNVE4V3d1c3EzanpTOEUzRWxqWnZnTnFzenV4Z25RTldsQUdxZmRyWWVDUlJfcm93S1lZNnVzUmgzb3E3dl9kYU9KMVBXVDd5NlA3UVZqandRMWlEWEF5M3U1b0ZSTnJsd19CTmNfLWtLN2RiSTFZYk5MNzFqUW1leVJPSjhzUnpIVm94ektobVNHeWctQmppdGxmTnN2VVpGSjVrUUZmRGZtVG1JQmpfa1FDQm9jdnlk?oc=5",
+      "fuente": "Pontificia Universidad Católica de Chile",
+      "titulo": "Biblioteca Escolar Futuro capacita a escolares de Alto Hospicio en mediación lectora",
+      "detalle": "Información de actualidad en norte grande según Pontificia Universidad Católica de Chile.",
       "categoria": "Norte Grande",
       "borderGradient": "from-purple-500 to-pink-500"
     }
   ],
-  "creado_en": "2026-11-29T18:09:49.454Z"
+  "creado_en": "2026-11-30T22:51:32.455Z"
 };
