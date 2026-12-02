@@ -1,124 +1,110 @@
 export const initialBriefData = {
-  "fecha": "2026-11-30",
+  "fecha": "2026-12-02",
   "usuario": "Franco",
   "subtitulo": "Brief diario · rehabilita.me",
-  "ciclo": "Día 4 · Segundo libre",
-  "ciclo_detalle": "Consultas 09:00–19:00",
+  "ciclo": "Día 2 · Turno Noche",
+  "ciclo_detalle": "Ingreso 20:00 – Guardia nocturna",
   "versiculo": {
     "id": "verse-2",
     "texto": "Pero los que esperan a Jehová tendrán nuevas fuerzas; levantarán alas como las águilas; correrán, y no se cansarán; caminarán, y no se fatigarán.",
     "referencia": "Isaías 40:31",
-    "reflexion": "Tu labor en rehabilitación exige paciencia y resistencia; recuerda que la renovación física y vocacional se recibe paso a paso cada mañana."
+    "reflexion": "En guardia nocturna: lucidez, paciencia y protección durante las horas de mayor demanda y vigilancia."
   },
   "agenda": [
     {
-      "id": "agenda-2026-11-30-1-clinica",
-      "hora": "09:00 – 19:00",
+      "id": "agenda-20261202-1-clinica",
+      "hora": "20:00 – 08:00",
       "tipo": "clinica",
       "lugar": "",
       "titulo": "Atención clínica"
-    },
-    {
-      "id": "agenda-2026-11-30-2-domicilio",
-      "hora": "11:30 – 12:30",
-      "tipo": "domicilio",
-      "lugar": "",
-      "titulo": "Atención a domicilio"
-    },
-    {
-      "id": "agenda-2026-11-30-3-seguimiento",
-      "hora": "17:00 – 18:00",
-      "tipo": "seguimiento",
-      "lugar": "",
-      "titulo": "Seguimiento profesional"
     }
   ],
   "ideas": [
     {
-      "hook": "¿Te truena la mandíbula o te duele la cara al comer y no sabes por qué?",
-      "idea": "Slide 1: Presenta el problema del dolor facial y de la ATM. Slide 2-3: Explica cómo la sensibilidad térmica y mecánica afecta el nervio trigémino según nueva evidencia en Eur J Pain. Slide 4: Relaciona el estrés y la tensión muscular con los síntomas. Slide 5: Da un tip kinésico de autocuidado mandibular. Slide 6: CTA comentando 'ATM' para recibir una guía de relajación.",
+      "hook": "¿Se puede mover un paciente crítico en UCI si tiene un balón de contrapulsación femoral?",
+      "idea": "Carrusel explicando el nuevo estudio de movilidad temprana pretransplante, rompiendo el mito de que las vías femorales obligan al reposo absoluto en cama. CTA: Comenta 'MOVILIDAD' y te envío el protocolo base.",
       "formato": "Carrusel 6 slides",
-      "base": "Urata et al., 2027 (PMID: 43108644)",
+      "base": "Velazquez et al., 2026 - PMID: 42202153",
       "id": "idea-1"
     },
     {
-      "hook": "¿Sabías que la fisioterapia también ayuda a tratar el estreñimiento infantil?",
-      "idea": "0-10s: Rompe el mito de que el estreñimiento en niños solo se trata con fármacos. 10-20s: Explica los hallazgos recientes sobre fisioterapia adjunta en pediatría. 20-30s: Muestra cómo la terapia física abdominal mejora la calidad de vida y haz un llamado a consultar con especialistas. CTA: Síguenos para más consejos de salud infantil.",
+      "hook": "¿Sabías que fortalecer los músculos de la deglución salva vidas en pacientes post-ACV?",
+      "idea": "Reel dinámico resumiendo cómo el entrenamiento muscular deglutorio reduce drásticamente el riesgo de broncoaspiración y neumonía. CTA: Guarda este video si trabajas en neurorrehabilitación.",
       "formato": "Reel 30 s",
-      "base": "Önder et al., 2026 (PMID: 43065665)",
+      "base": "Pastor-Benavente et al., 2026 - PMID: 42014247",
       "id": "idea-2"
     },
     {
-      "hook": "La respiración se entrena: así es como frenamos el avance de la ELA.",
-      "idea": "0-10s: Introduce el desafío respiratorio en pacientes con Esclerosis Lateral Amiotrófica. 10-20s: Cita el nuevo metaanálisis sobre entrenamiento muscular respiratorio. 20-30s: Destaca la importancia del kinesiólogo respiratorio en el paciente crítico y domiciliario. CTA: Comparte este video con alguien que lo necesite.",
-      "formato": "Reel 30 s",
-      "base": "Lei et al., 2026 (PMID: 42455190)",
+      "hook": "¿Por qué te duele tanto la mandíbula al presionar la piel o la mucosa oral?",
+      "idea": "Explicación en carrusel sobre cómo la estimulación térmica y mecánica altera la sensibilidad trigeminal en pacientes con ATM. CTA: Sígueme para más tips de fisioterapia cráneo-cervical.",
+      "formato": "Carrusel 6 slides",
+      "base": "Urata et al., 2027 - PMID: 43108644",
       "id": "idea-3"
     },
     {
-      "hook": "¿Sigues con fatiga extrema y falta de aire meses después del COVID?",
-      "idea": "Slide 1: Identifica el problema del Long-COVID. Slide 2: Presenta el enfoque basado en la evidencia publicado en Braz J Phys Ther. Slide 3: Explica qué es el 'pacing' o gestión de la energía. Slide 4: Por qué el ejercicio desadaptado puede empeorar los síntomas. Slide 5: La importancia de la rehabilitación kinésica respiratoria personalizada. Slide 6: CTA invitando a agendar una evaluación kinésica.",
-      "formato": "Carrusel 6 slides",
-      "base": "Reeves et al., 2026 (PMID: 42320154)",
+      "hook": "¿Respirar por una sola fosa nasal puede calmar el dolor de un golpe en el tórax?",
+      "idea": "Reel analizando la novedosa técnica de inspiración unilateral en trauma torácico y su impacto en la kine respiratoria. CTA: Comparte este dato curioso con colegas del área clínica.",
+      "formato": "Reel 30 s",
+      "base": "Petrosyan & Ter-Margaryan, 2027 - PMID: 43026175",
       "id": "idea-4"
     }
   ],
   "papers": [
     {
-      "titulo": "Efectos de la estimulación térmica y mecánica combinada en la sensibilidad al dolor oral y facial",
-      "titulo_original": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation in Oral Mucosa and Facial Skin of Young Adult Participants",
-      "resumen": "Este estudio investigó cómo la estimulación térmica y mecánica altera la sensibilidad al dolor en la mucosa oral y la piel facial en adultos jóvenes. Los resultados aportan evidencia sobre los mecanismos de modulación del dolor trigeminal, clave para la comprensión de patologías como la disfunción temporomandibular.",
-      "objetivo": "Evaluar los efectos de la estimulación térmica y mecánica combinada sobre la sensibilidad al dolor y la sumación temporal en la mucosa oral y la piel facial.",
-      "metodologia": "Estudio experimental controlado realizado en adultos jóvenes sanos mediante pruebas cuantitativas de sensibilidad sensorial y térmica en la región craneofacial.",
-      "hallazgos": "La combinación de estímulos térmicos y mecánicos modifica de manera significativa la percepción del dolor y los procesos de sumación temporal en el territorio trigeminal.",
-      "aplicacion": "Integra pruebas de sensibilidad térmica y mecánica en la evaluación clínica de pacientes con dolor oroesfacial y trastornos de la ATM para optimizar el abordaje kinésico.",
-      "revista": "Eur J Pain",
-      "doi": "https://doi.org/10.1002/ejp.70471",
+      "titulo": "Implementación de un programa de movilidad para pacientes preplanta con balón de contrapulsación aórtica femoral",
+      "titulo_original": "Implementing a Mobility Program for Pretransplant Patients With Femoral Intra-Aortic Balloon Pump: A Nurse-Led Initiative Quality Improvement Approach",
+      "resumen": "Este estudio evalúa la seguridad y viabilidad de programas de movilización temprana en pacientes críticos en espera de trasplante con soporte mecánico femoral. Demuestra que es posible mantener la funcionalidad sin comprometer el dispositivo vascular.",
+      "objetivo": "Evaluar la implementación y seguridad de un protocolo de movilidad temprana en pacientes críticos con balón de contrapulsación intraaórtico femoral.",
+      "metodologia": "Estudio de mejora de la calidad liderado por enfermería enfocado en pacientes adultos hospitalizados en unidades de cuidados intensivos preplanta con soporte mecánico.",
+      "hallazgos": "La movilización temprana guiada y segura previene el desacondicionamiento físico severo en pacientes críticos de alta complejidad.",
+      "aplicacion": "En kinesiología intensiva, debemos evaluar la viabilidad de incorporar movilización precoz en pacientes críticos con dispositivos femorales bajo estricto monitoreo.",
+      "revista": "Crit Care Nurs Q",
+      "doi": "https://doi.org/10.1097/CNQ.0000000000000609",
       "id": "paper-1"
     },
     {
-      "titulo": "Efectos de la fisioterapia adjunta en los resultados clínicos de niños con estreñimiento funcional",
-      "titulo_original": "Effects of Adjunctive Physiotherapy on Clinical Outcomes in Children with Functional Constipation: A Randomized Controlled Study",
-      "resumen": "Se evaluó el impacto de la fisioterapia como tratamiento complementario en niños con estreñimiento funcional mediante un ensayo clínico controlado. Los datos demuestran mejoras clínicas significativas en la función evacuatoria gracias a intervenciones físicas dirigidas.",
-      "objetivo": "Determinar la eficacia de la fisioterapia adjunta en la mejora de los resultados clínicos en población pediátrica con estreñimiento funcional.",
-      "metodologia": "Ensayo clínico aleatorizado y controlado en niños diagnosticados con estreñimiento funcional, comparando el manejo médico estándar frente al tratamiento médico combinado con fisioterapia.",
-      "hallazgos": "La inclusión de fisioterapia mejoró notablemente la frecuencia y sintomatología asociada al estreñimiento funcional en comparación con la terapia convencional sola.",
-      "aplicacion": "Considera la integración de técnicas de terapia física abdominopélvica en el manejo integral de pacientes pediátricos con trastornos gastrointestinales funcionales.",
-      "revista": "Pediatr Gastroenterol Hepatol Nutr",
-      "doi": "https://doi.org/10.5223/pghn.2026.29.6.492",
+      "titulo": "Eficacia del entrenamiento de los músculos deglutorios para la disfagia post-accidente cerebrovascular",
+      "titulo_original": "Efficacy of swallowing muscle training for the treatment of patients with post-stroke dysphagia: A systematic review and meta-analysis",
+      "resumen": "Esta revisión sistemática analiza el impacto del entrenamiento muscular específico sobre la recuperación de la deglución en pacientes tras un ACV. Los resultados respaldan su eficacia para reducir complicaciones respiratorias y mejorar la funcionalidad.",
+      "objetivo": "Determinar la eficacia clínica del entrenamiento de la musculatura deglutoria en pacientes con disfagia posterior a un evento cerebrovascular.",
+      "metodologia": "Revisión sistemática y metaanálisis de ensayos clínicos controlados sobre intervenciones en la musculatura de la deglución post-ACV.",
+      "hallazgos": "El fortalecimiento específico de los músculos deglutorios mejora significativamente la función de deglución y disminuye el riesgo de aspiración.",
+      "aplicacion": "Integra ejercicios musculares específicos de la deglución en la práctica fonoaudiológica y kinésica respiratoria para prevenir neumonías aspirativas.",
+      "revista": "Eur Ann Otorhinolaryngol Head Neck Dis",
+      "doi": "https://doi.org/10.1016/j.anorl.2026.03.005",
       "id": "paper-2"
     },
     {
-      "titulo": "Efectos del entrenamiento de los músculos respiratorios en pacientes con esclerosis lateral amiotrófica",
-      "titulo_original": "Effects of respiratory muscle training on respiratory function in patients with amyotrophic lateral sclerosis: a systematic review and meta-analysis",
-      "resumen": "Esta revisión sistemática y metaanálisis analizó el impacto del entrenamiento muscular respiratorio sobre la función pulmonar en pacientes con ELA. La evidencia confirma que estas intervenciones son efectivas para preservar la capacidad respiratoria en enfermedades neuromusculares progresivas.",
-      "objetivo": "Sintetizar la evidencia sobre los efectos del entrenamiento de los músculos respiratorios en la función respiratoria de pacientes con esclerosis lateral amiotrófica.",
-      "metodologia": "Revisión sistemática con metaanálisis de ensayos clínicos que evaluaron programas de entrenamiento muscular respiratorio en pacientes diagnosticados con ELA.",
-      "hallazgos": "El entrenamiento de la musculatura respiratoria mejora significativamente los parámetros de función pulmonar y la fuerza muscular en esta población vulnerable.",
-      "aplicacion": "Implementa protocolos seguros de entrenamiento muscular inspiratorio en pacientes con ELA dentro del equipo de cuidados respiratorios domiciliarios o clínicos en Chile.",
-      "revista": "J Neurol",
-      "doi": "https://doi.org/10.1007/s00415-026-13982-z",
+      "titulo": "Efectos de la estimulación térmica-mecánica combinada en la sensibilidad al dolor y la sumación temporal en mucosa oral y piel facial",
+      "titulo_original": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation in Oral Mucosa and Facial Skin of Young Adult Participants",
+      "resumen": "Este estudio investiga cómo interactúan los estímulos térmicos y mecánicos en la modulación del dolor trigeminal en adultos jóvenes. Los hallazgos aportan nueva evidencia sobre los mecanismos de sensibilización y procesamiento del dolor orofacial y de la ATM.",
+      "objetivo": "Evaluar el impacto de la estimulación combinada térmico-mecánica sobre los umbrales de dolor y la facilitación temporal en la región trigeminal.",
+      "metodologia": "Estudio experimental controlado en adultos jóvenes sanos aplicando estímulos térmicos y mecánicos estandarizados en la mucosa oral y la piel facial.",
+      "hallazgos": "La estimulación combinada altera de forma significativa la percepción y la sumación temporal del dolor en territorios inervados por el trigémino.",
+      "aplicacion": "Utiliza estos conceptos neurofisiológicos al diseñar abordajes de fisioterapia para el dolor miofascial masticatorio y la disfunción temporomandibular.",
+      "revista": "Eur J Pain",
+      "doi": "https://doi.org/10.1002/ejp.70471",
       "id": "paper-3"
     },
     {
-      "titulo": "Manejo fisioterapéutico del Long-COVID: un enfoque basado en la evidencia",
-      "titulo_original": "Physiotherapy management of Long-COVID: an evidence-based approach",
-      "resumen": "Este artículo de enfoque basado en la evidencia revisa las mejores prácticas fisioterapéuticas para el manejo integral de pacientes con Long-COVID. Se destacan estrategias de rehabilitación cardiopulmonar y pacing energético adaptadas a la fatiga crónica post-infección.",
-      "objetivo": "Establecer recomendaciones basadas en evidencia para la práctica de la fisioterapia en el abordaje clínico del síndrome de Long-COVID.",
-      "metodologia": "Revisión integral de la literatura científica reciente sobre intervenciones de rehabilitación física y respiratoria en pacientes adultos con secuelas prolongadas por COVID-19.",
-      "hallazgos": "Un enfoque estructurado de rehabilitación que incluye ejercicio dosificado y manejo de la fatiga mejora sustancialmente la capacidad funcional y calidad de vida.",
-      "aplicacion": "Adapta las pautas de reentrenamiento al esfuerzo y control respiratorio en pacientes chilenos que presentan fatiga crónica y disnea persistente por Long-COVID.",
-      "revista": "Braz J Phys Ther",
-      "doi": "https://doi.org/10.1016/j.bjpt.2026.101609",
+      "titulo": "Consideraciones metodológicas y clínicas en un ensayo de inspiración por una sola fosa nasal para el manejo del dolor tras trauma torácico",
+      "titulo_original": "Methodological and Clinical Considerations in a Trial of One Nostril Inspiration for Pain Management Following Thoracic Trauma",
+      "resumen": "Este artículo analiza el diseño metodológico de una técnica respiratoria innovadora basada en la inspiración unilateral nasal para el control del dolor torácico. Abre nuevas vías analíticas para la fisioterapia respiratoria en pacientes con trauma.",
+      "objetivo": "Analizar las variables metodológicas y clínicas de un ensayo enfocado en la inspiración por una sola fosa nasal para reducir el dolor post-trauma torácico.",
+      "metodologia": "Ensayo clínico y análisis metodológico de intervenciones respiratorias unilaterales en pacientes adultos con dolor por trauma de tórax.",
+      "hallazgos": "La modulación del flujo de aire nasal unilateral muestra potencial clínico para influir en la percepción del dolor torácico y la mecánica ventilatoria.",
+      "aplicacion": "Experimenta con patrones ventilatorios específicos y técnicas de control respiratorio para optimizar el manejo analgésico en pacientes con patología costal.",
+      "revista": "Physiother Res Int",
+      "doi": "https://doi.org/10.1002/pri.70382",
       "id": "paper-4"
     }
   ],
   "noticias": [
     {
       "id": "news-1",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOR0Y5RDQ0d2N6RW5GQVBSUHJscnJ3blV6OW1kR2h2alpCTy1SWlltN1J2dmx2SDdta1hibHhzMTdCU2g0aUtLUnp3UzZEM19UdGVSbF9VV3FLcWhQSkwtSmNfQWNHRGFDb1lGd0RYeVh3V2hkRXRyM2xkUTZ3OE8zekY1RnBMcWV3UXgxRGdoc2Y4QVhvaEpodm1HMEVRdS1QbHM1ZURDNmhUcGUyaEpJSHhIeFI5UGpYVWZuZWJJS2hSX0VwbGpSODI2am1MeDZpOU9z?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOVXU5ZWNyTTUyYWsyZWVDRGxsbVBiVXdlTVg2M2JrZlpOY2xGRHg2eHFXUzdHZkJBYlJXdnF0UGRidzdJQkJadlU2R2UxRWJEb0dGQlpfOVdRQ01hZFhqVHduRTZoYVRaVm8xMDF1ekp0bXNKRjJVeWZzWWZOcmNFekhBQ1IzX3dNTmpoSXR5MnFSMERUdVExWUh2Qnd6R2RodGhhN0VFd2xPNWJ1VTJFRVNJb0ZIak51NG11NXZqTWJZcTd1WVpEanBKd0djb0xtbDVlTlpxd3FtdGgyRUFCQXJmNHVZTnd5Q3VVR2p2M1ZLWUhEMkhvcU9qWkxrZ2hIR1BjZ3lieklYUjBsZUI2aA?oc=5",
       "fuente": "BioBioChile",
-      "titulo": "Desempleo en Chile aumenta a un histórico 10%",
+      "titulo": "La nube que cuelga sobre la economía de Chile: Más de un millón de desempleados y actividad a la baja",
       "detalle": "Información de actualidad en economía · chile según BioBioChile.",
       "categoria": "Economía · Chile",
       "borderGradient": "from-emerald-400 to-teal-500"
@@ -143,13 +129,13 @@ export const initialBriefData = {
     },
     {
       "id": "news-4",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVDJhQ0pZb3R4UTZtU19YbllMNFNuazg5MVpQZ09PRS1EcURhN3BzOGlrVHp5eEdrNVE4V3d1c3EzanpTOEUzRWxqWnZnTnFzenV4Z25RTldsQUdxZmRyWWVDUlJfcm93S1lZNnVzUmgzb3E3dl9kYU9KMVBXVDd5NlA3UVZqandRMWlEWEF5M3U1b0ZSTnJsd19CTmNfLWtLN2RiSTFZYk5MNzFqUW1leVJPSjhzUnpIVm94ektobVNHeWctQmppdGxmTnN2VVpGSjVrUUZmRGZtVG1JQmpfa1FDQm9jdnlk?oc=5",
-      "fuente": "Pontificia Universidad Católica de Chile",
-      "titulo": "Biblioteca Escolar Futuro capacita a escolares de Alto Hospicio en mediación lectora",
-      "detalle": "Información de actualidad en norte grande según Pontificia Universidad Católica de Chile.",
-      "categoria": "Norte Grande",
-      "borderGradient": "from-purple-500 to-pink-500"
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUWptbFJXVmREZUZZRVpELVNxOTZuVG5XZlY1ZDhJMDNQN1RvQWxMaDV5LW1GNTI1am1wS3o0MmEwOGM0cVBmX1hoQ2dkMFJYQWlQakk2M0hPdy1GNk5TR2ZvZFh6dG40bGlxV0hXRWZRNXNNOUdoUjNBUXQwS0ZGWDl1aGRRalpJeS0yTng1Q2UzOHVaVzBkUDA4YzJ0eWZOdm1lX0E4OEc2NW5rT1gySzFvZXFWYlZ1dGdpRG1JUkx4SUJocHRfclJQLVjSAe4BQVVfeXFMTjEtNVVqVlBCNjVVb2dlZ3hLZ2RnbEVkZUJnNmNNazFlbWNRaTA3TEFUQWpHRjlSM0xEekJpaDB3SGVvU3otbHJGbXBGOVVYZU9iTmNiMEhVbGQ5YzVGY1JFNUJtbFpaak1uNGp2VWMwVUJkSVBHZEVqU1prMXFSd29HMzF6aUJkRTBYVTN0RVNGeGdYUGYwVkhJeGxGZjVCZ0ZNWmlGRzRxV2dpODQ2NXpLZ0dGb1FzUzJLSU5LV3M0LVNFQXVyODJuclVFT280cW5ZdWNCUGtmeHZJc3JvVnE3LXJiNXlJcGVsWDdwdw?oc=5",
+      "fuente": "La Tercera",
+      "titulo": "Imacec: economía chilena completa racha de ocho meses de caída e iguala a los años de crisis global",
+      "detalle": "Información de actualidad en economía · chile según La Tercera.",
+      "categoria": "Economía · Chile",
+      "borderGradient": "from-emerald-400 to-teal-500"
     }
   ],
-  "creado_en": "2026-11-30T22:51:32.455Z"
+  "creado_en": "2026-12-02T07:11:12.140Z"
 };
