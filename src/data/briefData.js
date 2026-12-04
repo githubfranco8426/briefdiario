@@ -1,99 +1,113 @@
 export const initialBriefData = {
-  "fecha": "2026-12-03",
+  "fecha": "2026-12-04",
   "usuario": "Franco",
   "subtitulo": "Brief diario · rehabilita.me",
-  "ciclo": "Día 3 · Saliente / Libre",
-  "ciclo_detalle": "Recuperación y fichas clínicas",
+  "ciclo": "Día 4 · Segundo libre",
+  "ciclo_detalle": "Consultas 09:00–19:00",
   "versiculo": {
-    "id": "verse-3",
-    "texto": "Todo lo puedo en Cristo que me fortalece.",
-    "referencia": "Filipenses 4:13",
-    "reflexion": "Día saliente de guardia: tiempo para descansar el cuerpo, renovar el espíritu y organizar fichas clínicas con calma."
+    "id": "verse-4",
+    "texto": "Alzaré mis ojos a los montes; ¿de dónde vendrá mi socorro? Mi socorro viene de Jehová, que hizo los cielos y la tierra.",
+    "referencia": "Salmos 121:1-2",
+    "reflexion": "En medio del dinamismo de la jornada, eleva la mirada: el propósito de sanar y servir trasciende cada rutina médica."
   },
   "agenda": [
     {
-      "id": "agenda-20261203-1-personal",
-      "hora": "08:00 – 08:15",
-      "tipo": "personal",
+      "id": "agenda-2026-12-04-1-clinica",
+      "hora": "09:00 – 19:00",
+      "tipo": "clinica",
       "lugar": "",
-      "titulo": "Compromiso personal"
+      "titulo": "Atención clínica"
+    },
+    {
+      "id": "agenda-2026-12-04-2-domicilio",
+      "hora": "11:30 – 12:30",
+      "tipo": "domicilio",
+      "lugar": "",
+      "titulo": "Atención a domicilio"
+    },
+    {
+      "id": "agenda-2026-12-04-3-seguimiento",
+      "hora": "17:00 – 18:00",
+      "tipo": "seguimiento",
+      "lugar": "",
+      "titulo": "Seguimiento profesional"
     }
   ],
   "ideas": [
     {
-      "hook": "¿Sabías que toser profundo puede ser mejor que un espirómetro en ciertos pacientes?",
-      "idea": "Slide 1: Hook en grande. Slide 2: Explicación basada en Jones et al. (2026). Slide 3: Ventajas de la tos dirigida y respiración profunda. Slide 4: Rol clave del kinesiólogo respiratorio. Slide 5: Comparación con espirometría. Slide 6: CTA comentando tu técnica favorita de expansión pulmonar.",
+      "hook": "¿Te duele la mandíbula y sientes que la anestesia del dentista nunca te hace efecto?",
+      "idea": "Slide 1: Presentar el problema del dolor de ATM y la anestesia. Slide 2: Explicar qué es la modulación condicionada del dolor según la ciencia reciente. Slide 3: Conectar la capacidad del sistema nervioso para procesar el dolor con el éxito clínico. Slide 4: Mostrar por qué una evaluación kinésica de la ATM cambia el abordaje. Slide 5: Consejos prácticos para preparar tu sistema nervioso. Slide 6: ¡Agenda tu evaluación hoy y síguenos para más tips de salud maxilofacial!",
       "formato": "Carrusel 6 slides",
-      "base": "Jones et al., 2026 (PMID: 42960488)",
+      "base": "Braz Oral Res, 2026 (PMID: 43017982)",
       "id": "idea-1"
     },
     {
-      "hook": "El gran desafío en la UCI: prevenir infecciones en pacientes con soporte circulatorio",
-      "idea": "Video dinámico explicando cómo la combinación de protocolos estrictos de asepsia y movilización temprana kinesiologica en pacientes críticos salva vidas y reduce el daño nosocomial según Dodge et al. (2026). CTA: Sígueme para más evidencia en paciente crítico.",
+      "hook": "¿Sabías que los kinesiólogos podemos evitar que termines en UCI tras una cirugía de abdomen?",
+      "idea": "Video corto mostrando al especialista aplicando ventilación no invasiva intermitente en un contexto clínico. Explicar cómo la intervención respiratoria temprana previene la hipoxemia postquirúrgica. Destacar la importancia del rol kinésico en pacientes críticos y postoperados en Chile. Llamado a la acción: Comparte este video con alguien que vaya a operarse pronto.",
       "formato": "Reel 30 s",
-      "base": "Dodge et al., 2026 (PMID: 42903899)",
+      "base": "BJA Open, 2026 (PMID: 42518491)",
       "id": "idea-2"
     },
     {
-      "hook": "¿Te duele la mandíbula? El frío y la presión tienen la culpa",
-      "idea": "Slide 1: Hook enfocado en ATM. Slide 2: Qué dice el estudio de Urata et al. (2027) sobre la sensibilidad facial. Slide 3: Cómo reacciona la mucosa oral y piel facial al estímulo térmico-mecánico. Slide 4: Implicancias para pacientes con bruxismo o DTM. Slide 5: Abordaje kinésico orofacial moderno. Slide 6: CTA agendando hora en tu consulta.",
+      "hook": "¿Por qué el frío y la presión empeoran tanto el dolor en tu cara y mandíbula?",
+      "idea": "Slide 1: Afirmación sobre la sensibilidad facial y la mucosa oral. Slide 2: Explicar cómo reacciona el nervio trigémino ante estímulos térmicos y mecánicos combinados. Slide 3: Presentar datos recientes sobre la sumación temporal del dolor. Slide 4: Relacionarlo con los trastornos de la ATM cotidianos. Slide 5: Claves de manejo kinésico para calmar el sistema trigeminal. Slide 6: Comenta 'ATM' si sufres de dolor crónico y te enviamos información.",
       "formato": "Carrusel 6 slides",
-      "base": "Urata et al., 2027 (PMID: 43108644)",
+      "base": "Eur J Pain, 2027 (PMID: 43108644)",
       "id": "idea-3"
     },
     {
-      "hook": "¿Respirar por una sola fosa nasal puede calmar el dolor en el tórax?",
-      "idea": "Demostración en video de la técnica de inspiración por una fosa nasal analizada por Petrosyan & Ter-Margaryan (2027) en pacientes con trauma torácico. Explica brevemente el efecto analgésico y cómo aplicarlo de forma segura. CTA: Comparte este video con colegas de kinesiología.",
+      "hook": "¿Y si respirar por una sola fosa nasal pudiera calmar el dolor después de un golpe en el tórax?",
+      "idea": "Video demostrativo de un patrón respiratorio controlado unilateral (inspirar por una fosa nasal). Explicar de forma sencilla el estudio sobre manejo analgésico en trauma torácico. Mostrar cómo la kinesiología respiratoria utiliza herramientas innovadoras para el manejo del dolor agudo. Llamado a la acción: Guarda este reel y guíate por un kinesiólogo experto en pacientes críticos.",
       "formato": "Reel 30 s",
-      "base": "Petrosyan & Ter-Margaryan, 2027 (PMID: 43026175)",
+      "base": "Physiother Res Int, 2027 (PMID: 43026175)",
       "id": "idea-4"
     }
   ],
   "papers": [
     {
-      "titulo": "Tos y respiración profunda versus espirometría incentivada",
-      "titulo_original": "Coughing and Deep Breathing vs. Incentive Spirometry Nursing Interventions: A Retrospective Analysis",
-      "resumen": "Este análisis retrospectivo compara la eficacia de las técnicas de tos y respiración profunda frente a la espirometría incentivada en el ámbito hospitalario. Los resultados aportan evidencia valiosa para optimizar el manejo de la higiene bronquial en pacientes con compromiso respiratorio.",
-      "objetivo": "Comparar la efectividad clínica de las intervenciones de tos y respiración profunda versus el uso de espirometría incentivada.",
-      "metodologia": "Estudio retrospectivo que analizó registros clínicos de pacientes sometidos a diferentes intervenciones de fisioterapia respiratoria.",
-      "hallazgos": "Se identificaron diferencias clínicamente relevantes en la recuperación de la función pulmonar y prevención de atelectasias según la técnica empleada.",
-      "aplicacion": "Integra la tos dirigida y la respiración profunda como pilares activos en la rehabilitación respiratoria para reducir la dependencia de dispositivos mecánicos simples.",
-      "revista": "Am J Nurs",
-      "doi": "https://doi.org/10.1097/AJN.0000000000000418",
+      "titulo": "La modulación condicionada del dolor se asocia con la eficacia de la anestesia en pacientes con trastornos temporomandibulares",
+      "titulo_original": "Conditioned pain modulation is associated with anesthesia efficacy in patients with temporomandibular disorder",
+      "resumen": "Este estudio investiga cómo la modulación condicionada del dolor impacta en la respuesta anestésica de pacientes con patología temporomandibular. Los resultados demuestran una correlación directa entre los mecanismos endógenos de control del dolor y el éxito del tratamiento local.",
+      "objetivo": "Evaluar la relación entre la modulación condicionada del dolor y la eficacia de la anestesia en pacientes con trastornos temporomandibulares.",
+      "metodologia": "Estudio clínico observacional en pacientes adultos diagnosticados con trastornos temporomandibulares para evaluar su umbral y modulación del dolor.",
+      "hallazgos": "Se identificó que una mejor modulación condicionada del dolor predice una mayor efectividad de los procedimientos anestésicos y analgésicos.",
+      "aplicacion": "Considerar la evaluación de la modulación del dolor antes de realizar intervenciones kinésicas invasivas o punción seca en pacientes con ATM.",
+      "revista": "Braz Oral Res",
+      "doi": "https://doi.org/10.1590/1807-3107bor-2026.vol40.092",
       "id": "paper-1"
     },
     {
-      "titulo": "Limitando el daño colateral: infecciones nosocomiales con soporte circulatorio",
-      "titulo_original": "Limiting collateral damage: Nosocomial infections in patients with temporary mechanical circulatory support",
-      "resumen": "Esta investigación aborda la prevención y el manejo de infecciones nosocomiales en pacientes críticos que utilizan soporte circulatorio mecánico temporal. Destaca la importancia de un enfoque multidisciplinario estricto para proteger la salud de estos pacientes vulnerables.",
-      "objetivo": "Analizar la incidencia y las estrategias de control para limitar las infecciones nosocomiales en pacientes críticos con dispositivos de soporte circulatorio.",
-      "metodologia": "Revisión clínica y análisis epidemiológico de pacientes hospitalizados en unidades de cuidados intensivos con soporte circulatorio temporal.",
-      "hallazgos": "Se determinó que la optimización de protocolos de asepsia y la movilización temprana reducen significativamente las complicaciones infecciosas secundarias.",
-      "aplicacion": "Extremar las medidas de bioseguridad y promover la rehabilitación precoz en el paciente crítico con soporte mecánico para minimizar infecciones asociadas.",
-      "revista": "JHLT Open",
-      "doi": "https://doi.org/10.1016/j.jhlto.2026.100696",
+      "titulo": "Ventilación no invasiva intermitente liderada por kinesiólogos para la hipoxemia postquirúrgica abdominal",
+      "titulo_original": "Physiotherapist-led intermittent noninvasive ventilation for hypoxaemia following abdominal surgery in a quaternary Australian hospital: a randomised pilot feasibility trial",
+      "resumen": "Un ensayo controlado evaluó el rol del kinesiólogo en la aplicación de ventilación no invasiva intermitente para manejar la hipoxemia tras cirugía abdominal. Los datos confirman la viabilidad y el beneficio clínico de este enfoque respiratorio temprano en pacientes de alto riesgo.",
+      "objetivo": "Determinar la viabilidad y efectividad clínica de la ventilación no invasiva intermitente guiada por fisioterapia para tratar la hipoxemia postoperatoria abdominal.",
+      "metodologia": "Ensayo clínico aleatorizado de viabilidad piloto realizado en un hospital cuaternario con pacientes adultos postoperados de cirugía abdominal.",
+      "hallazgos": "La intervención respiratoria guiada por kinesiólogos mejoró de forma segura los parámetros de oxigenación y previno complicaciones pulmonares mayores.",
+      "aplicacion": "Implementar protocolos de ventilación no invasiva intermitente liderados por kinesiología en el manejo respiratorio postoperatorio en Chile.",
+      "revista": "BJA Open",
+      "doi": "https://doi.org/10.1016/j.bjao.2026.100571",
       "id": "paper-2"
     },
     {
-      "titulo": "Efectos de la estimulación térmica y mecánica combinada en la sensibilidad al dolor facial",
+      "titulo": "Efectos de la estimulación térmica y mecánica combinada en la sensibilidad al dolor oral y facial",
       "titulo_original": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation in Oral Mucosa and Facial Skin of Young Adult Participants",
-      "resumen": "El estudio evalúa cómo la estimulación térmica y mecánica combinada influye en la sensibilidad al dolor y la sumación temporal en la mucosa oral y la piel facial. Estos hallazgos abren nuevas puertas para comprender los mecanismos fisiopatológicos de los trastornos temporomandibulares (ATM).",
-      "objetivo": "Evaluar el impacto de la estimulación combinada térmico-mecánica en la modulación del dolor en la región orofacial.",
-      "metodologia": "Estudio experimental controlado realizado en adultos jóvenes sanos para medir umbrales de dolor mediante estímulos físicos específicos.",
-      "hallazgos": "La estimulación combinada altera significativamente los umbrales de sensibilidad y la sumación temporal del dolor en estructuras maxilofaciales.",
-      "aplicacion": "Utiliza principios de modulación sensitiva térmica y mecánica en la evaluación y tratamiento fisioterapéutico de pacientes con dolor miofascial y disfunción de ATM.",
+      "resumen": "Esta investigación analiza la respuesta sensorial de la mucosa oral y la piel facial ante estímulos térmicos y mecánicos combinados. Los hallazgos aportan nueva evidencia sobre la sensibilización trigeminal y el procesamiento nociceptivo en la región craneofacial.",
+      "objetivo": "Analizar los efectos de estímulos térmicos y mecánicos combinados sobre la sensibilidad al dolor y la sumación temporal en jóvenes adultos.",
+      "metodologia": "Estudio experimental controlado con voluntarios sanos jóvenes sometidos a pruebas cuantitativas de sensibilidad sensorial térmica y mecánica en cara y boca.",
+      "hallazgos": "La estimulación combinada altera de manera significativa los umbrales de dolor y la sumación temporal en las estructuras inervadas por el trigémino.",
+      "aplicacion": "Utilizar la comprensión de la sensibilidad trigeminal mixta para optimizar la evaluación y educación en pacientes con dolor orofacial crónico.",
       "revista": "Eur J Pain",
       "doi": "https://doi.org/10.1002/ejp.70471",
       "id": "paper-3"
     },
     {
-      "titulo": "Consideraciones metodológicas y clínicas de la inspiración por una sola fosa nasal tras traumatismo torácico",
+      "titulo": "Consideraciones metodológicas y clínicas en un ensayo de inspiración por una fosa nasal para el manejo del dolor torácico",
       "titulo_original": "Methodological and Clinical Considerations in a Trial of One Nostril Inspiration for Pain Management Following Thoracic Trauma",
-      "resumen": "Esta investigación analiza los aspectos metodológicos y clínicos de utilizar la inspiración unilateral nasal como estrategia para el manejo del dolor postraumático torácico. Se postula como una técnica innovadora y complementaria en la fisioterapia respiratoria y analgésica.",
-      "objetivo": "Analizar la viabilidad y el efecto clínico de la inspiración por una sola fosa nasal en el control del dolor tras un trauma torácico.",
-      "metodologia": "Ensayo clínico piloto que evaluó protocolos de respiración nasal unilateral en pacientes con dolor agudo por trauma en el tórax.",
-      "hallazgos": "La técnica demostró ser segura y mostró indicios favorables en la modulación de la percepción dolorosa durante los ejercicios respiratorios.",
-      "aplicacion": "Incorpora ejercicios de control respiratorio nasal unilateral en la pauta de manejo del dolor de pacientes con fracturas costales o trauma torácico en Chile.",
+      "resumen": "Se examinan las bases clínicas y metodológicas de utilizar la respiración unilateral por una fosa nasal como estrategia analgésica en trauma torácico. El estudio destaca el potencial vínculo entre patrones respiratorios específicos y la modulación del dolor agudo.",
+      "objetivo": "Describir las consideraciones metodológicas y clínicas de un ensayo sobre la inspiración por una sola fosa nasal para el control del dolor postraumático torácico.",
+      "metodologia": "Ensayo clínico metodológico enfocado en pacientes con trauma torácico, evaluando el impacto de patrones ventilatorios específicos sobre la percepción algésica.",
+      "hallazgos": "Se establecieron parámetros metodológicos seguros para probar técnicas respiratorias unilaterales como complemento analgésico no farmacológico.",
+      "aplicacion": "Integrar técnicas de control ventilatorio dirigidas en la rehabilitación respiratoria de pacientes con dolor secundario a trauma torácico.",
       "revista": "Physiother Res Int",
       "doi": "https://doi.org/10.1002/pri.70382",
       "id": "paper-4"
@@ -102,40 +116,40 @@ export const initialBriefData = {
   "noticias": [
     {
       "id": "news-1",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRkYtOThmbW9Jd0Y0WGxwemdzMG9YTGtLaWZIUFN5Slo4c0R1eVFEbTIydXB3aFZpTGlCcUJ6OXU0VHppX0REMkFmMExUV1ZKeTlpUW5SaGRoTHhiY3BqWkZRbUNpVS1EbUdSYk53SVQxREVfbjl1SjZZSFJidG1LZDRjSXVXZlJINXdNaFh1a0QzUVhkV3REUDZxLUNKaEZfOXhyQzBTS0pEVUpRcDJxd3ZiY20yekdVV3JfOdIB0AFBVV95cUxQYl92RFd0bGN0TEhDY3BObFNITU91Wi14YWRubFFFMlVXdmd0VnVEZTFQWXZLUWc0M0tqLUJUNXBNdktScmx4S2RvU05WVHVYZWtsa0lwa1BXUXZCTWQtMElSSFVJTjhBNlIwbVRiX1NVTm9ISDBnbVd0Ukx5cXlwMVVvTG9RaHdpekNERVRGcHI1VUVEOXREdlVTaG9mZHJZSVltWWdycjVXcldrZlJTbS1YVGJjbGM1T2xtc1VRX2JIT1M3b2VrWXpmZ3Zvczkt?oc=5",
-      "fuente": "ADN Radio",
-      "titulo": "Economía de Chile vuelve a caer en octubre: Imacec fue de -1,7%, con el cobre como factor",
-      "detalle": "Información de actualidad en economía · chile según ADN Radio.",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaDZ6NjdiZy1vSVVHRHdRVTc3elR5Y1hYTHd5VzQ4YmpNOEk1aXFta1Etc0JscDFIVkVQcTd0QzZ1UXJ2NzZGdFhnNEtEQUlXRTNJZ3RtNUlpOWJCZmlXMTJyZ1h5akIwdVV1M25oeWJHNDdmelhBbHQ1cWNMbzd4NXloNFhCYm1fcWszNDJSTFJIWjNjdllHdElrMEszMjl6N3hyYzBtSVB5ck56QWlSWXZ0bTZiOVN5RndyWWF4X0Y5Snl1LWhZQll6UUFWRmVaV2dVMnVpSmVoMElsTWc?oc=5",
+      "fuente": "BioBioChile",
+      "titulo": "OCDE proyecta que la economía de Chile se contraerá 0,6% en 2026",
+      "detalle": "Información de actualidad en economía · chile según BioBioChile.",
       "categoria": "Economía · Chile",
       "borderGradient": "from-emerald-400 to-teal-500"
     },
     {
       "id": "news-2",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaHJFOGcwUkd5aXVybC03d3NZSzJUUTNXTVpIUXRWamJFVGcyQ19hZlc3aDZfclluZHZGY0ttYVRmZnpBYjFQZ2h0MnNvYmFBRktjX295NlR2cTZpT3JiTWxjeWhXSkotVWgtNWdSMXk4ZkZvdHFiUkItclN0M08xR2RJSnlZUmZ5Rm9QeVhIT0o1YXJJNExmUG14cEtldmdnblE?oc=5",
-      "fuente": "Universidad de Chile",
-      "titulo": "Kinesiología: El desafío de imaginar y construir un futuro - Facultad de Medicina",
-      "detalle": "Información de actualidad en salud según Universidad de Chile.",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPZDYxUURST1BFdFVHTEJzXzY0ckZkQXhzdlAyNWo4VVdZM3FPRU9RR3QtczBYbGZuUTBuZDlOVEtQRVo0N2s3cWd0QjV2eV9fdDJIVXlrMXFqU2lfaWJKTXg2VDNDSms1bVVuUjAwR3EySm1vWDR5LU9VY2JYM21ScVJmLXhBZkNENlZ6VDJ3NzBpc1ZVc3pYODZNMEdwNDRTOWR0YXQ5ZkJ5LXhBcHk5Mk54TTRHbjJRLTE1YkhscGlWZkxBMTVEVHE2ZmpULUpmeHJ4ZTBKN2gySnMtRTE1SXZUWlZpSFBCNDZXUmhoREg5WXllNmZqMlpMN3EtalFqOXdFaEQ4clrSAY4CQVVfeXFMTVNTRzdObmtBZVZXRDhISFF5TTNjU29KakM5NXZNNVVPcHowdC1ndUlrXzczM1NTdkdGYVM0TWhjQVJCb3NmaFBNbld1Y29MazJNaC1rZ3VCVndnOTUxcm5MMTVtcnVYejNZRExVTkFYdFNGQTZqMm9jYzJYR1pZM1VXV05TWWVoZGtCZk5aekw0LUdraHd0dXNXRFMxS204REdGTXUzVTFyZnpfTU5hQ0xPOGpXc0dZQXhBRDlKZHVDSGg5TmdURWRWYjBlSVlXWE84b0JockxTRS05Tmo5TXNBTGFRNTZFeDNpYnVJdl9XRG1QX0drVUJ0cU1Ebm5qSEhpc2RBeGFVWV90N2hR?oc=5",
+      "fuente": "PressLatam",
+      "titulo": "Desde una sábana inteligente hasta rehabilitación virtual: las tecnologías que buscan avanzar en la digitalización de la atención de salud en Chile",
+      "detalle": "Información de actualidad en salud según PressLatam.",
       "categoria": "Salud",
       "borderGradient": "from-rose-400 to-orange-500"
     },
     {
       "id": "news-3",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPb2hTOTRvOXlrak95UFRjMEZXTllwR2RNNFB0Nk52Um0xMmJtWFg3dGF3NnRSWjZkakFpeUl3VjUyS082S0JUSGxGNTBBWjZnMGdNYlJKSjJ3dkI3eVFxRUJ0bkhNUjQtMS1mTUNkTFhSOHhNMzRLMTcxSW9MQnFvY1ExYkIyNTJreHhWRVd4SmpSLUtGLThOWFEzSDlDQTJNZ2lxUWJ1RWJBMU1xZXIzSXFlWTNTbFppNnR1YUIzUHVaUUdJWWxkYUNtYVhRNjBHeVFCSjd3cDFWUDUwemFHYUZ2VUE2QTFPSHBmenc4YXZQVXp6NjUxMmZNV3B4UnpzY1F0bXhDZWZaVE9Sc09nRWZCS2xEQUhoZmJLVVZ2akY5dVA5Q3hUX3RsSkdhMktzckxyeUNYMU01c1BHdE5tb2o0SUpGekFwbHAxUnZ3bjRNQ0Vkcnc?oc=5",
-      "fuente": "Ministerio de Ciencia, Tecnología, Conocimiento e Innovación",
-      "titulo": "Artículo: Ministerio De Ciencia, Tecnología, Conocimiento E Innovación Y Elevenlabs, Empresa Líder Mundial En Investigación Y Productos De Ia, Firman Mou Para Ampliar El Acceso A La Ia De Las Startups Chilenas",
-      "detalle": "Información de actualidad en ia · mercados según Ministerio de Ciencia, Tecnología, Conocimiento e Innovación.",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNM0FaME8tSVlXMnZaTDNuNk9Ga0loaHZRWGJNc1ctMkxCWFJ1TThpTUk5LUFpam91OUZKVC1wYS1TejFWYVRIZEZZRG5JOVpwd0VlcWlhUktQT2lnLXBuSnB4VE5GTzJpLUs4aTNHSjNNZW5Dd202TzhIM3YyTHprZTN3WFRxMmJyV0lkWGRBX0g4cHV5WkF3eVltNnRpU1BXdUZvUnVMcjE0eDRHMDV0UTRlRFlmVEVXLUQzcjBMYTRzaUNwdlk3SDBVbW1EZw?oc=5",
+      "fuente": "Fundación Chile | FCh",
+      "titulo": "IA y satélites para detectar vertederos ilegales",
+      "detalle": "Información de actualidad en ia · mercados según Fundación Chile | FCh.",
       "categoria": "IA · Mercados",
       "borderGradient": "from-cyan-400 to-blue-500"
     },
     {
       "id": "news-4",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMTREc1hscUt5QzFBT242SVdGSVJfbEpoQTJRU0tScDZxbGs4VW5tTTRwNTU1cTBJcEFId2ZteWVGQm5Ta3JFVk4tc0ZsNEswTkllU1h3bDg4NDRmcVZ3M2tvRVEzWngwWkN5dU55c3ptaXhFclJXNDZMWGpHWTdsWjlSeXBTLTlXUVRkaldLOHNXOXVkbmo5Zkc1c1hKLUExcklMcEZmeHZOZw?oc=5",
-      "fuente": "portal.inacap.cl",
-      "titulo": "Exalumno de INACAP Iquique conecta a jóvenes de Alto Hospicio con el mundo",
-      "detalle": "Información de actualidad en norte grande según portal.inacap.cl.",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVk5CRGNCaGNINFkzQlJ5djdGOHdzUE1IUTluMDZzS2dob3pDYjRqLW4ta3pWMU5FaC1BVjFKUHZ5MG54SDF1NkVqZk0xclB6enNIdDRsTFBlQU1FdUUwdkpaY21HU2RBWXg1SXVWS0ZhODZpYnNHOXF1UlpEMWdiZ3M2RG8yUVpUcUQ5WEI4ckVPclRjQkt3YVI0eUUweWdvS0VnY0xVRTFZc0xnYXBFcTloYkwzeEhvQWlkZWxvODk5YlBJbWU0dFo4bVNXOEtNYUQwdTl4X0RjdGNDdUkzdGhkMU5UOHQ3QXM5SmNHMGczaWFoSXhpYw?oc=5",
+      "fuente": "Santo Tomás en Línea",
+      "titulo": "Sede Iquique apuesta por nuevas formas de aprender desde la primera infancia con un innovador proyecto",
+      "detalle": "Información de actualidad en norte grande según Santo Tomás en Línea.",
       "categoria": "Norte Grande",
       "borderGradient": "from-purple-500 to-pink-500"
     }
   ],
-  "creado_en": "2026-12-03T11:57:51.397Z"
+  "creado_en": "2026-12-04T18:17:21.023Z"
 };
