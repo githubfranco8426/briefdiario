@@ -1,115 +1,101 @@
 export const initialBriefData = {
-  "fecha": "2026-12-04",
+  "fecha": "2026-12-05",
   "usuario": "Franco",
   "subtitulo": "Brief diario · rehabilita.me",
-  "ciclo": "Día 4 · Segundo libre",
-  "ciclo_detalle": "Consultas 09:00–19:00",
+  "ciclo": "Día 1 · Turno Largo",
+  "ciclo_detalle": "UPC / Hospital 08:00–20:00",
   "versiculo": {
-    "id": "verse-4",
-    "texto": "Alzaré mis ojos a los montes; ¿de dónde vendrá mi socorro? Mi socorro viene de Jehová, que hizo los cielos y la tierra.",
-    "referencia": "Salmos 121:1-2",
-    "reflexion": "En medio del dinamismo de la jornada, eleva la mirada: el propósito de sanar y servir trasciende cada rutina médica."
+    "id": "verse-5",
+    "texto": "El corazón alegre es buena medicina; mas el espíritu triste seca los huesos.",
+    "referencia": "Proverbios 17:22",
+    "reflexion": "En turno largo de UPC: templanza en situaciones de alta complejidad y serenidad para acompañar a cada paciente crítico y su familia."
   },
   "agenda": [
     {
-      "id": "agenda-2026-12-04-1-clinica",
-      "hora": "09:00 – 19:00",
+      "id": "agenda-20261205-1-clinica",
+      "hora": "08:00 – 20:00",
       "tipo": "clinica",
       "lugar": "",
       "titulo": "Atención clínica"
-    },
-    {
-      "id": "agenda-2026-12-04-2-domicilio",
-      "hora": "11:30 – 12:30",
-      "tipo": "domicilio",
-      "lugar": "",
-      "titulo": "Atención a domicilio"
-    },
-    {
-      "id": "agenda-2026-12-04-3-seguimiento",
-      "hora": "17:00 – 18:00",
-      "tipo": "seguimiento",
-      "lugar": "",
-      "titulo": "Seguimiento profesional"
     }
   ],
   "ideas": [
     {
-      "hook": "¿Te duele la mandíbula y sientes que la anestesia del dentista nunca te hace efecto?",
-      "idea": "Slide 1: Presentar el problema del dolor de ATM y la anestesia. Slide 2: Explicar qué es la modulación condicionada del dolor según la ciencia reciente. Slide 3: Conectar la capacidad del sistema nervioso para procesar el dolor con el éxito clínico. Slide 4: Mostrar por qué una evaluación kinésica de la ATM cambia el abordaje. Slide 5: Consejos prácticos para preparar tu sistema nervioso. Slide 6: ¡Agenda tu evaluación hoy y síguenos para más tips de salud maxilofacial!",
+      "hook": "¿Sientes que te truena la mandíbula y el ultrasonido ya no te hace nada?",
+      "idea": "Slide 1: Hook sobre dolor de ATM. Slide 2: Qué dice la ciencia reciente (Zhou et al., 2027). Slide 3: Cómo actúa el ultrasonido terapéutico en el tejido miofascial. Slide 4: Beneficios en la apertura mandibular. Slide 5: Errores comunes al tratar la ATM. Slide 6: Comenta 'ATM' para recibir mi guía de evaluación kinésica.",
       "formato": "Carrusel 6 slides",
-      "base": "Braz Oral Res, 2026 (PMID: 43017982)",
+      "base": "Zhou X et al., Ultrasound Med Biol, 2027",
       "id": "idea-1"
     },
     {
-      "hook": "¿Sabías que los kinesiólogos podemos evitar que termines en UCI tras una cirugía de abdomen?",
-      "idea": "Video corto mostrando al especialista aplicando ventilación no invasiva intermitente en un contexto clínico. Explicar cómo la intervención respiratoria temprana previene la hipoxemia postquirúrgica. Destacar la importancia del rol kinésico en pacientes críticos y postoperados en Chile. Llamado a la acción: Comparte este video con alguien que vaya a operarse pronto.",
+      "hook": "¡La realidad virtual llegó a la Unidad de Paciente Crítico y kinesiología respiratoria!",
+      "idea": "Video dinámico mostrando cómo se usa la RV post cirugía abdominal. Explicar el estudio de Allam et al. (2026) sobre excursión diafragmática. Mostrar gráficos de fuerza muscular respiratoria. CTA: Sígueme para más innovación en kinesiología intensiva.",
       "formato": "Reel 30 s",
-      "base": "BJA Open, 2026 (PMID: 42518491)",
+      "base": "Allam NM et al., Phys Ther, 2026",
       "id": "idea-2"
     },
     {
-      "hook": "¿Por qué el frío y la presión empeoran tanto el dolor en tu cara y mandíbula?",
-      "idea": "Slide 1: Afirmación sobre la sensibilidad facial y la mucosa oral. Slide 2: Explicar cómo reacciona el nervio trigémino ante estímulos térmicos y mecánicos combinados. Slide 3: Presentar datos recientes sobre la sumación temporal del dolor. Slide 4: Relacionarlo con los trastornos de la ATM cotidianos. Slide 5: Claves de manejo kinésico para calmar el sistema trigeminal. Slide 6: Comenta 'ATM' si sufres de dolor crónico y te enviamos información.",
+      "hook": "¿Sabías que respirar mal puede empeorar el dolor de tu hombro congelado?",
+      "idea": "Slide 1: Afirmación disruptiva hombro + respiración. Slide 2: El estudio de Çelik Benli y Akçay Genal (2026). Slide 3: Relación entre el diafragma y la cintura escapular. Slide 4: Resultados en rango de movimiento. Slide 5: Un ejercicio respiratorio clave para probar hoy. Slide 6: Guarda este post si sufres de capsulitis adhesiva.",
       "formato": "Carrusel 6 slides",
-      "base": "Eur J Pain, 2027 (PMID: 43108644)",
+      "base": "Çelik Benli S et al., J Back Musculoskelet Rehabil, 2026",
       "id": "idea-3"
     },
     {
-      "hook": "¿Y si respirar por una sola fosa nasal pudiera calmar el dolor después de un golpe en el tórax?",
-      "idea": "Video demostrativo de un patrón respiratorio controlado unilateral (inspirar por una fosa nasal). Explicar de forma sencilla el estudio sobre manejo analgésico en trauma torácico. Mostrar cómo la kinesiología respiratoria utiliza herramientas innovadoras para el manejo del dolor agudo. Llamado a la acción: Guarda este reel y guíate por un kinesiólogo experto en pacientes críticos.",
+      "hook": "El secreto detrás del dolor facial y la sensibilidad del nervio trigémino",
+      "idea": "Video explicando cómo la estimulación térmica y mecánica altera el dolor en la cara y mucosa oral según Urata et al. (2027). Aplicación clínica directa para pacientes con bruxismo o neuralgia. CTA: Escríbeme por DM si tienes dolor facial crónico.",
       "formato": "Reel 30 s",
-      "base": "Physiother Res Int, 2027 (PMID: 43026175)",
+      "base": "Urata K et al., Eur J Pain, 2027",
       "id": "idea-4"
     }
   ],
   "papers": [
     {
-      "titulo": "La modulación condicionada del dolor se asocia con la eficacia de la anestesia en pacientes con trastornos temporomandibulares",
-      "titulo_original": "Conditioned pain modulation is associated with anesthesia efficacy in patients with temporomandibular disorder",
-      "resumen": "Este estudio investiga cómo la modulación condicionada del dolor impacta en la respuesta anestésica de pacientes con patología temporomandibular. Los resultados demuestran una correlación directa entre los mecanismos endógenos de control del dolor y el éxito del tratamiento local.",
-      "objetivo": "Evaluar la relación entre la modulación condicionada del dolor y la eficacia de la anestesia en pacientes con trastornos temporomandibulares.",
-      "metodologia": "Estudio clínico observacional en pacientes adultos diagnosticados con trastornos temporomandibulares para evaluar su umbral y modulación del dolor.",
-      "hallazgos": "Se identificó que una mejor modulación condicionada del dolor predice una mayor efectividad de los procedimientos anestésicos y analgésicos.",
-      "aplicacion": "Considerar la evaluación de la modulación del dolor antes de realizar intervenciones kinésicas invasivas o punción seca en pacientes con ATM.",
-      "revista": "Braz Oral Res",
-      "doi": "https://doi.org/10.1590/1807-3107bor-2026.vol40.092",
+      "titulo": "Ultrasonido terapéutico en el manejo del dolor por trastornos temporomandibulares",
+      "titulo_original": "Therapeutic Ultrasound for Pain Management in Temporomandibular Disorders: A Systematic Review of Clinical Evidence From Controlled and Prospective Studies",
+      "resumen": "Esta revisión sistemática evalúa la eficacia analgésica del ultrasonido terapéutico en pacientes con disfunción temporomandibular. Los resultados respaldan su uso clínico para reducir el dolor y mejorar la funcionalidad masticatoria.",
+      "objetivo": "Analizar la evidencia clínica de estudios controlados y prospectivos sobre el uso de ultrasonido terapéutico en trastornos temporomandibulares.",
+      "metodologia": "Revisión sistemática de estudios clínicos controlados y prospectivos publicados en la literatura científica.",
+      "hallazgos": "Se observa una reducción significativa del dolor y una mejora en los parámetros clínicos tras la aplicación del ultrasonido terapéutico.",
+      "aplicacion": "Integra el ultrasonido terapéutico como agente físico complementario en la pauta de fisioterapia para pacientes con dolor miofascial y articular de la ATM.",
+      "revista": "Ultrasound Med Biol",
+      "doi": "https://doi.org/10.1016/j.ultrasmedbio.2026.09.009",
       "id": "paper-1"
     },
     {
-      "titulo": "Ventilación no invasiva intermitente liderada por kinesiólogos para la hipoxemia postquirúrgica abdominal",
-      "titulo_original": "Physiotherapist-led intermittent noninvasive ventilation for hypoxaemia following abdominal surgery in a quaternary Australian hospital: a randomised pilot feasibility trial",
-      "resumen": "Un ensayo controlado evaluó el rol del kinesiólogo en la aplicación de ventilación no invasiva intermitente para manejar la hipoxemia tras cirugía abdominal. Los datos confirman la viabilidad y el beneficio clínico de este enfoque respiratorio temprano en pacientes de alto riesgo.",
-      "objetivo": "Determinar la viabilidad y efectividad clínica de la ventilación no invasiva intermitente guiada por fisioterapia para tratar la hipoxemia postoperatoria abdominal.",
-      "metodologia": "Ensayo clínico aleatorizado de viabilidad piloto realizado en un hospital cuaternario con pacientes adultos postoperados de cirugía abdominal.",
-      "hallazgos": "La intervención respiratoria guiada por kinesiólogos mejoró de forma segura los parámetros de oxigenación y previno complicaciones pulmonares mayores.",
-      "aplicacion": "Implementar protocolos de ventilación no invasiva intermitente liderados por kinesiología en el manejo respiratorio postoperatorio en Chile.",
-      "revista": "BJA Open",
-      "doi": "https://doi.org/10.1016/j.bjao.2026.100571",
+      "titulo": "Impacto de la realidad virtual en la excursión diafragmática tras cirugía abdominal",
+      "titulo_original": "Impact of virtual reality training on quality of life, diaphragmatic excursion, pulmonary function, and respiratory muscle strength after upper abdominal surgeries: a randomized controlled study",
+      "resumen": "Este estudio controlado aleatorizado demuestra que el entrenamiento con realidad virtual mejora significativamente la excursión diafragmática y la fuerza muscular respiratoria. Estos beneficios potencian la recuperación funcional postoperatoria en pacientes de cirugía abdominal alta.",
+      "objetivo": "Determinar el impacto del entrenamiento con realidad virtual sobre la función pulmonar, la fuerza muscular respiratoria y el diafragma en postoperatorio abdominal.",
+      "metodologia": "Ensayo clínico aleatorizado en pacientes sometidos a cirugías abdominales altas, comparando intervenciones convencionales versus entrenamiento con realidad virtual.",
+      "hallazgos": "El grupo de intervención mostró mejoras estadísticamente significativas en la función pulmonar, fuerza respiratoria y calidad de vida.",
+      "aplicacion": "Incorpora la realidad virtual en la rehabilitación respiratoria postoperatoria para mejorar la adherencia y optimizar la función diafragmática del paciente crítico.",
+      "revista": "Phys Ther",
+      "doi": "https://doi.org/10.1093/ptj/pzag106",
       "id": "paper-2"
     },
     {
-      "titulo": "Efectos de la estimulación térmica y mecánica combinada en la sensibilidad al dolor oral y facial",
-      "titulo_original": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation in Oral Mucosa and Facial Skin of Young Adult Participants",
-      "resumen": "Esta investigación analiza la respuesta sensorial de la mucosa oral y la piel facial ante estímulos térmicos y mecánicos combinados. Los hallazgos aportan nueva evidencia sobre la sensibilización trigeminal y el procesamiento nociceptivo en la región craneofacial.",
-      "objetivo": "Analizar los efectos de estímulos térmicos y mecánicos combinados sobre la sensibilidad al dolor y la sumación temporal en jóvenes adultos.",
-      "metodologia": "Estudio experimental controlado con voluntarios sanos jóvenes sometidos a pruebas cuantitativas de sensibilidad sensorial térmica y mecánica en cara y boca.",
-      "hallazgos": "La estimulación combinada altera de manera significativa los umbrales de dolor y la sumación temporal en las estructuras inervadas por el trigémino.",
-      "aplicacion": "Utilizar la comprensión de la sensibilidad trigeminal mixta para optimizar la evaluación y educación en pacientes con dolor orofacial crónico.",
-      "revista": "Eur J Pain",
-      "doi": "https://doi.org/10.1002/ejp.70471",
+      "titulo": "Efecto de los ejercicios respiratorios en la rehabilitación del hombro congelado",
+      "titulo_original": "The effect of breathing exercises on pain, range of motion and quality of life in frozen shoulder rehabilitation: A randomized controlled study",
+      "resumen": "Este ensayo clínico aleatorizado analiza cómo la incorporación de ejercicios respiratorios específicos mejora el rango de movimiento y reduce el dolor en pacientes con capsulitis adhesiva. Los hallazgos destacan la conexión clínica entre el control respiratorio y la biomecánica del hombro.",
+      "objetivo": "Evaluar el efecto de los ejercicios respiratorios sobre el dolor, la movilidad articular y la calidad de vida en pacientes con hombro congelado.",
+      "metodologia": "Ensayo clínico aleatorizado con pacientes diagnosticados de hombro congelado sometidos a protocolos de fisioterapia con énfasis respiratorio.",
+      "hallazgos": "Se evidenció una disminución del dolor y una ganancia superior en el rango de movimiento articular en el grupo con ejercicios respiratorios.",
+      "aplicacion": "Utiliza patrones de respiración diafragmática en la fase inicial de rehabilitación de extremidad superior para disminuir el tono simpático y facilitar la movilización del hombro.",
+      "revista": "J Back Musculoskelet Rehabil",
+      "doi": "https://doi.org/10.1177/10538127261500497",
       "id": "paper-3"
     },
     {
-      "titulo": "Consideraciones metodológicas y clínicas en un ensayo de inspiración por una fosa nasal para el manejo del dolor torácico",
-      "titulo_original": "Methodological and Clinical Considerations in a Trial of One Nostril Inspiration for Pain Management Following Thoracic Trauma",
-      "resumen": "Se examinan las bases clínicas y metodológicas de utilizar la respiración unilateral por una fosa nasal como estrategia analgésica en trauma torácico. El estudio destaca el potencial vínculo entre patrones respiratorios específicos y la modulación del dolor agudo.",
-      "objetivo": "Describir las consideraciones metodológicas y clínicas de un ensayo sobre la inspiración por una sola fosa nasal para el control del dolor postraumático torácico.",
-      "metodologia": "Ensayo clínico metodológico enfocado en pacientes con trauma torácico, evaluando el impacto de patrones ventilatorios específicos sobre la percepción algésica.",
-      "hallazgos": "Se establecieron parámetros metodológicos seguros para probar técnicas respiratorias unilaterales como complemento analgésico no farmacológico.",
-      "aplicacion": "Integrar técnicas de control ventilatorio dirigidas en la rehabilitación respiratoria de pacientes con dolor secundario a trauma torácico.",
-      "revista": "Physiother Res Int",
-      "doi": "https://doi.org/10.1002/pri.70382",
+      "titulo": "Efectos de la estimulación térmica y mecánica en la sensibilidad al dolor facial",
+      "titulo_original": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation in Oral Mucosa and Facial Skin of Young Adult Participants",
+      "resumen": "Este estudio examina cómo la estimulación combinada térmico-mecánica altera la sensibilidad al dolor y la sumación temporal en la mucosa oral y piel facial. Los resultados aportan nueva evidencia sobre el procesamiento nociceptivo trigeminal en adultos jóvenes.",
+      "objetivo": "Investigar los efectos de la estimulación térmica y mecánica combinada sobre los umbrales de dolor y la sumación temporal en la región orofacial.",
+      "metodologia": "Estudio experimental controlado en participantes adultos jóvenes evaluando la sensibilidad al dolor en mucosa oral y piel facial.",
+      "hallazgos": "La estimulación combinada genera modificaciones medibles en la percepción de la sensibilidad y los mecanismos de facilitación del dolor trigeminal.",
+      "aplicacion": "Considera la modulación térmica y mecánica al diseñar estrategias de desensibilización para síndromes de dolor orofacial crónico y patologías de la ATM.",
+      "revista": "Eur J Pain",
+      "doi": "https://doi.org/10.1002/ejp.70471",
       "id": "paper-4"
     }
   ],
@@ -143,13 +129,13 @@ export const initialBriefData = {
     },
     {
       "id": "news-4",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVk5CRGNCaGNINFkzQlJ5djdGOHdzUE1IUTluMDZzS2dob3pDYjRqLW4ta3pWMU5FaC1BVjFKUHZ5MG54SDF1NkVqZk0xclB6enNIdDRsTFBlQU1FdUUwdkpaY21HU2RBWXg1SXVWS0ZhODZpYnNHOXF1UlpEMWdiZ3M2RG8yUVpUcUQ5WEI4ckVPclRjQkt3YVI0eUUweWdvS0VnY0xVRTFZc0xnYXBFcTloYkwzeEhvQWlkZWxvODk5YlBJbWU0dFo4bVNXOEtNYUQwdTl4X0RjdGNDdUkzdGhkMU5UOHQ3QXM5SmNHMGczaWFoSXhpYw?oc=5",
-      "fuente": "Santo Tomás en Línea",
-      "titulo": "Sede Iquique apuesta por nuevas formas de aprender desde la primera infancia con un innovador proyecto",
-      "detalle": "Información de actualidad en norte grande según Santo Tomás en Línea.",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSmgza19QaGxlcHZkeS1Cd2FjVVRCeTg2WGsyOWxrR21xd0o2T19fYWRuM3RSb0V6RW9EeUI2NjdHUjFxNGpjVUlDT3ppWUs0bGVSdGhKeEpMd0Z6bkx3UUk0SWgzSklnUy1JOWpGYjBWRzFaRHhyN1AwUUdRY2VBZmJzbHcwbi1xbE95cjd3MXNrOFphZ2l3Tk1IOWFqYjVVeFJ0eTZmbw?oc=5",
+      "fuente": "Vilas Radio",
+      "titulo": "IQUIQUE: EN CALLE LAS ROSAS CONTINUARÁN LAS LICITACIONES DEL PROYECTO CALZADAS SUR",
+      "detalle": "Información de actualidad en norte grande según Vilas Radio.",
       "categoria": "Norte Grande",
       "borderGradient": "from-purple-500 to-pink-500"
     }
   ],
-  "creado_en": "2026-12-04T18:17:21.023Z"
+  "creado_en": "2026-12-05T18:20:43.199Z"
 };
