@@ -1,99 +1,99 @@
 export const initialBriefData = {
-  "fecha": "2026-12-06",
+  "fecha": "2026-12-07",
   "usuario": "Franco",
   "subtitulo": "Brief diario · rehabilita.me",
-  "ciclo": "Día 2 · Turno Noche",
-  "ciclo_detalle": "Ingreso 20:00 – Guardia nocturna",
+  "ciclo": "Día 3 · Saliente / Libre",
+  "ciclo_detalle": "Recuperación y fichas clínicas",
   "versiculo": {
-    "id": "verse-6",
-    "texto": "Clama a mí, y yo te responderé, y te enseñaré cosas grandes y ocultas que tú no conoces.",
-    "referencia": "Jeremías 33:3",
-    "reflexion": "En guardia nocturna: lucidez, paciencia y protección durante las horas de mayor demanda y vigilancia."
+    "id": "verse-7",
+    "texto": "Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones y vuestros pensamientos.",
+    "referencia": "Filipenses 4:7",
+    "reflexion": "Día saliente de guardia: tiempo para descansar el cuerpo, renovar el espíritu y organizar fichas clínicas con calma."
   },
   "agenda": [
     {
-      "id": "agenda-20261206-1-clinica",
-      "hora": "20:00 – 08:00",
-      "tipo": "clinica",
+      "id": "agenda-20261207-1-personal",
+      "hora": "08:00 – 08:15",
+      "tipo": "personal",
       "lugar": "",
-      "titulo": "Atención clínica"
+      "titulo": "Compromiso personal"
     }
   ],
   "ideas": [
     {
-      "hook": "¿Sabías que tu vejiga y la electroterapia avanzada están conectadas?",
-      "idea": "Slide 1: El dilema de la vejiga hiperactiva. Slide 2: ¿Qué son las corrientes diadinámicas? Slide 3: Comparación con el TENS convencional. Slide 4: Evidencia clínica reciente (Tedla et al., 2026). Slide 5: Aplicación práctica en neuromodulación. Slide 6: Síguenos para más evidencia en fisioterapia. Comenta 'INFO'.",
+      "hook": "¿Sabías que movilizar a un paciente crítico a tiempo puede salvarle la vida?",
+      "idea": "Slide 1: Hook impactante. Slide 2: Qué dice la nueva guía ASSOBBRAFIR. Slide 3: Beneficios de la movilización temprana en UCI. Slide 4: Prevención de la debilidad adquirida. Slide 5: El rol del kinesiólogo intensivista. Slide 6: Comenta 'UCI' y te envío el resumen.",
       "formato": "Carrusel 6 slides",
-      "base": "Efficacy of diadynamic currents versus transcutaneous electrical nerve stimulation...",
+      "base": "ASSOBRAFIR clinical practice guidelines in intensive care physical therapy (PMID: 42710394)",
       "id": "idea-1"
     },
     {
-      "hook": "¿Te duele la mandíbula? El dolor crónico no se siente igual en todo el músculo",
-      "idea": "Video corto mostrando cómo un músculo masticatorio tiene 'puntos calientes' de dolor distintos. Explicar el estudio de Oyarzo et al. (2026) sobre la variación de la sensibilidad a la presión en pacientes con ATM en Chile. Llamado a la acción: Agenda tu evaluación kinésica de ATM.",
+      "hook": "¿Te duele la mandíbula y no sabes por qué tu cara está tan sensible al tacto?",
+      "idea": "Reel dinámico explicando cómo la algometría y los umbrales de presión facial ayudan a diagnosticar la ATM con precisión científica. CTA: Agenda tu evaluación de ATM en Santiago.",
       "formato": "Reel 30 s",
-      "base": "Assessment of Variations of Pressure Sensitivity Within and Between Chronic Painful Jaw Muscles...",
+      "base": "Facial pressure pain thresholds in healthy Chinese adults (PMID: 42703050)",
       "id": "idea-2"
     },
     {
-      "hook": "¿Y si el reflujo estomacal se pudiera tratar respirando mejor?",
-      "idea": "Slide 1: ¿Sufres de reflujo y ya no sabes qué hacer? Slide 2: El rol clave del diafragma como esfínter natural. Slide 3: ¿Cómo la respiración diafragmática reduce los síntomas? Slide 4: Respaldado por la revisión de Semwal et al. (2026). Slide 5: Ejercicio práctico de respiración para probar hoy. Slide 6: Comparte este post con quien sufra de acidez.",
+      "hook": "¿Entrenar tus brazos puede ayudarte a respirar mejor si tienes traqueostomía?",
+      "idea": "Slide 1: ¿Mover los brazos mejora el aire? Slide 2: El estudio revelador en pacientes con traqueostomía. Slide 3: Conexión entre cintura escapular y músculos respiratorios. Slide 4: Resultados del ensayo clínico cruzado. Slide 5: Aplicación práctica en kinesiología respiratoria. Slide 6: ¡Comparte este dato clínico!",
       "formato": "Carrusel 6 slides",
-      "base": "Diaphragmatic Breathing as an Adjunctive Approach in Gastroesophageal Reflux Disease...",
+      "base": "Evaluating the impact of upper limb training on respiratory function in long-term tracheostomy patients (PMID: 42934624)",
       "id": "idea-3"
     },
     {
-      "hook": "¿Cómo reacciona tu cara al frío y al dolor al mismo tiempo?",
-      "idea": "Video explicando el estudio de Urata et al. (2027) sobre estimulación térmica y mecánica combinada en la piel facial y mucosa oral. Mostrar cómo el nervio trigeminal procesa estos estímulos. Llamado a la acción: ¿Sufres de dolor facial crónico? Escríbenos por DM.",
+      "hook": "¿Por qué el frío y la presión empeoran el dolor de tu mandíbula?",
+      "idea": "Reel explicando la estimulación térmico-mecánica y cómo el sistema trigeminal procesa el dolor orofacial y la ATM. CTA: Sígueme para más evidencia en dolor orofacial.",
       "formato": "Reel 30 s",
-      "base": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation...",
+      "base": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation (PMID: 43108644)",
       "id": "idea-4"
     }
   ],
   "papers": [
     {
-      "titulo": "Eficacia de las corrientes diadinámicas versus TENS en la estimulación tibial transcutánea",
-      "titulo_original": "Efficacy of diadynamic currents versus transcutaneous electrical nerve stimulation for transcutaneous tibial nerve stimulation in subjects with overactive bladder syndrome: A double-blind randomized controlled trial",
-      "resumen": "Este ensayo clínico evaluó modalidades electroterapéuticas para el síndrome de vejiga hiperactiva comparando corrientes diadinámicas y TENS. Los resultados aportan evidencia sobre la modulación del sistema nervioso autónomo y periférico mediante agentes físicos.",
-      "objetivo": "Comparar la eficacia clínica entre corrientes diadinámicas y TENS en pacientes con síndrome de vejiga hiperactiva.",
-      "metodologia": "Ensayo clínico aleatorizado doble ciego realizado en pacientes diagnosticados con síndrome de vejiga hiperactiva.",
-      "hallazgos": "Se observaron diferencias significativas en la respuesta sintomática según la modalidad de estimulación eléctrica utilizada.",
-      "aplicacion": "Considerar el uso de electroterapia avanzada y neuromodulación periférica como herramienta complementaria en la rehabilitación de suelo pélvico y disfunciones autonómicas.",
-      "revista": "PLoS One",
-      "doi": "https://doi.org/10.1371/journal.pone.0362118",
+      "titulo": "Guías de práctica clínica de ASSOBRAFIR: estrategias de rehabilitación en adultos críticamente enfermos",
+      "titulo_original": "ASSOBRAFIR clinical practice guidelines in intensive care physical therapy: Rehabilitation strategies in critically ill adults",
+      "resumen": "Nuevas directrices basadas en evidencia para optimizar los protocolos de fisioterapia en pacientes críticos adultos en unidades de cuidados intensivos. Se abordan enfoques de movilización temprana y estrategias de rehabilitación integral.",
+      "objetivo": "Establecer recomendaciones clínicas estandarizadas para la rehabilitación física de adultos en estado crítico.",
+      "metodologia": "Guía de práctica clínica basada en una revisión sistemática exhaustiva de la literatura en adultos críticamente enfermos.",
+      "hallazgos": "Se identificaron intervenciones clave que reducen la debilidad adquirida en UCI y acortan la estancia hospitalaria.",
+      "aplicacion": "Implementar estas pautas en la UCI para estandarizar el manejo kinésico respiratorio y motor del paciente crítico en Chile.",
+      "revista": "Braz J Phys Ther",
+      "doi": "https://doi.org/10.1016/j.bjpt.2026.101635",
       "id": "paper-1"
     },
     {
-      "titulo": "Evaluación de las variaciones en la sensibilidad a la presión en músculos mandibulares con dolor crónico",
-      "titulo_original": "Assessment of Variations of Pressure Sensitivity Within and Between Chronic Painful Jaw Muscles-A Case-Control Clinical Study",
-      "resumen": "Este estudio de casos y controles investigó los patrones de sensibilidad a la presión dentro y entre los músculos masticatorios dolorosos crónicos. Los hallazgos destacan la heterogeneidad espacial de la hiperalgesia en pacientes con disfunción temporomandibular (ATM).",
-      "objetivo": "Evaluar las variaciones espaciales de la sensibilidad a la presión en la musculatura masticatoria con dolor crónico.",
-      "metodologia": "Estudio clínico de casos y controles enfocado en la evaluación algométricas de los músculos mandibulares.",
-      "hallazgos": "Existen diferencias notables en la distribución de la sensibilidad dolorosa dentro de un mismo músculo y entre diferentes grupos musculares masticatorios.",
-      "aplicacion": "En la clínica de ATM en Chile, debemos realizar una palpación algométrica detallada y sectorizada, evitando asumir un patrón de dolor homogéneo en el paciente bruxista o con dolor miofascial.",
-      "revista": "Eur J Pain",
-      "doi": "https://doi.org/10.1002/ejp.70423",
+      "titulo": "Umbrales de dolor a la presión facial en adultos sanos: distribuciones y factores asociados",
+      "titulo_original": "Facial pressure pain thresholds in healthy Chinese adults: Distributions and associated factors",
+      "resumen": "Investigación sobre la distribución de los umbrales de dolor a la presión en la región facial de adultos sanos. Los datos aportan valores de referencia anatómicos clave para la evaluación clínica.",
+      "objetivo": "Determinar los umbrales de dolor por presión en la musculatura facial y su relación con diversos factores asociados.",
+      "metodologia": "Estudio observacional y transversal con una cohorte de adultos sanos evaluados mediante algometría de presión facial.",
+      "hallazgos": "Se establecieron diferencias significativas en los umbrales según el sitio anatómico y variables demográficas.",
+      "aplicacion": "Utilizar estos parámetros de normalidad en la evaluación kinésica de pacientes con trastornos temporomandibulares (ATM) y dolor orofacial.",
+      "revista": "Cranio",
+      "doi": "https://doi.org/10.1080/08869634.2026.2725144",
       "id": "paper-2"
     },
     {
-      "titulo": "La respiración diafragmática como enfoque adjunto en la enfermedad por reflujo gastroesofágico",
-      "titulo_original": "Diaphragmatic Breathing as an Adjunctive Approach in Gastroesophageal Reflux Disease: Narrative Review of Its Mechanistic Basis and Clinical Evidence",
-      "resumen": "Esta revisión narrativa analiza cómo el entrenamiento de la musculatura inspiratoria y la respiración diafragmática mejoran la función de la unión esofagogástrica. Se establece un vínculo biomecánico directo entre el control respiratorio y la reducción de síntomas digestivos.",
-      "objetivo": "Revisar las bases mecánicas y la evidencia clínica del uso de la respiración diafragmática en el reflujo gastroesofágico.",
-      "metodologia": "Revisión narrativa de literatura científica sobre fisiología respiratoria y trastornos gastrointestinales.",
-      "hallazgos": "El fortalecimiento y la optimización del patrón diafragmático aumentan la presión del esfínter esofágico inferior y reducen los episodios de reflujo.",
-      "aplicacion": "Incorporar ejercicios de reeducación diafragmática en pacientes críticos o ambulatorios con comorbilidades respiratorias y digestivas, optimizando la presión abdominal y la estabilidad del tronco.",
-      "revista": "Adv Mind Body Med",
-      "doi": "https://pubmed.ncbi.nlm.nih.gov/42735091/",
+      "titulo": "Evaluación del impacto del entrenamiento de extremidades superiores en la función respiratoria de pacientes con traqueostomía de larga duración",
+      "titulo_original": "Evaluating the impact of upper limb training on respiratory function in long-term tracheostomy patients: a preliminary single-center, randomized crossover study",
+      "resumen": "Estudio piloto que analiza cómo el entrenamiento físico de los brazos influye positivamente en la capacidad respiratoria de pacientes traqueostomizados crónicos. Demuestra una interacción directa entre la musculatura escapular y la mecánica ventilatoria.",
+      "objetivo": "Evaluar el efecto del entrenamiento de extremidades superiores sobre la función respiratoria en pacientes con traqueostomía prolongada.",
+      "metodologia": "Ensayo clínico cruzado, aleatorizado y unicéntrico en pacientes adultos con traqueostomía de larga evolución.",
+      "hallazgos": "El entrenamiento específico mejoró significativamente los parámetros de función respiratoria y tolerancia al esfuerzo.",
+      "aplicacion": "Incorporar ejercicios de extremidades superiores en la pauta de rehabilitación de pacientes respiratorios crónicos y traqueostomizados.",
+      "revista": "BMC Pulm Med",
+      "doi": "https://doi.org/10.1186/s12890-026-04533-3",
       "id": "paper-3"
     },
     {
-      "titulo": "Efectos de la estimulación térmica y mecánica combinada en la sensibilidad al dolor orofacial",
+      "titulo": "Efectos de la estimulación térmica-mecánica combinada en la sensibilidad al dolor y suma temporal en la mucosa oral y piel facial",
       "titulo_original": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation in Oral Mucosa and Facial Skin of Young Adult Participants",
-      "resumen": "Este estudio investigó el impacto de estímulos térmicos y mecánicos combinados sobre la sensibilidad al dolor y la sumación temporal en la mucosa oral y piel facial. Los resultados demuestran cómo interactúan las vías nociceptivas trigeminales bajo estímulos multimodales.",
-      "objetivo": "Determinar el efecto de la estimulación combinada térmico-mecánica en la sensibilidad dolorosa facial y de la mucosa oral.",
-      "metodologia": "Estudio experimental controlado en adultos jóvenes sanos mediante pruebas sensoriales cuantitativas (QST) faciales.",
-      "hallazgos": "La aplicación combinada de estímulos altera significativamente los umbrales de dolor y los fenómenos de facilitación central trigeminal.",
-      "aplicacion": "Comprender la modulación sensitiva trigeminal ayuda a diseñar mejores estrategias de fisioterapia desensibilizante en pacientes con dolor orofacial crónico y neuralgia.",
+      "resumen": "Análisis experimental sobre cómo los estímulos combinados térmicos y mecánicos alteran la percepción del dolor y la facilitación central en la zona trigeminal. Los resultados ayudan a comprender mejor los mecanismos de sensibilización en dolor orofacial.",
+      "objetivo": "Investigar el impacto de la estimulación combinada térmico-mecánica sobre la sensibilidad y suma temporal del dolor en jóvenes.",
+      "metodologia": "Estudio experimental controlado en adultos jóvenes sanos sometidos a pruebas cuantitativas de sensibilidad sensorial.",
+      "hallazgos": "La estimulación combinada modifica de forma medible la respuesta nociceptiva y los fenómenos de suma temporal trigeminal.",
+      "aplicacion": "Considerar estos mecanismos neurofisiológicos al diseñar terapias físicas para el dolor mandibular y cervical crónico.",
       "revista": "Eur J Pain",
       "doi": "https://doi.org/10.1002/ejp.70471",
       "id": "paper-4"
@@ -102,19 +102,19 @@ export const initialBriefData = {
   "noticias": [
     {
       "id": "news-1",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPaDZ6NjdiZy1vSVVHRHdRVTc3elR5Y1hYTHd5VzQ4YmpNOEk1aXFta1Etc0JscDFIVkVQcTd0QzZ1UXJ2NzZGdFhnNEtEQUlXRTNJZ3RtNUlpOWJCZmlXMTJyZ1h5akIwdVV1M25oeWJHNDdmelhBbHQ1cWNMbzd4NXloNFhCYm1fcWszNDJSTFJIWjNjdllHdElrMEszMjl6N3hyYzBtSVB5ck56QWlSWXZ0bTZiOVN5RndyWWF4X0Y5Snl1LWhZQll6UUFWRmVaV2dVMnVpSmVoMElsTWc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQM3JSZllzM2xZWkZkSDJodUU2cnVRUktkdjFfNkhoc3lNRzJVbnZtT01Tb1NyVzR6UVFDM1Yzdy1NbHp0X3ZiRElGVHFDSVUtT0o3eHlNcFFSM3pnMTRzcUpTOWdFS09VTU11c2tLbHBBN0dDcTdvb2JlREY3elRidy1rSm5VWl9FU0c0S0dlbFQtUGZQT2h4WmE0dlE0dFN2b0xNcTZwelFhemkyUUR4ZTNTTU01OEpGbXZXbGZ4RVpheWRldzBkMnRvZERIblY2bXV0Mm5sT0ZrU0tDVy14clUwVHNleUlJdU4tVmRlb01MVVJhY3NBRnRtRFU1ZG5TX195ZGlB?oc=5",
       "fuente": "BioBioChile",
-      "titulo": "OCDE proyecta que la economía de Chile se contraerá 0,6% en 2026",
+      "titulo": "Argentina entra en disputa con Chile por logística para exportación ante megaproyecto minero",
       "detalle": "Información de actualidad en economía · chile según BioBioChile.",
       "categoria": "Economía · Chile",
       "borderGradient": "from-emerald-400 to-teal-500"
     },
     {
       "id": "news-2",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPZDYxUURST1BFdFVHTEJzXzY0ckZkQXhzdlAyNWo4VVdZM3FPRU9RR3QtczBYbGZuUTBuZDlOVEtQRVo0N2s3cWd0QjV2eV9fdDJIVXlrMXFqU2lfaWJKTXg2VDNDSms1bVVuUjAwR3EySm1vWDR5LU9VY2JYM21ScVJmLXhBZkNENlZ6VDJ3NzBpc1ZVc3pYODZNMEdwNDRTOWR0YXQ5ZkJ5LXhBcHk5Mk54TTRHbjJRLTE1YkhscGlWZkxBMTVEVHE2ZmpULUpmeHJ4ZTBKN2gySnMtRTE1SXZUWlZpSFBCNDZXUmhoREg5WXllNmZqMlpMN3EtalFqOXdFaEQ4clrSAY4CQVVfeXFMTVNTRzdObmtBZVZXRDhISFF5TTNjU29KakM5NXZNNVVPcHowdC1ndUlrXzczM1NTdkdGYVM0TWhjQVJCb3NmaFBNbld1Y29MazJNaC1rZ3VCVndnOTUxcm5MMTVtcnVYejNZRExVTkFYdFNGQTZqMm9jYzJYR1pZM1VXV05TWWVoZGtCZk5aekw0LUdraHd0dXNXRFMxS204REdGTXUzVTFyZnpfTU5hQ0xPOGpXc0dZQXhBRDlKZHVDSGg5TmdURWRWYjBlSVlXWE84b0JockxTRS05Tmo5TXNBTGFRNTZFeDNpYnVJdl9XRG1QX0drVUJ0cU1Ebm5qSEhpc2RBeGFVWV90N2hR?oc=5",
-      "fuente": "PressLatam",
-      "titulo": "Desde una sábana inteligente hasta rehabilitación virtual: las tecnologías que buscan avanzar en la digitalización de la atención de salud en Chile",
-      "detalle": "Información de actualidad en salud según PressLatam.",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTElRY0tzWjdyanZCb3Q4cEV3MjFkdFo2SzNGMXNTZ2FTRnhjWTRuVVRidWV1UTRGNTY2RFZvVmdkZkJMYVl3cU9mREYyM281N2p2ZW9Gc0FFRi13b0UyUndYQWVXamhMSVk2aHV0Y01VZk5LdldxQ2pPcmFnMm1pTjlPZ1lwWDRRcXFUdGFLWFZfdjFjTXVfSjZpQUgzZnlHenA5VWxhaHdVeE8takRRZ3BtTEVXWlJ2U2xWeTdaWGZhcng1cUsyZUw1TERzY0JZRHpaZG5PalhlWHMtTi1aRjZaVTVzalkwaTVMS2NDQTItM3c1dmFPLVg2SHRuNGpaQUZtaDhn?oc=5",
+      "fuente": "The Clinic",
+      "titulo": "Sábanas inteligentes, rehabilitación virtual e inteligencia artificial: las tecnologías que buscan transformar la atención de salud en Chile",
+      "detalle": "Información de actualidad en salud según The Clinic.",
       "categoria": "Salud",
       "borderGradient": "from-rose-400 to-orange-500"
     },
@@ -129,13 +129,13 @@ export const initialBriefData = {
     },
     {
       "id": "news-4",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNXpjZmowckpPRXJDQm9WeW9KbTRrY3NwcnJ3RnVpcTdSTEN3a0RYN25sNXNQUVBlZ3VTeHBqNGRUSy1oYngxdlRCM1lLajctVVRiclR3MTR6VFdwLVpSdlViWnBnTEkxUmswMThWQW5HV3NjSGV1Y2ItT3VsbzRGeGZtaml0eTBxY0IxYURSZHJUTzhucWVaUDFqbHBNQQ?oc=5",
-      "fuente": "PortalPortuario",
-      "titulo": "Transferencia de carga en Puerto de Iquique crece 4% a octubre de 2026",
-      "detalle": "Información de actualidad en norte grande según PortalPortuario.",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNek5pdmFGc3Vsd3NUYlJxNGV1djZKTFE1S29vZmxZMHdUYS16VXJyWjh4T2U5UVNraXFFVWNrNEVMUENCSVlrNjdRYXpyT1BGYmxnT2o1WnNyb09IS0otbFhUT21tLU15Qks5eEtUZlFTdS1iRk11R0FyN2l4QlRkd19oVUNCNFRxUzNkSXZsa1JyR1c5eC1YTmpHN0lOX25hOThINTJEZ1ZLdFFRcVpNQlE5X1lBOXpSTEwxdkkzc1VxU2VXQWdCOGphN29SRHd5X29SSUhjcHhpc09jZ0Ewd01QWG41UW9TSm93THZ1TzdvZW5CaGRPYnEyX2d3ZnJELUJCT0RjenRZaWMt?oc=5",
+      "fuente": "BioBioChile",
+      "titulo": "Muere Myrta Dubost, exalcaldesa de Iquique que lideró la comuna durante dictadura y democracia",
+      "detalle": "Información de actualidad en norte grande según BioBioChile.",
       "categoria": "Norte Grande",
       "borderGradient": "from-purple-500 to-pink-500"
     }
   ],
-  "creado_en": "2026-12-06T18:08:07.051Z"
+  "creado_en": "2026-12-07T23:11:28.070Z"
 };
