@@ -1,99 +1,99 @@
 export const initialBriefData = {
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-11",
   "usuario": "Franco",
   "subtitulo": "Brief diario · rehabilita.me",
-  "ciclo": "Día 2 · Turno Noche",
-  "ciclo_detalle": "Ingreso 20:00 – Guardia nocturna",
+  "ciclo": "Día 3 · Saliente / Libre",
+  "ciclo_detalle": "Recuperación y fichas clínicas",
   "versiculo": {
-    "id": "verse-4",
-    "texto": "Alzaré mis ojos a los montes; ¿de dónde vendrá mi socorro? Mi socorro viene de Jehová, que hizo los cielos y la tierra.",
-    "referencia": "Salmos 121:1-2",
-    "reflexion": "En guardia nocturna: lucidez, paciencia y protección durante las horas de mayor demanda y vigilancia."
+    "id": "verse-5",
+    "texto": "El corazón alegre es buena medicina; mas el espíritu triste seca los huesos.",
+    "referencia": "Proverbios 17:22",
+    "reflexion": "Día saliente de guardia: tiempo para descansar el cuerpo, renovar el espíritu y organizar fichas clínicas con calma."
   },
   "agenda": [
     {
-      "id": "agenda-20261211-1-personal",
-      "hora": "08:00 – 08:15",
-      "tipo": "personal",
+      "id": "agenda-20261212-1-disponibilidad",
+      "hora": "09:00 – 13:00",
+      "tipo": "disponibilidad",
       "lugar": "",
-      "titulo": "Compromiso personal"
+      "titulo": "Cupo disponible"
     }
   ],
   "ideas": [
     {
-      "hook": "¿Sabías que se puede movilizar a un paciente crítico con balón de contrapulsación aórtica?",
-      "idea": "1. Muestra un dispositivo simulado o infografía de UCI.\n2. Explica el mito de que los tubos femorales impiden la movilidad.\n3. Presenta los datos del paper de Velazquez et al.\n4. Cierra destacando la importancia del equipo kinesiológico en la UCI.\n5. CTA: Comenta qué opinas de la movilización precoz.",
-      "formato": "Reel 30 s",
-      "base": "PMID: 42202153",
+      "hook": "¿Sabías que toser y hacer respiraciones profundas puede ganarle a un espirómetro en la UCI?",
+      "idea": "Slide 1: Mito vs Realidad respiratoria. Slide 2: Qué dice la nueva evidencia de 2026. Slide 3: Ventajas de la tos dirigida. Slide 4: Cuándo usar espirometría. Slide 5: El rol del kinesiólogo respiratorio crítico. Slide 6: Guárdate este tip y sígueme para más evidencia.",
+      "formato": "Carrusel 6 slides",
+      "base": "Coughing and Deep Breathing vs. Incentive Spirometry",
       "id": "idea-1"
     },
     {
-      "hook": "¿Problemas para tragar después de un ACV? La solución podría estar en el entrenamiento muscular",
-      "idea": "Slide 1: ¿Disfagia post-ACV?\nSlide 2: El impacto en la nutrición y vía aérea.\nSlide 3: ¿Qué dice la nueva ciencia? (Pastor-Benavente et al.).\nSlide 4: Beneficios del entrenamiento muscular específico.\nSlide 5: Rol clave de la fonoaudiología y kinesiología.\nSlide 6: Guarda este post y compártelo.",
-      "formato": "Carrusel 6 slides",
-      "base": "PMID: 42014247",
+      "hook": "El gran peligro oculto en pacientes críticos con soporte mecánico que nadie te cuenta",
+      "idea": "Video dinámico explicando cómo prevenir infecciones nosocomiales manteniendo una movilización precoz segura y rigurosos protocolos de higiene en la UCI chilena. CTA: Comenta tu experiencia en turnos UCI.",
+      "formato": "Reel 30 s",
+      "base": "Limiting collateral damage: Nosocomial infections in patients with temporary mechanical circulatory support",
       "id": "idea-2"
     },
     {
-      "hook": "¿Por qué te duele la mandíbula? La ciencia del sistema trigeminal al descubierto",
-      "idea": "1. Muestra la zona facial y habla del dolor ATM.\n2. Explica cómo el frío y la presión alteran el sistema nervioso (Urata et al.).\n3. Relaciona esto con pacientes con bruxismo o dolor miofascial.\n4. Brinda un tip rápido de relajación mandibular.\n5. CTA: Sígueme para más consejos sobre ATM.",
-      "formato": "Reel 30 s",
-      "base": "PMID: 43108644",
+      "hook": "¿Te duele la mandíbula y sientes que el calor o el frío empeoran tu ATM?",
+      "idea": "Slide 1: El misterio del dolor orofacial. Slide 2: Cómo reacciona la piel facial y la mucosa oral a estímulos térmicos. Slide 3: El rol del nervio trigémino. Slide 4: Cómo aplicamos esto en kinesiología ATM. Slide 5: Ejercicio práctico de liberación. Slide 6: Agendá tu evaluación en Santiago.",
+      "formato": "Carrusel 6 slides",
+      "base": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation",
       "id": "idea-3"
     },
     {
-      "hook": "¿Respirar por una sola fosa nasal puede calmar el dolor de una fractura de costilla?",
-      "idea": "Slide 1: Dolor torácico y respiración.\nSlide 2: El reto clínico en pacientes con trauma.\nSlide 3: El estudio de Petrosyan sobre inspiración unilateral.\nSlide 4: ¿Cómo influye en el sistema nervioso?\nSlide 5: Aplicación práctica en kinesiología respiratoria.\nSlide 6: Comenta si conocías esta técnica.",
-      "formato": "Carrusel 6 slides",
-      "base": "PMID: 43026175",
+      "hook": "¿Respirar por una sola fosa nasal quita el dolor después de un golpe en el tórax?",
+      "idea": "Video corto mostrando la técnica de inspiración unilateral en pacientes con trauma de tórax, explicando cómo modula el sistema nervioso central para calmar el dolor sin fármacos. CTA: Compártelo con colegas de urgencia.",
+      "formato": "Reel 30 s",
+      "base": "Methodological and Clinical Considerations in a Trial of One Nostril Inspiration for Pain Management",
       "id": "idea-4"
     }
   ],
   "papers": [
     {
-      "titulo": "Implementación de un programa de movilidad en pacientes pretrasplante con balón de contrapulsación aórtica femoral",
-      "titulo_original": "Implementing a Mobility Program for Pretransplant Patients With Femoral Intra-Aortic Balloon Pump: A Nurse-Led Initiative Quality Improvement Approach",
-      "resumen": "Este estudio evalúa la seguridad y viabilidad de la movilización temprana en pacientes críticos que utilizan un balón de contrapulsación femoral previo a un trasplante. Los resultados demuestran que mantener activa la movilidad en esta población frágil previene el desacondicionamiento neuromuscular severo.",
-      "objetivo": "Evaluar el impacto clínico de un programa de movilidad precoz liderado por personal clínico en pacientes críticos con asistencia ventricular femoral.",
-      "metodologia": "Estudio de mejora de la calidad enfocado en pacientes adultos en lista de espera de trasplante con soporte circulatorio mecánico femoral.",
-      "hallazgos": "La implementación de protocolos de movilidad en pacientes críticos con dispositivos femorales es segura y no incrementa las complicaciones vasculares.",
-      "aplicacion": "Como kinesiólogos intensivistas, debemos evaluar la viabilidad de movilizar tempranamente a pacientes críticos complejos bajo protocolos multidisciplinarios estrictos.",
-      "revista": "Crit Care Nurs Q",
-      "doi": "https://doi.org/10.1097/CNQ.0000000000000609",
+      "titulo": "Tos y respiración profunda versus espirometría incentivada en intervenciones de enfermería",
+      "titulo_original": "Coughing and Deep Breathing vs. Incentive Spirometry Nursing Interventions: A Retrospective Analysis",
+      "resumen": "Este análisis retrospectivo compara la eficacia clínica de la tos asistida y la respiración profunda frente al uso de espirometría incentivada. Los resultados ofrecen una guía valiosa para la optimización de la higiene bronquial en pacientes hospitalizados.",
+      "objetivo": "Comparar la efectividad de las técnicas de respiración profunda y tos versus la espirometría incentivada en el ámbito clínico.",
+      "metodologia": "Análisis retrospectivo de registros clínicos de pacientes sometidos a intervenciones de expansión pulmonar.",
+      "hallazgos": "Se identificaron diferencias clínicamente relevantes en la recuperación de la capacidad pulmonar según la técnica kinésica aplicada.",
+      "aplicacion": "Integra la tos dirigida y la respiración profunda como pilares fundamentales en la expansión pulmonar cuando el paciente no tolere el espirómetro.",
+      "revista": "Am J Nurs",
+      "doi": "https://doi.org/10.1097/AJN.0000000000000418",
       "id": "paper-1"
     },
     {
-      "titulo": "Eficacia del entrenamiento de los músculos deglutorios para el tratamiento de la disfagia post-accidente cerebrovascular",
-      "titulo_original": "Efficacy of swallowing muscle training for the treatment of patients with post-stroke dysphagia: A systematic review and meta-analysis",
-      "resumen": "Esta revisión sistemática y metaanálisis analiza el impacto del entrenamiento muscular específico sobre la recuperación de la deglución en pacientes tras un ACV. Se observa una mejoría significativa en la funcionalidad y seguridad al tragar tras las intervenciones dirigidas.",
-      "objetivo": "Determinar la efectividad clínica de las terapias de fortalecimiento muscular en pacientes que sufren de disfagia secundaria a un evento cerebrovascular.",
-      "metodologia": "Revisión sistemática y metaanálisis de ensayos clínicos controlados sobre terapias deglutorias en pacientes post-ACV.",
-      "hallazgos": "El entrenamiento resistido de la musculatura deglutoria mejora significativamente la función faríngea y reduce el riesgo de aspiración pulmonar.",
-      "aplicacion": "Integra ejercicios específicos de la musculatura suprahioidea y respiratoria en pacientes post-ACV para acelerar su rehabilitación integral.",
-      "revista": "Eur Ann Otorhinolaryngol Head Neck Dis",
-      "doi": "https://doi.org/10.1016/j.anorl.2026.03.005",
+      "titulo": "Limitando el daño colateral: infecciones nosocomiales en pacientes con soporte circulatorio mecánico temporal",
+      "titulo_original": "Limiting collateral damage: Nosocomial infections in patients with temporary mechanical circulatory support",
+      "resumen": "Esta revisión aborda la prevención y el manejo de infecciones nosocomiales en pacientes críticos con soporte circulatorio temporal. Destaca la importancia de un manejo multidisciplinario estricto para evitar complicaciones fatales en unidades de cuidado intensivo.",
+      "objetivo": "Analizar la incidencia y las estrategias de prevención de infecciones intrahospitalarias en pacientes críticos con soporte mecánico.",
+      "metodologia": "Revisión de cohorte en pacientes adultos ingresados en unidades de paciente crítico con dispositivos de asistencia circulatoria.",
+      "hallazgos": "El control riguroso de protocolos de asepsia reduce drásticamente las tasas de infección y mejora la sobrevida global.",
+      "aplicacion": "Extrema las medidas de bioseguridad y movilización precoz segura al intervenir pacientes críticos con soporte circulatorio en la UCI.",
+      "revista": "JHLT Open",
+      "doi": "https://doi.org/10.1016/j.jhlto.2026.100696",
       "id": "paper-2"
     },
     {
-      "titulo": "Efectos de la estimulación térmica-mecánica combinada sobre la sensibilidad al dolor en la mucosa oral y piel facial",
+      "titulo": "Efectos de la estimulación térmica y mecánica combinada sobre la sensibilidad al dolor y la sumación temporal en mucosa oral y piel facial",
       "titulo_original": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation in Oral Mucosa and Facial Skin of Young Adult Participants",
-      "resumen": "Esta investigación examina cómo la aplicación simultánea de estímulos térmicos y mecánicos altera la percepción del dolor y la sumación temporal en la región orofacial. Los datos aportan evidencia sobre los mecanismos de modulación del dolor trigeminal.",
-      "objetivo": "Analizar la respuesta de la sensibilidad nociceptiva facial ante estímulos combinados térmicos y mecánicos en adultos jóvenes.",
-      "metodologia": "Estudio experimental controlado en humanos jóvenes sanos evaluando umbrales de dolor mediante estímulos cutáneos y mucosos.",
-      "hallazgos": "La estimulación combinada altera significativamente los umbrales de dolor y los mecanismos de facilitación central en el territorio trigeminal.",
-      "aplicacion": "Comprender estos mecanismos ayuda a diseñar mejores abordajes fisioterapéuticos para pacientes con dolor miofascial y trastornos temporomandibulares (ATM).",
+      "resumen": "Este estudio investiga cómo la estimulación térmica y mecánica altera la percepción del dolor y la sumación temporal en la zona orofacial. Sus hallazgos son esenciales para comprender la modulación del dolor en pacientes con trastornos temporomandibulares (ATM).",
+      "objetivo": "Evaluar el impacto de estímulos térmicos y mecánicos combinados sobre la sensibilidad dolorosa en estructuras faciales y orales.",
+      "metodologia": "Estudio experimental controlado en participantes adultos jóvenes sanos sometidos a estímulos cutáneos y mucosos normalizados.",
+      "hallazgos": "La combinación de estímulos altera significativamente los mecanismos de facilitación y modulación central del dolor trigeminal.",
+      "aplicacion": "Utiliza modalidades de termoterapia y estímulos mecánicos controlados para modular el dolor en pacientes con disfunción de la ATM.",
       "revista": "Eur J Pain",
       "doi": "https://doi.org/10.1002/ejp.70471",
       "id": "paper-3"
     },
     {
-      "titulo": "Consideraciones metodológicas y clínicas en un ensayo de inspiración por una fosa nasal para el manejo del dolor tras trauma torácico",
+      "titulo": "Consideraciones metodológicas y clínicas en un ensayo de inspiración por una fosa nasal para el manejo del dolor post-trauma torácico",
       "titulo_original": "Methodological and Clinical Considerations in a Trial of One Nostril Inspiration for Pain Management Following Thoracic Trauma",
-      "resumen": "Este artículo discute los aspectos metodológicos de ensayar una técnica respiratoria específica, la inspiración unilateral nasal, para aliviar el dolor agudo tras un trauma de tórax. Se destaca su potencial rol como modulador autonómico y analgésico no farmacológico.",
-      "objetivo": "Describir el diseño metodológico y las implicancias clínicas de utilizar la respiración por una fosa nasal en el control del dolor torácico.",
-      "metodologia": "Ensayo clínico metodológico enfocado en pacientes con dolor agudo posterior a un traumatismo torácico cerrado.",
-      "hallazgos": "Las técnicas de respiración controlada y unilateral ofrecen un enfoque innovador y seguro para complementar el manejo analgésico convencional.",
-      "aplicacion": "Utiliza patrones respiratorios dirigidos en pacientes con trauma de tórax para facilitar la expansión pulmonar y disminuir la intensidad del dolor durante la kinesiterapia.",
+      "resumen": "El artículo explora una intervención innovadora de control del dolor mediante la inspiración unilateral nasal en pacientes con trauma torácico. Demuestra que modificar patrones ventilatorios básicos puede influir en la experiencia dolorosa aguda.",
+      "objetivo": "Analizar la viabilidad y el efecto analgésico clínico de la técnica de inspiración por una sola fosa nasal tras un trauma de tórax.",
+      "metodologia": "Ensayo clínico piloto controlado en pacientes hospitalizados con dolor secundario a trauma torácico.",
+      "hallazgos": "Se observaron modulaciones favorables en la percepción del dolor al restringir el flujo aéreo nasal durante la inspiración.",
+      "aplicacion": "Prueba patrones de respiración nasal unilateral como estrategia complementaria para disminuir el dolor en pacientes con dolor torácico agudo.",
       "revista": "Physiother Res Int",
       "doi": "https://doi.org/10.1002/pri.70382",
       "id": "paper-4"
@@ -102,9 +102,9 @@ export const initialBriefData = {
   "noticias": [
     {
       "id": "news-1",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxON2plZDk2NFl5WC1yR29VUWJDVHkta1VVaHRnR0gyZmx0bzVGdGJYb1hDY0o1UklpV3pmb2FXRDJnakNMMTM0NmZjTU8xQzVTUzJMdmtDMHg0dDNrdl9mdTRSaE9qTTRGSTdsb21IWnp4SW51VmdtZ01hWERuS3Zia0RiQVMwREtyNFNWQlVRZmRIN05JUzcxVlVLZUZ5U2RwRzdkTmVBTWNIdmpXdWtoNWw0YkM0RzFtaFRrc0FISzBZeVQxZHR6WGVSZ3Yzd1ljRjhfYzJDSjRuZTRyQURmUk9vUTFKU3J4dEZKanNfdDdYQ2ExdXRmb3lGdlRIOWxGNU8yOVBUWVVHdEFa?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNZk5SX3FOZ3pzX2lCMUZwSnBfREY2UXRhVG9ETUIyZ1h1cl81el9lY3NCSEszVHFHVXZmUGJqVUZTMF9zV0VKS0FJSE9zVXpsZU5uSmxEM0N4Z2pDeUJrZ3BwWWg1djk5RUhyRzEzWWVWOGFZb0I1ZS1PYkc3QlFvaEFURFhkZi1iY0xrZ3pKNl9sNl9lRjdJcGlodDVleFY5eEJoX0E0eE0tbFFVdFlYTkFWa3lmOWNfQnRnSDdhajdlbzlnRzN1elhNWnZPc0RKRWRWMFprcXV0Qy05NHFZb1FaanpJVXozTlAzNmd1dnExRlBXX1F0R3YyOHJlRXVVeExEdTVnRQ?oc=5",
       "fuente": "BioBioChile",
-      "titulo": "Chile se ofreció para exportar gas transandino, pero en Argentina planean hacerlo por el Atlántico",
+      "titulo": "Más presión al peso chileno: dólar acelera hasta los $1.040 tras los datos de inflación en EEUU",
       "detalle": "Información de actualidad en economía · chile según BioBioChile.",
       "categoria": "Economía · Chile",
       "borderGradient": "from-emerald-400 to-teal-500"
@@ -129,13 +129,13 @@ export const initialBriefData = {
     },
     {
       "id": "news-4",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcE5JZE40WTZPSlNjNlBkNTdDVE83RDVyMkdfUEJVUXl1UFhoNmlEVjBZNVlpbzA0RXFCSzY4bkoxUTdXbmRPMW1yNkZpV1l0UG5HQ3Q2czVYQkpPS3J6S0dMaDVSTzhOYzZKWnhzLVpMeHV6V3dHckV4eGI2VUYwUUlnYjNETEstRDZOemgxR2hkSlUtVG05MWUtU19zZHFsSjhtWElpekZlMVY3NzJDTDBMeUthZUlUa2Z5T2pmMnFYaDNXSUdaRHAwNlNPR3ZiRmpGVURZcTU?oc=5",
-      "fuente": "El Desconcierto",
-      "titulo": "Vertederos de ropa en Alto Hospicio crecieron 185 veces y estudio halla microplásticos en el aire de Iquique",
-      "detalle": "Información de actualidad en norte grande según El Desconcierto.",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPY1BHNkhCYzRiT0xWcjVLblFSTHZGbldsUXl1N25jSXNjM3RzR0xvelJXcTZJVWY1ZndENkRKc3BrNDNxdU1rR19Yc1g1bTY1RUJfZVpsRi1rd1Y5OGtja2FOZWYyTzdfaUltcDB3M19Nel9Pb2ZWMFhOTHRVeDlsMGxmVEl5Mzg5VkFiWmVlZElpYVQ3Y0pvSGhpNEpKSVNEWm1SV295RkI1SFRMMVp3VlJRYnpHdzZWQnQ0M3d6eTZjUnBYYkJtZ0NKQU5mNUUzNng3eEQ2bjlrTWIwSjhVMUtRLUt6b2lKMWtVTnNvd0FmX1JrQWFNdUZlWjZ5bDduRVNkUndmRV8zbXdxc3NJ?oc=5",
+      "fuente": "BioBioChile",
+      "titulo": "Desvían vuelos con destino a Iquique por incidente con aeronave militar en pista del aeropuerto",
+      "detalle": "Información de actualidad en norte grande según BioBioChile.",
       "categoria": "Norte Grande",
       "borderGradient": "from-purple-500 to-pink-500"
     }
   ],
-  "creado_en": "2026-12-11T02:50:05.803Z"
+  "creado_en": "2026-12-12T02:46:24.866Z"
 };
