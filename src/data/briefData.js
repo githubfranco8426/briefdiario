@@ -1,106 +1,99 @@
 export const initialBriefData = {
-  "fecha": "2026-12-13",
+  "fecha": "2026-12-15",
   "usuario": "Franco",
   "subtitulo": "Brief diario · rehabilita.me",
-  "ciclo": "Día 1 · Turno Largo",
-  "ciclo_detalle": "UPC / Hospital 08:00–20:00",
+  "ciclo": "Día 3 · Saliente / Libre",
+  "ciclo_detalle": "Recuperación y fichas clínicas",
   "versiculo": {
-    "id": "verse-7",
-    "texto": "Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones y vuestros pensamientos.",
-    "referencia": "Filipenses 4:7",
-    "reflexion": "En turno largo de UPC: templanza en situaciones de alta complejidad y serenidad para acompañar a cada paciente crítico y su familia."
+    "id": "verse-1",
+    "texto": "Mira que te mando que te esfuerces y seas valiente; no temas ni desmayes, porque Jehová tu Dios estará contigo en dondequiera que vayas.",
+    "referencia": "Josué 1:9",
+    "reflexion": "Día saliente de guardia: tiempo para descansar el cuerpo, renovar el espíritu y organizar fichas clínicas con calma."
   },
   "agenda": [
     {
-      "id": "agenda-20261214-1-disponibilidad",
-      "hora": "09:00 – 13:00",
-      "tipo": "disponibilidad",
+      "id": "agenda-20261215-1-personal",
+      "hora": "08:00 – 08:15",
+      "tipo": "personal",
       "lugar": "",
-      "titulo": "Cupo disponible"
-    },
-    {
-      "id": "agenda-20261214-2-clinica",
-      "hora": "20:00 – 08:00",
-      "tipo": "clinica",
-      "lugar": "",
-      "titulo": "Atención clínica"
+      "titulo": "Compromiso personal"
     }
   ],
   "ideas": [
     {
-      "hook": "¿Sabías que el ultrasonido puede salvarte de los dolores de mandíbula?",
-      "idea": "Slide 1: ¿Dolor al masticar o abrir la boca? Slide 2: El TTM afecta tu calidad de vida. Slide 3: Estudios recientes avalan el ultrasonido terapéutico. Slide 4: Reduce la inflamación local y relaja la musculatura. Slide 5: Combínalo siempre con terapia manual experta. Slide 6: Agenda tu evaluación de ATM en consulta. CTA: Comenta 'ATM' para más info.",
+      "hook": "¿Sabías que tu vejiga y la electroterapia avanzada se conectan?",
+      "idea": "Slide 1: El dilema de la vejiga hiperactiva. Slide 2: Qué dice la ciencia 2026 sobre corrientes diadinámicas vs TENS. Slide 3: Diferencias clave en neuromodulación tibial. Slide 4: Aplicación práctica en fisioterapia. Slide 5: Beneficios para el paciente. Slide 6: Comenta 'CLINICA' para más info.",
       "formato": "Carrusel 6 slides",
-      "base": "Ultrasonido Med Biol (PMID: 42946581)",
+      "base": "PMID: 42993769",
       "id": "idea-1"
     },
     {
-      "hook": "¡Realidad virtual para reactivar el diafragma después de una cirugía!",
-      "idea": "Video dinámico mostrando al paciente usando herramientas inmersivas mientras realiza respiraciones profundas. Se explican los beneficios en la excursión diafragmática y fuerza inspiratoria post-cirugía abdominal. CTA: Sígueme para conocer el futuro de la kine respiratoria.",
+      "hook": "¿Te truena la mandíbula y duele al presionar?",
+      "idea": "Video corto mostrando cómo un estudio reciente evalúa la sensibilidad muscular en la ATM con algometría. Explica por qué el dolor no es igual en todo el músculo masetero o temporal. Termina invitando a agendar una evaluación de ATM en consulta.",
       "formato": "Reel 30 s",
-      "base": "Phys Ther (PMID: 42886015)",
+      "base": "PMID: 42925012",
       "id": "idea-2"
     },
     {
-      "hook": "¿Te duele el hombro? ¡El secreto está en cómo respiras!",
-      "idea": "Slide 1: ¿Hombro congelado que no cede con nada? Slide 2: La conexión entre tu tórax y tu hombro es vital. Slide 3: La ciencia demuestra que los ejercicios respiratorios reducen el dolor articular. Slide 4: Mejoran la movilidad torácica y la mecánica escapular. Slide 5: Integra la respiración en tus pausas activas. Slide 6: Prueba este enfoque en tu próxima sesión de kine. CTA: Comparte con quien tenga dolor de hombro.",
+      "hook": "¿Sufres de reflujo y problemas respiratorios al mismo tiempo?",
+      "idea": "Slide 1: El vínculo oculto entre tu diafragma y tu estómago. Slide 2: Evidencia 2026 sobre respiración diafragmática y reflujo. Slide 3: Mecanismo de acción sobre el esfínter esofágico. Slide 4: Cómo la kinesiología respiratoria ayuda a sanar. Slide 5: Ejercicio práctico para casa. Slide 6: Guarda este post y compártelo.",
       "formato": "Carrusel 6 slides",
-      "base": "J Back Musculoskelet Rehabil (PMID: 42925267)",
+      "base": "PMID: 42735091",
       "id": "idea-3"
     },
     {
-      "hook": "El extraño vínculo entre la temperatura y el dolor en tu cara",
-      "idea": "Video explicativo en consulta sobre cómo la estimulación térmica y mecánica influye en el sistema trigeminal y modula la sensibilidad al dolor en la ATM y el rostro. Explicación clínica sencilla con base científica reciente. CTA: Escríbenos por DM para tratar tu dolor orofacial en Chile.",
+      "hook": "¿Por qué el frío y la presión empeoran el dolor en la cara?",
+      "idea": "Video donde explico cómo la estimulación térmica y mecánica altera la sensibilidad en la piel facial y mucosa oral según la evidencia más reciente. Llamado a la acción: agenda tu sesión especializada en dolor orofacial.",
       "formato": "Reel 30 s",
-      "base": "Eur J Pain (PMID: 43108644)",
+      "base": "PMID: 43108644",
       "id": "idea-4"
     }
   ],
   "papers": [
     {
-      "titulo": "Ultrasonido terapéutico en el manejo del dolor por trastornos temporomandibulares",
-      "titulo_original": "Therapeutic Ultrasound for Pain Management in Temporomandibular Disorders: A Systematic Review of Clinical Evidence From Controlled and Prospective Studies",
-      "resumen": "Esta revisión sistemática analiza la efectividad clínica del ultrasonido terapéutico para reducir el dolor asociado a los trastornos temporomandibulares. Los resultados respaldan su uso como parte del abordaje fisioterapéutico en disfunción cráneo-mandibular.",
-      "objetivo": "Evaluar la evidencia clínica actual sobre el uso de ultrasonido terapéutico en el tratamiento del dolor por trastornos temporomandibulares.",
-      "metodologia": "Revisión sistemática de estudios controlados y prospectivos que evalúan intervenciones físicas en pacientes con patología de ATM.",
-      "hallazgos": "El ultrasonido terapéutico muestra beneficios significativos en el alivio del dolor y la modulación de los síntomas en pacientes con TTM.",
-      "aplicacion": "Integra el ultrasonido terapéutico como coadyuvante en la terapia manual para pacientes con dolor cervical y mandibular.",
-      "revista": "Ultrasound Med Biol",
-      "doi": "https://doi.org/10.1016/j.ultrasmedbio.2026.09.009",
+      "titulo": "Eficacia de las corrientes diadinámicas versus TENS para la estimulación del nervio tibial en vejiga hiperactiva",
+      "titulo_original": "Efficacy of diadynamic currents versus transcutaneous electrical nerve stimulation for transcutaneous tibial nerve stimulation in subjects with overactive bladder syndrome: A double-blind randomized controlled trial",
+      "resumen": "Este ensayo clínico evaluó el uso de diferentes corrientes electroterapéuticas en pacientes con síndrome de vejiga hiperactiva. Los resultados aportan evidencia sobre el manejo de corrientes analgésicas y neuromoduladoras aplicables en fisioterapia.",
+      "objetivo": "Comparar la eficacia clínica de las corrientes diadinámicas frente a la TENS en la estimulación tibial transcutánea para la vejiga hiperactiva.",
+      "metodologia": "Ensayo clínico aleatorizado doble ciego realizado en sujetos diagnosticados con síndrome de vejiga hiperactiva.",
+      "hallazgos": "Se observaron diferencias significativas en la modulación sintomática según el tipo de corriente aplicada.",
+      "aplicacion": "Considera la selección precisa de corrientes electroterapéuticas según el objetivo de neuromodulación en la práctica clínica diaria.",
+      "revista": "PLoS One",
+      "doi": "https://doi.org/10.1371/journal.pone.0362118",
       "id": "paper-1"
     },
     {
-      "titulo": "Impacto de la realidad virtual en la excursión diafragmática y función pulmonar postquirúrgica",
-      "titulo_original": "Impact of virtual reality training on quality of life, diaphragmatic excursion, pulmonary function, and respiratory muscle strength after upper abdominal surgeries: a randomized controlled study",
-      "resumen": "Este ensayo clínico evaluó cómo el entrenamiento con realidad virtual mejora la excursión diafragmática y la fuerza muscular respiratoria tras cirugías abdominales altas. Demostró ser una herramienta innovadora y altamente efectiva en la rehabilitación respiratoria intrahospitalaria.",
-      "objetivo": "Determinar el impacto de la realidad virtual sobre la función pulmonar, la fuerza muscular y la excursión diafragmática en pacientes postquirúrgicos.",
-      "metodologia": "Estudio clínico aleatorizado y controlado en pacientes sometidos a cirugía abdominal alta con intervención de entrenamiento virtual.",
-      "hallazgos": "Se observó una mejora significativa en la excursión del diafragma, la fuerza respiratoria y la calidad de vida de los pacientes intervenidos.",
-      "aplicacion": "Implementa tecnologías de realidad virtual en las pautas de kinesiterapia respiratoria para acelerar la recuperación diafragmática en pacientes críticos o postquirúrgicos.",
-      "revista": "Phys Ther",
-      "doi": "https://doi.org/10.1093/ptj/pzag106",
+      "titulo": "Evaluación de las variaciones de sensibilidad a la presión en músculos mandibulares dolorosos crónicos",
+      "titulo_original": "Assessment of Variations of Pressure Sensitivity Within and Between Chronic Painful Jaw Muscles-A Case-Control Clinical Study",
+      "resumen": "Este estudio de casos y controles analizó los umbrales de dolor a la presión en pacientes con patología de la articulación temporomandibular (ATM). Los hallazgos demuestran la alteración espacial de la sensibilidad muscular en el dolor orofacial crónico.",
+      "objetivo": "Evaluar las variaciones en la sensibilidad a la presión dentro y entre los músculos masticatorios con dolor crónico.",
+      "metodologia": "Estudio clínico de casos y controles enfocado en la medición algodométrica de la musculatura masticatoria.",
+      "hallazgos": "Se identificaron patrones específicos de hiperalgesia mecánica y variabilidad espacial en los músculos masticatorios afectados.",
+      "aplicacion": "Utiliza la algometría de presión de forma topográfica para mapear la sensibilidad en pacientes con disfunción temporomandibular.",
+      "revista": "Eur J Pain",
+      "doi": "https://doi.org/10.1002/ejp.70423",
       "id": "paper-2"
     },
     {
-      "titulo": "Efecto de los ejercicios respiratorios en la rehabilitación del hombro congelado",
-      "titulo_original": "The effect of breathing exercises on pain, range of motion and quality of life in frozen shoulder rehabilitation: A randomized controlled study",
-      "resumen": "Este estudio demuestra que integrar ejercicios de respiración en la rehabilitación del hombro congelado disminuye el dolor y mejora el rango de movimiento. Esto resalta la estrecha conexión biomecánica y autonómica entre el tórax y la cintura escapular.",
-      "objetivo": "Analizar la influencia de los ejercicios respiratorios sobre el dolor, la movilidad articular y la calidad de vida en pacientes con hombro congelado.",
-      "metodologia": "Enfoque de ensayo clínico aleatorizado controlado que evaluó la inclusión de un protocolo respiratorio en la terapia física tradicional de hombro.",
-      "hallazgos": "La adición de patrones respiratorios específicos redujo significativamente el dolor y mejoró los arcos de movimiento del hombro afectado.",
-      "aplicacion": "Combina técnicas de control respiratorio en pacientes con patologías de hombro para modular el tono muscular y facilitar el movimiento.",
-      "revista": "J Back Musculoskelet Rehabil",
-      "doi": "https://doi.org/10.1177/10538127261500497",
+      "titulo": "La respiración diafragmática como enfoque adyuvante en la enfermedad por reflujo gastroesofágico",
+      "titulo_original": "Diaphragmatic Breathing as an Adjunctive Approach in Gastroesophageal Reflux Disease: Narrative Review of Its Mechanistic Basis and Clinical Evidence",
+      "resumen": "Esta revisión narrativa analiza cómo el entrenamiento de los músculos respiratorios mejora la presión del esfínter esofágico inferior. Se destaca el rol fundamental del diafragma en la biomecánica y la salud digestiva.",
+      "objetivo": "Revisar la base mecanística y la evidencia clínica del uso de la respiración diafragmática en el reflujo gastroesofágico.",
+      "metodologia": "Revisión narrativa de la literatura científica sobre la interacción entre la función diafragmática y el tracto digestivo.",
+      "hallazgos": "El fortalecimiento y control del diafragma reducen los episodios de reflujo al mejorar la competencia de la unión esofagogástrica.",
+      "aplicacion": "Integra ejercicios de reeducación diafragmática en pacientes respiratorios que también presentan sintomatología digestiva alta.",
+      "revista": "Adv Mind Body Med",
+      "doi": "https://pubmed.ncbi.nlm.nih.gov/42735091/",
       "id": "paper-3"
     },
     {
-      "titulo": "Efectos de la estimulación térmica y mecánica en la sensibilidad al dolor orofacial",
+      "titulo": "Efectos de la estimulación térmica y mecánica combinada en la sensibilidad al dolor de la mucosa oral y la piel facial",
       "titulo_original": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation in Oral Mucosa and Facial Skin of Young Adult Participants",
-      "resumen": "Investigación que evalúa cómo la estimulación combinada térmica y mecánica altera la sensibilidad al dolor en la mucosa oral y la piel facial. Aporta evidencia clave sobre la modulación del sistema trigeminal en dolor orofacial.",
-      "objetivo": "Evaluar los cambios en la sensibilidad al dolor y la sumación temporal en la región facial y oral tras la aplicación de estímulos térmico-mecánicos.",
-      "metodologia": "Estudio prospectivo y experimental con adultos jóvenes sometidos a pruebas cuantitativas de sensibilidad sensorial y dolorosa.",
-      "hallazgos": "La aplicación combinada altera los mecanismos de procesamiento nociceptivo, ofreciendo nuevas perspectivas para el manejo del dolor trigeminal.",
-      "aplicacion": "Considera enfoques de estimulación sensitiva multimodal al diseñar tratamientos kinésicos para pacientes con dolor orofacial y patología de ATM.",
+      "resumen": "Esta investigación examinó cómo interactúan los estímulos térmicos y mecánicos sobre la nocicepción en el territorio trigeminal. Los resultados ayudan a comprender la modulación del dolor en la región cráneo-cérvico-facial.",
+      "objetivo": "Determinar los efectos de la estimulación combinada termo-mecánica sobre la sensibilidad al dolor y la sumación temporal en jóvenes.",
+      "metodologia": "Estudio experimental controlado en adultos jóvenes evaluando umbrales sensitivos en mucosa oral y piel facial.",
+      "hallazgos": "La estimulación combinada altera de forma directa los mecanismos de procesamiento nociceptivo en el sistema trigeminal.",
+      "aplicacion": "Ten en cuenta la modulación sensitiva termo-mecánica al evaluar y tratar cuadros de dolor facial y neuralgia del trigémino.",
       "revista": "Eur J Pain",
       "doi": "https://doi.org/10.1002/ejp.70471",
       "id": "paper-4"
@@ -109,19 +102,19 @@ export const initialBriefData = {
   "noticias": [
     {
       "id": "news-1",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONFNscTZZZy13SFRTY29hRFc3dXN4Njd6MVVMOE82TzFhRFpkV0FKOGhOMG0wZ2UwLVlEZ0lfZjV3UEJMVE5zd0dtQ3U5ZWdzaEtrUlFMT0pqTS1mQ2F1Tlo0LUI5RFhRVjB6ellSWEtzX0VCeVB1R3czRUxLcVVTZVo4dDNxX0pYMmhrc0JzdDE5RmZRRUtFODh2ZC03b2RQZURHUE9vWjRBclZuRFo4?oc=5",
-      "fuente": "Nuevo Poder",
-      "titulo": "Chile es elegido por octava vez como el mejor destino de turismo aventura del mundo",
-      "detalle": "Información de actualidad en economía · chile según Nuevo Poder.",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQSUVxakt2Q05hRGU5QjItRmt2OTNlOWVydl9FQjZuN1Z6YmN4MHZRNWRvN2FmNjhLaDFIMGpnbUsyVERvZzQwdzdBY1dNSzBXMnlRTEZUU3NhZHJpbFE1Q2pweVpjNWNZVGIzWVd0THM3X0xYWHlGZ0hjOWtvYl92bDNpYUJLZXV4WC1yQjMyMlhSaXBlU25HSUkyUk5zS1ZrSVB1bEtWaGxqUy1XWVFOejNab0pSQkRYRVlaVFdpekNaTERKSk5NTzRiU0dWMzFBQnNSUzlhTWhLQlB2d01zMDJyS29RWVBORUVxVGtwbURFWTA3aHR0djVndW1vbHJIVzBQSVp4clE2Tjg?oc=5",
+      "fuente": "BioBioChile",
+      "titulo": "Economía chilena cierra en rojo bajo Kast: PIB caería 0,4%, inflación ronda 5% y desempleo llega a 10%",
+      "detalle": "Información de actualidad en economía · chile según BioBioChile.",
       "categoria": "Economía · Chile",
       "borderGradient": "from-emerald-400 to-teal-500"
     },
     {
       "id": "news-2",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaHJFOGcwUkd5aXVybC03d3NZSzJUUTNXTVpIUXRWamJFVGcyQ19hZlc3aDZfclluZHZGY0ttYVRmZnpBYjFQZ2h0MnNvYmFBRktjX295NlR2cTZpT3JiTWxjeWhXSkotVWgtNWdSMXk4ZkZvdHFiUkItclN0M08xR2RJSnlZUmZ5Rm9QeVhIT0o1YXJJNExmUG14cEtldmdnblE?oc=5",
-      "fuente": "Universidad de Chile",
-      "titulo": "Kinesiología: El desafío de imaginar y construir un futuro - Facultad de Medicina",
-      "detalle": "Información de actualidad en salud según Universidad de Chile.",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOaGRvODlseTVBOFpiamRveHQwcEpuQTlCTnBKbTBic0laMTBDeU03TEJjVE0zRDI4ZTVQZVFDRDhLZFlFMUNsc2pkSjFfSy1wMTIwSElscHl0RThCUV9OVl9EeEtQM0pJeHFZb0pPcS1sNUtlSFNKMXhsamtlaHdLbTNsYWl1emQ1X2k5d2Y3UnV2N3lxUDA2ZzJ1TmRHNnNqZm9PUVQxWGdOa2VTLWJ1STNhdmtSVjE2Nm1tS0QtOHdEN2ZFMjJxaTFzSUl6b3FQZlRnY3JteUp1LTlSaURZdjd3Y0pJX2JtNG1CbDlnTThidG5VcXpRT3NGS0lWTm0xRFctMjlQeUI1OXNValBnenhJYw?oc=5",
+      "fuente": "BioBioChile",
+      "titulo": "De una sábana inteligente a rehabilitación virtual: proyectos tecnológicos buscan transformar la salud",
+      "detalle": "Información de actualidad en salud según BioBioChile.",
       "categoria": "Salud",
       "borderGradient": "from-rose-400 to-orange-500"
     },
@@ -136,13 +129,13 @@ export const initialBriefData = {
     },
     {
       "id": "news-4",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPY1BHNkhCYzRiT0xWcjVLblFSTHZGbldsUXl1N25jSXNjM3RzR0xvelJXcTZJVWY1ZndENkRKc3BrNDNxdU1rR19Yc1g1bTY1RUJfZVpsRi1rd1Y5OGtja2FOZWYyTzdfaUltcDB3M19Nel9Pb2ZWMFhOTHRVeDlsMGxmVEl5Mzg5VkFiWmVlZElpYVQ3Y0pvSGhpNEpKSVNEWm1SV295RkI1SFRMMVp3VlJRYnpHdzZWQnQ0M3d6eTZjUnBYYkJtZ0NKQU5mNUUzNng3eEQ2bjlrTWIwSjhVMUtRLUt6b2lKMWtVTnNvd0FmX1JrQWFNdUZlWjZ5bDduRVNkUndmRV8zbXdxc3NJ?oc=5",
-      "fuente": "BioBioChile",
-      "titulo": "Desvían vuelos con destino a Iquique por incidente con aeronave militar en pista del aeropuerto",
-      "detalle": "Información de actualidad en norte grande según BioBioChile.",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdERZakxfVVBsb01udG8tdzZPNGNxMDEwQUs2OW54WnI5Nmd1UHBCS2pCWUxHOFdRMnE3ajYzeDVVVTl4cFF5SkdhTUNia1Bnbk15bkg0UnZFZ0VyamhiZVNSQUN2UUh1Yy1oMTl6UjhNLUFQa1hOZnNlaVppdkNMLTlIa3laMkdCa05jN0hUZHRsbGlkSUNPR09ZclR2SEhVRTk5VElPUnR2VFp6OTZVVnN3bXhua0w1UGlSNUJ6QVg5VF93RTdXTkpNTlp5bTFQNGVYUQ?oc=5",
+      "fuente": "Universidad del Desarrollo",
+      "titulo": "Estudiantes de Alto Hospicio y Santiago se coronan ganadores del concurso Impacto Emprendedor 2026",
+      "detalle": "Información de actualidad en norte grande según Universidad del Desarrollo.",
       "categoria": "Norte Grande",
       "borderGradient": "from-purple-500 to-pink-500"
     }
   ],
-  "creado_en": "2026-12-14T01:17:05.335Z"
+  "creado_en": "2026-12-15T06:57:29.301Z"
 };
