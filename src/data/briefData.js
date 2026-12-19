@@ -1,101 +1,102 @@
 export const initialBriefData = {
-  "fecha": "2026-12-18",
+  "fecha": "2026-12-19",
   "usuario": "Franco",
   "subtitulo": "Brief diario · rehabilita.me",
-  "ciclo": "Día 2 · Turno Noche",
-  "ciclo_detalle": "Ingreso 20:00 – Guardia nocturna",
+  "ciclo": "Día 3 · Saliente / Libre",
+  "ciclo_detalle": "Recuperación y fichas clínicas",
   "versiculo": {
-    "id": "verse-4",
-    "texto": "Alzaré mis ojos a los montes; ¿de dónde vendrá mi socorro? Mi socorro viene de Jehová, que hizo los cielos y la tierra.",
-    "referencia": "Salmos 121:1-2",
-    "reflexion": "En guardia nocturna: lucidez, paciencia y protección durante las horas de mayor demanda y vigilancia."
+    "id": "verse-5",
+    "texto": "El corazón alegre es buena medicina; mas el espíritu triste seca los huesos.",
+    "referencia": "Proverbios 17:22",
+    "reflexion": "Día saliente de guardia: tiempo para descansar el cuerpo, renovar el espíritu y organizar fichas clínicas con calma."
   },
   "agenda": [
     {
-      "id": "agenda-20261218-1-disponibilidad",
-      "hora": "09:00 – 13:00",
-      "tipo": "disponibilidad",
+      "id": "agenda-20261219-1-personal",
+      "hora": "08:00 – 08:15",
+      "tipo": "personal",
       "lugar": "",
-      "titulo": "Cupo disponible"
-    },
-    {
-      "id": "agenda-20261218-2-clinica",
-      "hora": "20:00 – 08:00",
-      "tipo": "clinica",
-      "lugar": "",
-      "titulo": "Atención clínica"
+      "titulo": "Compromiso personal"
     }
   ],
   "ideas": [
     {
-      "id": "idea-1",
-      "base": "Effects of Adjunctive Physiotherapy on Clinical Outcomes in Children with Functional Constipation: A Randomized Controlled Study",
-      "hook": "¿Sabías que la función del ventrículo derecho revela mucho antes que los síntomas?",
-      "idea": "Explica cómo un parámetro funcional simple puede detectar sobrecarga pulmonar en pacientes respiratorios antes de la disnea evidente. Invita a evaluar la tolerancia al ejercicio en consulta.",
-      "formato": "Reel 30 s"
+      "hook": "¿Se puede mover a un paciente crítico con un balón aórtico femoral sin riesgo?",
+      "idea": "Carrusel explicando el estudio de movilidad en UCI con balón de contrapulsación, derribando mitos del reposo absoluto y cerrando con invitación a comentar experiencias clínicas en Chile.",
+      "formato": "Carrusel 6 slides",
+      "base": "Velazquez et al., 2026 (PMID: 42202153)",
+      "id": "idea-1"
     },
     {
-      "id": "idea-2",
-      "base": "Effects of respiratory muscle training on respiratory function in patients with amyotrophic lateral sclerosis: a systematic review and meta-analysis",
-      "hook": "Tu cara también tiene un mapa del dolor",
-      "idea": "Muestra las zonas faciales evaluadas con umbral de presión dolorosa (frente, mejilla, mandíbula) y explica por qué comparar ambos lados ayuda a detectar disfunción temporomandibular temprana.",
-      "formato": "Carrusel 6 slides"
+      "hook": "¿Sabías que entrenar la deglución previene neumonías graves tras un ACV?",
+      "idea": "Reel dinámico resumiendo cómo el entrenamiento muscular específico rescata la función deglutoria post-ACV, destacando el rol del kinesiólogo y fonoaudiólogo, con llamado a guardar el video.",
+      "formato": "Reel 30 s",
+      "base": "Pastor-Benavente et al., 2026 (PMID: 42014247)",
+      "id": "idea-2"
     },
     {
-      "id": "idea-3",
-      "base": "Diferenciador de atención a domicilio",
-      "hook": "No siempre tienes que venir tú a nosotros",
-      "idea": "Muestra un caso breve de atención kinesiológica respiratoria a domicilio para pacientes con movilidad reducida, destacando la cobertura y coordinación en Iquique y Alto Hospicio.",
-      "formato": "Reel 30 s"
+      "hook": "¿Por qué te duele tanto la mandíbula y la cara ante ciertos estímulos?",
+      "idea": "Carrusel enfocado en pacientes con disfunción temporomandibular (ATM), explicando la sensibilidad trigeminal y cómo la fisioterapia moderna aborda el dolor facial, con llamado a agendar evaluación.",
+      "formato": "Carrusel 6 slides",
+      "base": "Urata et al., 2027 (PMID: 43108644)",
+      "id": "idea-3"
     },
     {
-      "id": "idea-4",
-      "base": "Physiotherapy management of Long-COVID: an evidence-based approach",
-      "hook": "Movilizar antes, no después",
-      "idea": "Explica por qué la rehabilitación motora temprana en pacientes de alta complejidad mejora el pronóstico funcional a largo plazo.",
-      "formato": "Carrusel 6 slides"
+      "hook": "¿Respirar por una sola fosa nasal puede calmar el dolor de un golpe en el tórax?",
+      "idea": "Reel analizando la técnica de inspiración unilateral en trauma torácico y su impacto respiratorio-analgésico, invitando a los colegas a probar nuevas herramientas clínicas.",
+      "formato": "Reel 30 s",
+      "base": "Petrosyan & Ter-Margaryan, 2027 (PMID: 43026175)",
+      "id": "idea-4"
     }
   ],
   "papers": [
     {
-      "id": "paper-1",
-      "titulo": "Effects of Adjunctive Physiotherapy on Clinical Outcomes in Children with Functional Constipation: A Randomized Controlled Study",
-      "titulo_original": "Effects of Adjunctive Physiotherapy on Clinical Outcomes in Children with Functional Constipation: A Randomized Controlled Study",
-      "revista": "Pediatr Gastroenterol Hepatol Nutr",
-      "doi": "https://doi.org/10.5223/pghn.2026.29.6.492",
-      "translateUrl": "https://translate.google.com/translate?sl=auto&tl=es&u=https%3A%2F%2Fdoi.org%2F10.5223%2Fpghn.2026.29.6.492",
-      "resumen": "Estudio reciente publicado en Pediatr Gastroenterol Hepatol Nutr sobre nuevos biomarcadores y abordajes funcionales en la práctica kinésica.",
-      "aplicacion": "Evaluar la respuesta funcional del paciente en consulta y ajustar la dosificación de la carga de ejercicio terapéutico."
+      "titulo": "Implementación de un programa de movilidad para pacientes pretransplante con balón de contrapulsación aórtica femoral: un enfoque de mejora de la calidad liderado por enfermería",
+      "titulo_original": "Implementing a Mobility Program for Pretransplant Patients With Femoral Intra-Aortic Balloon Pump: A Nurse-Led Initiative Quality Improvement Approach",
+      "resumen": "Este estudio evalúa la seguridad y viabilidad de un programa de movilización temprana en pacientes críticos que utilizan un balón de contrapulsación intraaórtica femoral previo a un trasplante. Los resultados demuestran que la intervención kinésica y de enfermería es segura y previene el deterioro funcional severo en UCI.",
+      "objetivo": "Evaluar el impacto clínico de un protocolo de movilización temprana en pacientes críticos portadores de soporte circulatorio mecánico femoral.",
+      "metodologia": "Estudio de mejora de la calidad en pacientes adultos admitidos en unidades de cuidados intensivos con balón de contrapulsación aórtica femoral.",
+      "hallazgos": "La movilización activa y progresiva fue segura, sin eventos adversos vasculares mayores asociados al catéter femoral.",
+      "aplicacion": "En nuestra práctica en UCI en Chile, debemos promover la movilización precoz en pacientes críticos con dispositivos femorales bajo un equipo multidisciplinario estricto.",
+      "revista": "Crit Care Nurs Q",
+      "doi": "https://doi.org/10.1097/CNQ.0000000000000609",
+      "id": "paper-1"
     },
     {
-      "id": "paper-2",
-      "titulo": "Effects of respiratory muscle training on respiratory function in patients with amyotrophic lateral sclerosis: a systematic review and meta-analysis",
-      "titulo_original": "Effects of respiratory muscle training on respiratory function in patients with amyotrophic lateral sclerosis: a systematic review and meta-analysis",
-      "revista": "J Neurol",
-      "doi": "https://doi.org/10.1007/s00415-026-13982-z",
-      "translateUrl": "https://translate.google.com/translate?sl=auto&tl=es&u=https%3A%2F%2Fdoi.org%2F10.1007%2Fs00415-026-13982-z",
-      "resumen": "Evalúa parámetros funcionales cardiopulmonares y la tolerancia al esfuerzo en pacientes con afección respiratoria obstructiva crónica.",
-      "aplicacion": "Justifica evaluar la tolerancia al ejercicio (test de marcha o espirometría) aunque el ecocardiograma o examen basal se vea aparentemente estable."
+      "titulo": "Eficacia del entrenamiento de los músculos de la deglución para el tratamiento de pacientes con disfagia post-accidente cerebrovascular: una revisión sistemática y metaanálisis",
+      "titulo_original": "Efficacy of swallowing muscle training for the treatment of patients with post-stroke dysphagia: A systematic review and metaanalysis",
+      "resumen": "Esta revisión sistemática analiza la efectividad de los programas específicos de entrenamiento muscular deglutorio en la recuperación funcional de pacientes con disfagia tras un ACV. Se concluye que el fortalecimiento estructurado mejora significativamente la seguridad y eficacia de la deglución.",
+      "objetivo": "Determinar la eficacia clínica del entrenamiento muscular específico en la rehabilitación de la disfagia post-ACV.",
+      "metodologia": "Revisión sistemática y metaanálisis de ensayos clínicos controlados sobre terapias de deglución en pacientes post-ACV.",
+      "hallazgos": "El entrenamiento muscular específico mostró mejoras significativas en la función deglutoria y reducción del riesgo de aspiración pulmonar.",
+      "aplicacion": "Integra ejercicios de fuerza y coordinación muscular suprahioidea en pacientes con secuelas de ACV para evitar complicaciones respiratorias como la neumonía aspirativa.",
+      "revista": "Eur Ann Otorhinolaryngol Head Neck Dis",
+      "doi": "https://doi.org/10.1016/j.anorl.2026.03.005",
+      "id": "paper-2"
     },
     {
-      "id": "paper-3",
-      "titulo": "Physiotherapy management of Long-COVID: an evidence-based approach",
-      "titulo_original": "Physiotherapy management of Long-COVID: an evidence-based approach",
-      "revista": "Braz J Phys Ther",
-      "doi": "https://doi.org/10.1016/j.bjpt.2026.101609",
-      "translateUrl": "https://translate.google.com/translate?sl=auto&tl=es&u=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.bjpt.2026.101609",
-      "resumen": "Estudio reciente publicado en Braz J Phys Ther sobre nuevos biomarcadores y abordajes funcionales en la práctica kinésica.",
-      "aplicacion": "Evaluar la respuesta funcional del paciente en consulta y ajustar la dosificación de la carga de ejercicio terapéutico."
-    },
-    {
-      "id": "paper-4",
-      "titulo": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation in Oral Mucosa and Facial Skin of Young Adult Participants",
+      "titulo": "Efectos de la estimulación térmico-mecánica combinada sobre la sensibilidad al dolor y la sumación temporal en la mucosa oral y la piel facial de participantes adultos jóvenes",
       "titulo_original": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation in Oral Mucosa and Facial Skin of Young Adult Participants",
+      "resumen": "Este estudio investiga cómo la aplicación simultánea de estímulos térmicos y mecánicos altera la percepción del dolor y la sumación temporal en la región orofacial. Los hallazgos aportan nueva evidencia sobre la modulación del dolor trigeminal útil para el abordaje de la ATM.",
+      "objetivo": "Analizar la modulación de la sensibilidad al dolor trigeminal mediante estimulación térmico-mecánica combinada en adultos sanos.",
+      "metodologia": "Estudio experimental controlado en adultos jóvenes evaluando umbrales de dolor facial y en mucosa oral ante estímulos combinados.",
+      "hallazgos": "La estimulación térmico-mecánica altera significativamente los procesos de facilitación central del dolor en la región trigeminal.",
+      "aplicacion": "Comprender estos mecanismos nos permite diseñar mejores estrategias de fisioterapia desensibilizante en pacientes con dolor crónico y disfunción temporomandibular (ATM).",
       "revista": "Eur J Pain",
       "doi": "https://doi.org/10.1002/ejp.70471",
-      "translateUrl": "https://translate.google.com/translate?sl=auto&tl=es&u=https%3A%2F%2Fdoi.org%2F10.1002%2Fejp.70471",
-      "resumen": "Estudio reciente publicado en Eur J Pain sobre nuevos biomarcadores y abordajes funcionales en la práctica kinésica.",
-      "aplicacion": "Evaluar la respuesta funcional del paciente en consulta y ajustar la dosificación de la carga de ejercicio terapéutico."
+      "id": "paper-3"
+    },
+    {
+      "titulo": "Consideraciones metodológicas y clínicas en un ensayo de inspiración por una sola fosa nasal para el manejo del dolor posterior a un trauma torácico",
+      "titulo_original": "Methodological and Clinical Considerations in a Trial of One Nostril Inspiration for Pain Management Following Thoracic Trauma",
+      "resumen": "Este artículo analiza la metodología detrás del uso de patrones respiratorios específicos, como la inspiración unilateral nasal, para modular el dolor agudo post-trauma de tórax. Se destaca su potencial rol como técnica complementaria en la kinesiología respiratoria y analgésica.",
+      "objetivo": "Evaluar consideraciones metodológicas y clínicas de la técnica de respiración por una fosa nasal en pacientes con dolor por trauma torácico.",
+      "metodologia": "Ensayos clínicos y análisis metodológico en pacientes adultos con traumatismo de tórax sometidos a intervenciones respiratorias.",
+      "hallazgos": "El control respiratorio enfocado demostró viabilidad clínica y posibles efectos neuromoduladores sobre la percepción del dolor torácico.",
+      "aplicacion": "Podemos explorar patrones respiratorios alternativos en nuestra sala ERA o UCI para optimizar el manejo kinesico-respiratorio del dolor en pacientes costales.",
+      "revista": "Physiother Res Int",
+      "doi": "https://doi.org/10.1002/pri.70382",
+      "id": "paper-4"
     }
   ],
   "noticias": [
@@ -128,13 +129,13 @@ export const initialBriefData = {
     },
     {
       "id": "news-4",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMWxYR2o4MVQ3V0JSZFF5ZzkteGpiTklaTm56NXRlVHlDT1VnNUlIcXBsS3p1Qm92OXBhQ3haMzBBQlA1cXp0QlBPN1YzSjdDOS03bG52UlZFX2Uzd0VFcmNWQk5FdE1KbEFtNmpDNFJiTjhZX3J2VGFYVVcyZktOVklnYlhlVWVPLUtqRlRXcU5Eb2YtbkctY0VPQlFMemI2b2F2UVhwNUxHU0g4RkZ5RDNCcnYyMHdTOGhFMGdnZ2VObnc2MzlPTGJRbXg2NkpmbDBvLW5n?oc=5",
-      "fuente": "El Mostrador",
-      "titulo": "A 25 años de las niñas asesinadas en Alto Hospicio: seguimos llegando tarde",
-      "detalle": "Información de actualidad en norte grande según El Mostrador.",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNFl4SDhDb09sV1ZMS1A1emJsMC13M0JHUEJtb0ZpY2YtVzlPd0h1RWZLN2NvMlZkSnJQLTMwNWUyekVMNF9NNTJINkNycEhBTjdGMDVjaXBaZWpyMVc5ekEwUVB4UHd4ZUwxUDN1Q1owUjh2U2k1SmxsbE9jcHoyd1V0QURlQmtvT2U1LU5BcDlKOV93cERNZDY2OVhNczlieXpLOWxNS1QwaGc0bmRpZ2pQSnhrYXlXRm5zckdpVWhMUEpyVmw0STBHeUkwNmJMSXAyQzhnNWF6ZjJ3VUE?oc=5",
+      "fuente": "Edición Cero",
+      "titulo": "Salud Digital implementó atención especializada en Telegastroenterología en hospitales de Iquique y Alto Hospicio",
+      "detalle": "Información de actualidad en norte grande según Edición Cero.",
       "categoria": "Norte Grande",
       "borderGradient": "from-purple-500 to-pink-500"
     }
   ],
-  "creado_en": "2026-12-18T15:54:58.952Z"
+  "creado_en": "2026-12-19T15:08:04.476Z"
 };
