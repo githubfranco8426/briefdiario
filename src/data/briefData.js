@@ -1,110 +1,110 @@
 export const initialBriefData = {
-  "fecha": "2026-12-19",
+  "fecha": "2026-12-20",
   "usuario": "Franco",
   "subtitulo": "Brief diario · rehabilita.me",
-  "ciclo": "Día 3 · Saliente / Libre",
-  "ciclo_detalle": "Recuperación y fichas clínicas",
+  "ciclo": "Día 4 · Segundo libre",
+  "ciclo_detalle": "Consultas 09:00–19:00",
   "versiculo": {
-    "id": "verse-5",
-    "texto": "El corazón alegre es buena medicina; mas el espíritu triste seca los huesos.",
-    "referencia": "Proverbios 17:22",
-    "reflexion": "Día saliente de guardia: tiempo para descansar el cuerpo, renovar el espíritu y organizar fichas clínicas con calma."
+    "id": "verse-6",
+    "texto": "Clama a mí, y yo te responderé, y te enseñaré cosas grandes y ocultas que tú no conoces.",
+    "referencia": "Jeremías 33:3",
+    "reflexion": "En diagnósticos complejos o cuadros atípicos, pide discernimiento y sabiduría clínica para orientar el mejor camino de tratamiento."
   },
   "agenda": [
     {
-      "id": "agenda-20261219-1-personal",
-      "hora": "08:00 – 08:15",
-      "tipo": "personal",
+      "id": "agenda-20261220-1-disponibilidad",
+      "hora": "09:00 – 13:00",
+      "tipo": "disponibilidad",
       "lugar": "",
-      "titulo": "Compromiso personal"
+      "titulo": "Cupo disponible"
     }
   ],
   "ideas": [
     {
-      "hook": "¿Se puede mover a un paciente crítico con un balón aórtico femoral sin riesgo?",
-      "idea": "Carrusel explicando el estudio de movilidad en UCI con balón de contrapulsación, derribando mitos del reposo absoluto y cerrando con invitación a comentar experiencias clínicas en Chile.",
+      "hook": "¿Sabías cómo manejamos la ventilación en pacientes críticos cardíacos en Chile?",
+      "idea": "Slide 1: El desafío post cirugía cardíaca. Slide 2: El rol de la circulación extracorpórea. Slide 3: Protocolos actuales en UCI. Slide 4: Destete ventilatorio precoz. Slide 5: Evidencia 2026. Slide 6: ¡Comenta si trabajas en UCI! Comenta y comparte.",
       "formato": "Carrusel 6 slides",
-      "base": "Velazquez et al., 2026 (PMID: 42202153)",
+      "base": "Luo et al., 2026",
       "id": "idea-1"
     },
     {
-      "hook": "¿Sabías que entrenar la deglución previene neumonías graves tras un ACV?",
-      "idea": "Reel dinámico resumiendo cómo el entrenamiento muscular específico rescata la función deglutoria post-ACV, destacando el rol del kinesiólogo y fonoaudiólogo, con llamado a guardar el video.",
+      "hook": "¿Espirometría incentivada o tos dirigida? ¿Qué funciona mejor en la clínica?",
+      "idea": "Video dinámico donde explico por qué debemos evaluar al paciente antes de elegir la técnica de expansión pulmonar. Incluye demostración práctica de respiración a volumen máximo. CTA: ¿Cuál usas más con tus pacientes?",
       "formato": "Reel 30 s",
-      "base": "Pastor-Benavente et al., 2026 (PMID: 42014247)",
+      "base": "Jones et al., 2026",
       "id": "idea-2"
     },
     {
-      "hook": "¿Por qué te duele tanto la mandíbula y la cara ante ciertos estímulos?",
-      "idea": "Carrusel enfocado en pacientes con disfunción temporomandibular (ATM), explicando la sensibilidad trigeminal y cómo la fisioterapia moderna aborda el dolor facial, con llamado a agendar evaluación.",
+      "hook": "El gran peligro oculto en los pacientes críticos con soporte mecánico en UCI",
+      "idea": "Slide 1: Pacientes críticos complejos. Slide 2: El riesgo de infecciones nosocomiales. Slide 3: Impacto en el sistema respiratorio. Slide 4: Rol clave del kinesiólogo en la prevención. Slide 5: Protocolos estrictos. Slide 6: ¡Guarda este post para tus turnos de UCI!",
       "formato": "Carrusel 6 slides",
-      "base": "Urata et al., 2027 (PMID: 43108644)",
+      "base": "Dodge et al., 2026",
       "id": "idea-3"
     },
     {
-      "hook": "¿Respirar por una sola fosa nasal puede calmar el dolor de un golpe en el tórax?",
-      "idea": "Reel analizando la técnica de inspiración unilateral en trauma torácico y su impacto respiratorio-analgésico, invitando a los colegas a probar nuevas herramientas clínicas.",
+      "hook": "¿Te truena la mandíbula o te duele la cara con el frío o la presión?",
+      "idea": "Video explicando cómo la sensibilidad al dolor facial y la ATM se relacionan con estímulos térmicos y mecánicos según la evidencia más reciente. Demostración rápida de liberación maseterina suave. CTA: ¡Etiqueta a tu amigo que sufre de bruxismo!",
       "formato": "Reel 30 s",
-      "base": "Petrosyan & Ter-Margaryan, 2027 (PMID: 43026175)",
+      "base": "Urata et al., 2027",
       "id": "idea-4"
     }
   ],
   "papers": [
     {
-      "titulo": "Implementación de un programa de movilidad para pacientes pretransplante con balón de contrapulsación aórtica femoral: un enfoque de mejora de la calidad liderado por enfermería",
-      "titulo_original": "Implementing a Mobility Program for Pretransplant Patients With Femoral Intra-Aortic Balloon Pump: A Nurse-Led Initiative Quality Improvement Approach",
-      "resumen": "Este estudio evalúa la seguridad y viabilidad de un programa de movilización temprana en pacientes críticos que utilizan un balón de contrapulsación intraaórtica femoral previo a un trasplante. Los resultados demuestran que la intervención kinésica y de enfermería es segura y previene el deterioro funcional severo en UCI.",
-      "objetivo": "Evaluar el impacto clínico de un protocolo de movilización temprana en pacientes críticos portadores de soporte circulatorio mecánico femoral.",
-      "metodologia": "Estudio de mejora de la calidad en pacientes adultos admitidos en unidades de cuidados intensivos con balón de contrapulsación aórtica femoral.",
-      "hallazgos": "La movilización activa y progresiva fue segura, sin eventos adversos vasculares mayores asociados al catéter femoral.",
-      "aplicacion": "En nuestra práctica en UCI en Chile, debemos promover la movilización precoz en pacientes críticos con dispositivos femorales bajo un equipo multidisciplinario estricto.",
-      "revista": "Crit Care Nurs Q",
-      "doi": "https://doi.org/10.1097/CNQ.0000000000000609",
+      "titulo": "Actualización en el manejo en UCI de pacientes de cirugía cardíaca con circulación extracorpórea",
+      "titulo_original": "Update in the ICU management of cardiac surgery patients undergoing cardio-pulmonary bypass-related procedures",
+      "resumen": "Esta revisión destaca las estrategias actuales en el manejo crítico postquirúrgico y la importancia del soporte respiratorio precoz. Como kinesiólogos intensivistas, debemos optimizar el destete ventilatorio en estos pacientes complejos.",
+      "objetivo": "Actualizar las directrices clínicas en el manejo de pacientes sometidos a circulación extracorpórea en UCI.",
+      "metodologia": "Revisión narrativa y actualización de la literatura clínica en pacientes críticos post cirugía cardíaca.",
+      "hallazgos": "Se identificaron protocolos mejorados que reducen la estancia hospitalaria y las complicaciones pulmonares postoperatorias.",
+      "aplicacion": "Integra estrategias de movilización temprana y rehabilitación respiratoria basadas en la evidencia actual en tu unidad.",
+      "revista": "Curr Opin Crit Care",
+      "doi": "https://doi.org/10.1097/MCC.0000000000001458",
       "id": "paper-1"
     },
     {
-      "titulo": "Eficacia del entrenamiento de los músculos de la deglución para el tratamiento de pacientes con disfagia post-accidente cerebrovascular: una revisión sistemática y metaanálisis",
-      "titulo_original": "Efficacy of swallowing muscle training for the treatment of patients with post-stroke dysphagia: A systematic review and metaanalysis",
-      "resumen": "Esta revisión sistemática analiza la efectividad de los programas específicos de entrenamiento muscular deglutorio en la recuperación funcional de pacientes con disfagia tras un ACV. Se concluye que el fortalecimiento estructurado mejora significativamente la seguridad y eficacia de la deglución.",
-      "objetivo": "Determinar la eficacia clínica del entrenamiento muscular específico en la rehabilitación de la disfagia post-ACV.",
-      "metodologia": "Revisión sistemática y metaanálisis de ensayos clínicos controlados sobre terapias de deglución en pacientes post-ACV.",
-      "hallazgos": "El entrenamiento muscular específico mostró mejoras significativas en la función deglutoria y reducción del riesgo de aspiración pulmonar.",
-      "aplicacion": "Integra ejercicios de fuerza y coordinación muscular suprahioidea en pacientes con secuelas de ACV para evitar complicaciones respiratorias como la neumonía aspirativa.",
-      "revista": "Eur Ann Otorhinolaryngol Head Neck Dis",
-      "doi": "https://doi.org/10.1016/j.anorl.2026.03.005",
+      "titulo": "Tos y respiración profunda versus espirometría incentivada en enfermería",
+      "titulo_original": "Coughing and Deep Breathing vs. Incentive Spirometry Nursing Interventions: A Retrospective Analysis",
+      "resumen": "Este análisis retrospectivo compara la eficacia de técnicas de expansión pulmonar frente al uso de espirometría incentivada. Los resultados reafirman la relevancia de elegir el método kinésico adecuado para prevenir atelectasias.",
+      "objetivo": "Comparar los resultados clínicos entre la tos con respiración profunda y el uso de espirómetros incentivados.",
+      "metodologia": "Análisis retrospectivo de datos clínicos en pacientes postoperatorios sometidos a intervenciones respiratorias.",
+      "hallazgos": "No se mostraron diferencias drásticas en la prevención de complicaciones, destacando la importancia de la ejecución correcta según el paciente.",
+      "aplicacion": "Personaliza la elección entre técnicas activas de expansión pulmonar y espirometría según la fatiga y condición del paciente.",
+      "revista": "Am J Nurs",
+      "doi": "https://doi.org/10.1097/AJN.0000000000000418",
       "id": "paper-2"
     },
     {
-      "titulo": "Efectos de la estimulación térmico-mecánica combinada sobre la sensibilidad al dolor y la sumación temporal en la mucosa oral y la piel facial de participantes adultos jóvenes",
-      "titulo_original": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation in Oral Mucosa and Facial Skin of Young Adult Participants",
-      "resumen": "Este estudio investiga cómo la aplicación simultánea de estímulos térmicos y mecánicos altera la percepción del dolor y la sumación temporal en la región orofacial. Los hallazgos aportan nueva evidencia sobre la modulación del dolor trigeminal útil para el abordaje de la ATM.",
-      "objetivo": "Analizar la modulación de la sensibilidad al dolor trigeminal mediante estimulación térmico-mecánica combinada en adultos sanos.",
-      "metodologia": "Estudio experimental controlado en adultos jóvenes evaluando umbrales de dolor facial y en mucosa oral ante estímulos combinados.",
-      "hallazgos": "La estimulación térmico-mecánica altera significativamente los procesos de facilitación central del dolor en la región trigeminal.",
-      "aplicacion": "Comprender estos mecanismos nos permite diseñar mejores estrategias de fisioterapia desensibilizante en pacientes con dolor crónico y disfunción temporomandibular (ATM).",
-      "revista": "Eur J Pain",
-      "doi": "https://doi.org/10.1002/ejp.70471",
+      "titulo": "Limitando el daño colateral: infecciones nosocomiales con soporte circulatorio mecánico temporal",
+      "titulo_original": "Limiting collateral damage: Nosocomial infections in patients with temporary mechanical circulatory support",
+      "resumen": "El soporte circulatorio temporal en pacientes críticos aumenta el riesgo de infecciones nosocomiales y neumonías asociadas a ventilación. La prevención requiere un manejo multidisciplinario riguroso en la UCI.",
+      "objetivo": "Analizar la incidencia y el control de infecciones nosocomiales en pacientes con soporte circulatorio mecánico temporal.",
+      "metodologia": "Estudio clínico observacional enfocado en complicaciones infecciosas en pacientes críticos con dispositivos de soporte.",
+      "hallazgos": "Se identificaron factores de riesgo clave para infecciones asociadas a la atención de salud en pacientes altamente vulnerables.",
+      "aplicacion": "Extrema las medidas de higiene de vía aérea y cumple estrictamente los protocolos de prevención de PAV en pacientes críticos.",
+      "revista": "JHLT Open",
+      "doi": "https://doi.org/10.1016/j.jhlto.2026.100696",
       "id": "paper-3"
     },
     {
-      "titulo": "Consideraciones metodológicas y clínicas en un ensayo de inspiración por una sola fosa nasal para el manejo del dolor posterior a un trauma torácico",
-      "titulo_original": "Methodological and Clinical Considerations in a Trial of One Nostril Inspiration for Pain Management Following Thoracic Trauma",
-      "resumen": "Este artículo analiza la metodología detrás del uso de patrones respiratorios específicos, como la inspiración unilateral nasal, para modular el dolor agudo post-trauma de tórax. Se destaca su potencial rol como técnica complementaria en la kinesiología respiratoria y analgésica.",
-      "objetivo": "Evaluar consideraciones metodológicas y clínicas de la técnica de respiración por una fosa nasal en pacientes con dolor por trauma torácico.",
-      "metodologia": "Ensayos clínicos y análisis metodológico en pacientes adultos con traumatismo de tórax sometidos a intervenciones respiratorias.",
-      "hallazgos": "El control respiratorio enfocado demostró viabilidad clínica y posibles efectos neuromoduladores sobre la percepción del dolor torácico.",
-      "aplicacion": "Podemos explorar patrones respiratorios alternativos en nuestra sala ERA o UCI para optimizar el manejo kinesico-respiratorio del dolor en pacientes costales.",
-      "revista": "Physiother Res Int",
-      "doi": "https://doi.org/10.1002/pri.70382",
+      "titulo": "Efectos de la estimulación térmica y mecánica combinada en la sensibilidad al dolor orofacial",
+      "titulo_original": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation in Oral Mucosa and Facial Skin of Young Adult Participants",
+      "resumen": "Este estudio evalúa cómo la estimulación térmica y mecánica altera la sensibilidad al dolor en la mucosa oral y la piel facial. Estos hallazgos son clave para comprender los mecanismos de sensibilización central en pacientes con trastornos temporomandibulares (ATM).",
+      "objetivo": "Evaluar el impacto de la estimulación combinada térmico-mecánica en la modulación del dolor trigeminal.",
+      "metodologia": "Estudio experimental controlado en adultos jóvenes sanos evaluando umbrales de dolor mediante estímulos controlados.",
+      "hallazgos": "La estimulación combinada altera significativamente la sumación temporal del dolor en la región orofacial.",
+      "aplicacion": "Utiliza modalidades de termoterapia y terapia manual con precaución en pacientes con ATM hiperálgica.",
+      "revista": "Eur J Pain",
+      "doi": "https://doi.org/10.1002/ejp.70471",
       "id": "paper-4"
     }
   ],
   "noticias": [
     {
       "id": "news-1",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPUmlGZ1IwMUh5S2sxY1NpYzZuQmNIcVJBc2hMbHJzME5JNnVLMnlKRFVDUVZqQ1pVcXkwdlB1TEJwT1BUaGRMa3k4azhqRHVSN2VfcS1GQzBmSC1UYVlOWVlscHFhLWNYNlRCNlJTR3hqQVBqTm9uYjdLR09menZmNDJOOVMwUVd2dHVHTE55WnplZVZZZlJkME9NQzVaSmdnU1ZfdkQ4VU5hLVZSNE1vcHg0bWxVTGxsOFVVMUd4d3RBM3l3U2pWWWxuclpsM3M2UGwxLXlWYVpmczlPcWxLYWFYTEZKYXNjbE5NazhlbDVsUUttWkR3eDFlODRaTXM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNLU1tcHdKa3o1cUZMVzFlZ2hhY0g0Mi1tOWdScHlmbHJkejYwRC1HYzVzR0FtRHhFZGl3d2ZwTy1DcUx4alJoV0p5dnMyNTFQQlJ6cWtuY244ZHBzNEY0TThnby1fRGtwT183VTdYM1lFUFhwekVUMlhtckFQeXRnV1NkTVhKVGFqM0lTc0JoN3NKNmx1OXN3Rlp4TklkNUt4Q2w3RjdlWDMyR0hubmw2M3FvZC0tV2VSTFFyQTdEUHdFeHFRMnhISURLOHR2YU82d0NVbElBZ3NGTVpxdE8xR3pkYTBXZW9pZWVVSnhJMjZVeHFXeGd5LWhteEM?oc=5",
       "fuente": "BioBioChile",
-      "titulo": "¿Chile en estanflación? Expertos advierten por turbulento panorama de la economía chilena",
+      "titulo": "El dólar en Chile cierra un mes completo sobre la \"luca\" por primera vez en la historia",
       "detalle": "Información de actualidad en economía · chile según BioBioChile.",
       "categoria": "Economía · Chile",
       "borderGradient": "from-emerald-400 to-teal-500"
@@ -129,13 +129,13 @@ export const initialBriefData = {
     },
     {
       "id": "news-4",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPNFl4SDhDb09sV1ZMS1A1emJsMC13M0JHUEJtb0ZpY2YtVzlPd0h1RWZLN2NvMlZkSnJQLTMwNWUyekVMNF9NNTJINkNycEhBTjdGMDVjaXBaZWpyMVc5ekEwUVB4UHd4ZUwxUDN1Q1owUjh2U2k1SmxsbE9jcHoyd1V0QURlQmtvT2U1LU5BcDlKOV93cERNZDY2OVhNczlieXpLOWxNS1QwaGc0bmRpZ2pQSnhrYXlXRm5zckdpVWhMUEpyVmw0STBHeUkwNmJMSXAyQzhnNWF6ZjJ3VUE?oc=5",
-      "fuente": "Edición Cero",
-      "titulo": "Salud Digital implementó atención especializada en Telegastroenterología en hospitales de Iquique y Alto Hospicio",
-      "detalle": "Información de actualidad en norte grande según Edición Cero.",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR09MVzVKOHA2LXVjRzBXVUtaRzgxSzdxdENobFQ4b3BqVVpNaVFnUG9DN2VzdC12MEtxaFFhNUl4WkxfUkVZZUFoZ3BSa3pzakNTci1RSTNyRmtvN2QtWVItcEZleVhWN0pxZ21uWUFRRkJpS095cW5ReUQxM1RsNFllVU5XOEJJWEk3M19RSFFjUl9RRWExM0xKZ3F0aGZJQ0ZpQVVnNXMtajk3NF81cVJZdmdyUnktdFRBTXNhekFnckk?oc=5",
+      "fuente": "PortalPortuario",
+      "titulo": "Coordinación público-privada completa traslado de carga sobredimensionada desde Puerto de Iquique",
+      "detalle": "Información de actualidad en norte grande según PortalPortuario.",
       "categoria": "Norte Grande",
       "borderGradient": "from-purple-500 to-pink-500"
     }
   ],
-  "creado_en": "2026-12-19T15:08:04.476Z"
+  "creado_en": "2026-12-20T15:24:48.211Z"
 };
