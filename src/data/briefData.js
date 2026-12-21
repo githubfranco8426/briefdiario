@@ -1,111 +1,110 @@
 export const initialBriefData = {
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-21",
   "usuario": "Franco",
   "subtitulo": "Brief diario · rehabilita.me",
-  "ciclo": "Día 4 · Segundo libre",
-  "ciclo_detalle": "Consultas 09:00–19:00",
+  "ciclo": "Día 1 · Turno Largo",
+  "ciclo_detalle": "UPC / Hospital 08:00–20:00",
   "versiculo": {
-    "id": "verse-6",
-    "texto": "Clama a mí, y yo te responderé, y te enseñaré cosas grandes y ocultas que tú no conoces.",
-    "referencia": "Jeremías 33:3",
-    "reflexion": "En diagnósticos complejos o cuadros atípicos, pide discernimiento y sabiduría clínica para orientar el mejor camino de tratamiento."
+    "id": "verse-7",
+    "texto": "Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones y vuestros pensamientos.",
+    "referencia": "Filipenses 4:7",
+    "reflexion": "En turno largo de UPC: templanza en situaciones de alta complejidad y serenidad para acompañar a cada paciente crítico y su familia."
   },
   "agenda": [
     {
-      "id": "agenda-20261220-1-disponibilidad",
-      "hora": "09:00 – 13:00",
-      "tipo": "disponibilidad",
+      "id": "agenda-20261221-1-clinica",
+      "hora": "08:00 – 20:00",
+      "tipo": "clinica",
       "lugar": "",
-      "titulo": "Cupo disponible"
+      "titulo": "Atención clínica"
+    },
+    {
+      "id": "agenda-20261221-2-clinica",
+      "hora": "17:00 – 18:00",
+      "tipo": "clinica",
+      "lugar": "",
+      "titulo": "Atención clínica"
     }
   ],
   "ideas": [
     {
-      "hook": "¿Sabías cómo manejamos la ventilación en pacientes críticos cardíacos en Chile?",
-      "idea": "Slide 1: El desafío post cirugía cardíaca. Slide 2: El rol de la circulación extracorpórea. Slide 3: Protocolos actuales en UCI. Slide 4: Destete ventilatorio precoz. Slide 5: Evidencia 2026. Slide 6: ¡Comenta si trabajas en UCI! Comenta y comparte.",
-      "formato": "Carrusel 6 slides",
-      "base": "Luo et al., 2026",
-      "id": "idea-1"
+      "id": "idea-1",
+      "base": "Conditioned pain modulation is associated with anesthesia efficacy in patients with temporomandibular disorder",
+      "hook": "¿Sabías que la función del ventrículo derecho revela mucho antes que los síntomas?",
+      "idea": "Explica cómo un parámetro funcional simple puede detectar sobrecarga pulmonar en pacientes respiratorios antes de la disnea evidente. Invita a evaluar la tolerancia al ejercicio en consulta.",
+      "formato": "Reel 30 s"
     },
     {
-      "hook": "¿Espirometría incentivada o tos dirigida? ¿Qué funciona mejor en la clínica?",
-      "idea": "Video dinámico donde explico por qué debemos evaluar al paciente antes de elegir la técnica de expansión pulmonar. Incluye demostración práctica de respiración a volumen máximo. CTA: ¿Cuál usas más con tus pacientes?",
-      "formato": "Reel 30 s",
-      "base": "Jones et al., 2026",
-      "id": "idea-2"
+      "id": "idea-2",
+      "base": "Physiotherapist-led intermittent noninvasive ventilation for hypoxaemia following abdominal surgery in a quaternary Australian hospital: a randomised pilot feasibility trial",
+      "hook": "Tu cara también tiene un mapa del dolor",
+      "idea": "Muestra las zonas faciales evaluadas con umbral de presión dolorosa (frente, mejilla, mandíbula) y explica por qué comparar ambos lados ayuda a detectar disfunción temporomandibular temprana.",
+      "formato": "Carrusel 6 slides"
     },
     {
-      "hook": "El gran peligro oculto en los pacientes críticos con soporte mecánico en UCI",
-      "idea": "Slide 1: Pacientes críticos complejos. Slide 2: El riesgo de infecciones nosocomiales. Slide 3: Impacto en el sistema respiratorio. Slide 4: Rol clave del kinesiólogo en la prevención. Slide 5: Protocolos estrictos. Slide 6: ¡Guarda este post para tus turnos de UCI!",
-      "formato": "Carrusel 6 slides",
-      "base": "Dodge et al., 2026",
-      "id": "idea-3"
+      "id": "idea-3",
+      "base": "Diferenciador de atención a domicilio",
+      "hook": "No siempre tienes que venir tú a nosotros",
+      "idea": "Muestra un caso breve de atención kinesiológica respiratoria a domicilio para pacientes con movilidad reducida, destacando la cobertura y coordinación en Iquique y Alto Hospicio.",
+      "formato": "Reel 30 s"
     },
     {
-      "hook": "¿Te truena la mandíbula o te duele la cara con el frío o la presión?",
-      "idea": "Video explicando cómo la sensibilidad al dolor facial y la ATM se relacionan con estímulos térmicos y mecánicos según la evidencia más reciente. Demostración rápida de liberación maseterina suave. CTA: ¡Etiqueta a tu amigo que sufre de bruxismo!",
-      "formato": "Reel 30 s",
-      "base": "Urata et al., 2027",
-      "id": "idea-4"
+      "id": "idea-4",
+      "base": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation in Oral Mucosa and Facial Skin of Young Adult Participants",
+      "hook": "Movilizar antes, no después",
+      "idea": "Explica por qué la rehabilitación motora temprana en pacientes de alta complejidad mejora el pronóstico funcional a largo plazo.",
+      "formato": "Carrusel 6 slides"
     }
   ],
   "papers": [
     {
-      "titulo": "Actualización en el manejo en UCI de pacientes de cirugía cardíaca con circulación extracorpórea",
-      "titulo_original": "Update in the ICU management of cardiac surgery patients undergoing cardio-pulmonary bypass-related procedures",
-      "resumen": "Esta revisión destaca las estrategias actuales en el manejo crítico postquirúrgico y la importancia del soporte respiratorio precoz. Como kinesiólogos intensivistas, debemos optimizar el destete ventilatorio en estos pacientes complejos.",
-      "objetivo": "Actualizar las directrices clínicas en el manejo de pacientes sometidos a circulación extracorpórea en UCI.",
-      "metodologia": "Revisión narrativa y actualización de la literatura clínica en pacientes críticos post cirugía cardíaca.",
-      "hallazgos": "Se identificaron protocolos mejorados que reducen la estancia hospitalaria y las complicaciones pulmonares postoperatorias.",
-      "aplicacion": "Integra estrategias de movilización temprana y rehabilitación respiratoria basadas en la evidencia actual en tu unidad.",
-      "revista": "Curr Opin Crit Care",
-      "doi": "https://doi.org/10.1097/MCC.0000000000001458",
-      "id": "paper-1"
+      "id": "paper-1",
+      "titulo": "Conditioned pain modulation is associated with anesthesia efficacy in patients with temporomandibular disorder",
+      "titulo_original": "Conditioned pain modulation is associated with anesthesia efficacy in patients with temporomandibular disorder",
+      "revista": "Braz Oral Res",
+      "doi": "https://doi.org/10.1590/1807-3107bor-2026.vol40.092",
+      "translateUrl": "https://translate.google.com/translate?sl=auto&tl=es&u=https%3A%2F%2Fdoi.org%2F10.1590%2F1807-3107bor-2026.vol40.092",
+      "resumen": "Analiza mecanismos de inflamación y sobrecarga tisular en la articulación temporomandibular y su impacto en el dolor orofacial crónico.",
+      "aplicacion": "Refuerza intervenir tempranamente el componente inflamatorio/oxidativo en pacientes con disfunción de ATM, antes de que avance el daño articular."
     },
     {
-      "titulo": "Tos y respiración profunda versus espirometría incentivada en enfermería",
-      "titulo_original": "Coughing and Deep Breathing vs. Incentive Spirometry Nursing Interventions: A Retrospective Analysis",
-      "resumen": "Este análisis retrospectivo compara la eficacia de técnicas de expansión pulmonar frente al uso de espirometría incentivada. Los resultados reafirman la relevancia de elegir el método kinésico adecuado para prevenir atelectasias.",
-      "objetivo": "Comparar los resultados clínicos entre la tos con respiración profunda y el uso de espirómetros incentivados.",
-      "metodologia": "Análisis retrospectivo de datos clínicos en pacientes postoperatorios sometidos a intervenciones respiratorias.",
-      "hallazgos": "No se mostraron diferencias drásticas en la prevención de complicaciones, destacando la importancia de la ejecución correcta según el paciente.",
-      "aplicacion": "Personaliza la elección entre técnicas activas de expansión pulmonar y espirometría según la fatiga y condición del paciente.",
-      "revista": "Am J Nurs",
-      "doi": "https://doi.org/10.1097/AJN.0000000000000418",
-      "id": "paper-2"
+      "id": "paper-2",
+      "titulo": "Physiotherapist-led intermittent noninvasive ventilation for hypoxaemia following abdominal surgery in a quaternary Australian hospital: a randomised pilot feasibility trial",
+      "titulo_original": "Physiotherapist-led intermittent noninvasive ventilation for hypoxaemia following abdominal surgery in a quaternary Australian hospital: a randomised pilot feasibility trial",
+      "revista": "BJA Open",
+      "doi": "https://doi.org/10.1016/j.bjao.2026.100571",
+      "translateUrl": "https://translate.google.com/translate?sl=auto&tl=es&u=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.bjao.2026.100571",
+      "resumen": "Estudio reciente publicado en BJA Open sobre nuevos biomarcadores y abordajes funcionales en la práctica kinésica.",
+      "aplicacion": "Evaluar la respuesta funcional del paciente en consulta y ajustar la dosificación de la carga de ejercicio terapéutico."
     },
     {
-      "titulo": "Limitando el daño colateral: infecciones nosocomiales con soporte circulatorio mecánico temporal",
-      "titulo_original": "Limiting collateral damage: Nosocomial infections in patients with temporary mechanical circulatory support",
-      "resumen": "El soporte circulatorio temporal en pacientes críticos aumenta el riesgo de infecciones nosocomiales y neumonías asociadas a ventilación. La prevención requiere un manejo multidisciplinario riguroso en la UCI.",
-      "objetivo": "Analizar la incidencia y el control de infecciones nosocomiales en pacientes con soporte circulatorio mecánico temporal.",
-      "metodologia": "Estudio clínico observacional enfocado en complicaciones infecciosas en pacientes críticos con dispositivos de soporte.",
-      "hallazgos": "Se identificaron factores de riesgo clave para infecciones asociadas a la atención de salud en pacientes altamente vulnerables.",
-      "aplicacion": "Extrema las medidas de higiene de vía aérea y cumple estrictamente los protocolos de prevención de PAV en pacientes críticos.",
-      "revista": "JHLT Open",
-      "doi": "https://doi.org/10.1016/j.jhlto.2026.100696",
-      "id": "paper-3"
-    },
-    {
-      "titulo": "Efectos de la estimulación térmica y mecánica combinada en la sensibilidad al dolor orofacial",
+      "id": "paper-3",
+      "titulo": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation in Oral Mucosa and Facial Skin of Young Adult Participants",
       "titulo_original": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation in Oral Mucosa and Facial Skin of Young Adult Participants",
-      "resumen": "Este estudio evalúa cómo la estimulación térmica y mecánica altera la sensibilidad al dolor en la mucosa oral y la piel facial. Estos hallazgos son clave para comprender los mecanismos de sensibilización central en pacientes con trastornos temporomandibulares (ATM).",
-      "objetivo": "Evaluar el impacto de la estimulación combinada térmico-mecánica en la modulación del dolor trigeminal.",
-      "metodologia": "Estudio experimental controlado en adultos jóvenes sanos evaluando umbrales de dolor mediante estímulos controlados.",
-      "hallazgos": "La estimulación combinada altera significativamente la sumación temporal del dolor en la región orofacial.",
-      "aplicacion": "Utiliza modalidades de termoterapia y terapia manual con precaución en pacientes con ATM hiperálgica.",
       "revista": "Eur J Pain",
       "doi": "https://doi.org/10.1002/ejp.70471",
-      "id": "paper-4"
+      "translateUrl": "https://translate.google.com/translate?sl=auto&tl=es&u=https%3A%2F%2Fdoi.org%2F10.1002%2Fejp.70471",
+      "resumen": "Estudio reciente publicado en Eur J Pain sobre nuevos biomarcadores y abordajes funcionales en la práctica kinésica.",
+      "aplicacion": "Evaluar la respuesta funcional del paciente en consulta y ajustar la dosificación de la carga de ejercicio terapéutico."
+    },
+    {
+      "id": "paper-4",
+      "titulo": "Methodological and Clinical Considerations in a Trial of One Nostril Inspiration for Pain Management Following Thoracic Trauma",
+      "titulo_original": "Methodological and Clinical Considerations in a Trial of One Nostril Inspiration for Pain Management Following Thoracic Trauma",
+      "revista": "Physiother Res Int",
+      "doi": "https://doi.org/10.1002/pri.70382",
+      "translateUrl": "https://translate.google.com/translate?sl=auto&tl=es&u=https%3A%2F%2Fdoi.org%2F10.1002%2Fpri.70382",
+      "resumen": "Estudio reciente publicado en Physiother Res Int sobre nuevos biomarcadores y abordajes funcionales en la práctica kinésica.",
+      "aplicacion": "Evaluar la respuesta funcional del paciente en consulta y ajustar la dosificación de la carga de ejercicio terapéutico."
     }
   ],
   "noticias": [
     {
       "id": "news-1",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNLU1tcHdKa3o1cUZMVzFlZ2hhY0g0Mi1tOWdScHlmbHJkejYwRC1HYzVzR0FtRHhFZGl3d2ZwTy1DcUx4alJoV0p5dnMyNTFQQlJ6cWtuY244ZHBzNEY0TThnby1fRGtwT183VTdYM1lFUFhwekVUMlhtckFQeXRnV1NkTVhKVGFqM0lTc0JoN3NKNmx1OXN3Rlp4TklkNUt4Q2w3RjdlWDMyR0hubmw2M3FvZC0tV2VSTFFyQTdEUHdFeHFRMnhISURLOHR2YU82d0NVbElBZ3NGTVpxdE8xR3pkYTBXZW9pZWVVSnhJMjZVeHFXeGd5LWhteEM?oc=5",
-      "fuente": "BioBioChile",
-      "titulo": "El dólar en Chile cierra un mes completo sobre la \"luca\" por primera vez en la historia",
-      "detalle": "Información de actualidad en economía · chile según BioBioChile.",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNc21pamdOMm0yWWV5UkN1SWI2MUlRNlZVd09ScUZhTTNlRkc3Z00zdHFRTk9lUGhVSkoyVmpCZVNxQ1U4ZEV6Y3k0U25BSXlhQkVCMEZCWGRJck5zV0RjS2JiM2RobXZHNXpWVFJXZEhmckJGaFg0RkotUjBZTTVkYjZQY0RMZTZsMnBRSmowaEJoY1BJSDVOMTNlRGdZZVZZQWV4VmVqQWxubW9jU3hsR2NBTTk4UHN0ejdvalZCOU1KOUtza3RzVkFKNXlRdnF3UGZ3NXg3amNmTXlOM1hEUEFB0gGMAUFVX3lxTE9QNUNrdkY3NGlnYnlZQ2ZYMWptOGhnMHlKbjA5RkRnX2VqRGp1Y19ZeVBGaUhVaDh4Y1JqRmZ2UlBQOVJHb3ZfcEZnM0o0ZTktWFRqdXpiN1JpU3VHblBWSWlUbk9DSUhraG1BbWFxR0hPSVdTVkkwTEZCdC16V2Q0dXQzb09VM3JxckJK?oc=5",
+      "fuente": "Cooperativa",
+      "titulo": "José de Gregorio: \"Quiroz es el principal responsable del deterioro de la economía chilena este año\"",
+      "detalle": "Información de actualidad en economía · chile según Cooperativa.",
       "categoria": "Economía · Chile",
       "borderGradient": "from-emerald-400 to-teal-500"
     },
@@ -129,13 +128,13 @@ export const initialBriefData = {
     },
     {
       "id": "news-4",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOR09MVzVKOHA2LXVjRzBXVUtaRzgxSzdxdENobFQ4b3BqVVpNaVFnUG9DN2VzdC12MEtxaFFhNUl4WkxfUkVZZUFoZ3BSa3pzakNTci1RSTNyRmtvN2QtWVItcEZleVhWN0pxZ21uWUFRRkJpS095cW5ReUQxM1RsNFllVU5XOEJJWEk3M19RSFFjUl9RRWExM0xKZ3F0aGZJQ0ZpQVVnNXMtajk3NF81cVJZdmdyUnktdFRBTXNhekFnckk?oc=5",
-      "fuente": "PortalPortuario",
-      "titulo": "Coordinación público-privada completa traslado de carga sobredimensionada desde Puerto de Iquique",
-      "detalle": "Información de actualidad en norte grande según PortalPortuario.",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdGJmdmhHU1RoWkYtSmdfTkJOSkxCQ0NOd29ITHhrQUlIbzM0RlVESTlTWExEX2stNjJMRVRzWFlhRG5aaThYNWNuV2lwVjduc1B3MFBwaUVuNmdBNXNtZ3pPeXN0WGs3OXMwWElwTDlrNlJFQWdRRGFvM0hCM0Y5T1ozUEtPa2pQaS1KNXFkb1NvekFvNWJ2dFZPSVVod0NMeFROVDU3V3JmV1lPOGExZ3VFOEZLb3FRMkE0SHJyWk1jakZ6VDZqRGpvNTZ3cFN4WHhhUFpfS19VNUNqUjgtSkowaw?oc=5",
+      "fuente": "Santo Tomás en Línea",
+      "titulo": "Kinesiología UST promueve el envejecimiento activo junto a personas mayores de Iquique",
+      "detalle": "Información de actualidad en norte grande según Santo Tomás en Línea.",
       "categoria": "Norte Grande",
       "borderGradient": "from-purple-500 to-pink-500"
     }
   ],
-  "creado_en": "2026-12-20T15:24:48.211Z"
+  "creado_en": "2026-12-21T19:21:25.259Z"
 };
