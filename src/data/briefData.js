@@ -1,26 +1,33 @@
 export const initialBriefData = {
-  "fecha": "2026-12-21",
+  "fecha": "2026-12-22",
   "usuario": "Franco",
   "subtitulo": "Brief diario · rehabilita.me",
-  "ciclo": "Día 1 · Turno Largo",
-  "ciclo_detalle": "UPC / Hospital 08:00–20:00",
+  "ciclo": "Día 2 · Turno Noche",
+  "ciclo_detalle": "Ingreso 20:00 – Guardia nocturna",
   "versiculo": {
-    "id": "verse-7",
-    "texto": "Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones y vuestros pensamientos.",
-    "referencia": "Filipenses 4:7",
-    "reflexion": "En turno largo de UPC: templanza en situaciones de alta complejidad y serenidad para acompañar a cada paciente crítico y su familia."
+    "id": "verse-1",
+    "texto": "Mira que te mando que te esfuerces y seas valiente; no temas ni desmayes, porque Jehová tu Dios estará contigo en dondequiera que vayas.",
+    "referencia": "Josué 1:9",
+    "reflexion": "En guardia nocturna: lucidez, paciencia y protección durante las horas de mayor demanda y vigilancia."
   },
   "agenda": [
     {
-      "id": "agenda-20261221-1-clinica",
-      "hora": "08:00 – 20:00",
+      "id": "agenda-20261222-1-disponibilidad",
+      "hora": "09:00 – 13:00",
+      "tipo": "disponibilidad",
+      "lugar": "",
+      "titulo": "Cupo disponible"
+    },
+    {
+      "id": "agenda-20261222-2-clinica",
+      "hora": "20:00 – 08:00",
       "tipo": "clinica",
       "lugar": "",
       "titulo": "Atención clínica"
     },
     {
-      "id": "agenda-20261221-2-clinica",
-      "hora": "17:00 – 18:00",
+      "id": "agenda-20261222-3-clinica",
+      "hora": "Todo el día",
       "tipo": "clinica",
       "lugar": "",
       "titulo": "Atención clínica"
@@ -28,74 +35,82 @@ export const initialBriefData = {
   ],
   "ideas": [
     {
-      "id": "idea-1",
-      "base": "Conditioned pain modulation is associated with anesthesia efficacy in patients with temporomandibular disorder",
-      "hook": "¿Sabías que la función del ventrículo derecho revela mucho antes que los síntomas?",
-      "idea": "Explica cómo un parámetro funcional simple puede detectar sobrecarga pulmonar en pacientes respiratorios antes de la disnea evidente. Invita a evaluar la tolerancia al ejercicio en consulta.",
-      "formato": "Reel 30 s"
+      "hook": "¿Sientes la mandíbula trabada y mucho dolor al masticar?",
+      "idea": "Carrusel de 6 slides explicando cómo el ultrasonido terapéutico reduce el dolor en la ATM según la ciencia reciente. Slide 1: Gancho, Slide 2: El problema de la ATM, Slide 3: Qué dice el estudio de Zhou et al. (2027), Slide 4: Cómo actúa el ultrasonido, Slide 5: Beneficios clínicos, Slide 6: CTA comentando 'ATM'.",
+      "formato": "Carrusel 6 slides",
+      "base": "Zhou X, Wang D, Jiang F - Ultrasound Med Biol (2027)",
+      "id": "idea-1"
     },
     {
-      "id": "idea-2",
-      "base": "Physiotherapist-led intermittent noninvasive ventilation for hypoxaemia following abdominal surgery in a quaternary Australian hospital: a randomised pilot feasibility trial",
-      "hook": "Tu cara también tiene un mapa del dolor",
-      "idea": "Muestra las zonas faciales evaluadas con umbral de presión dolorosa (frente, mejilla, mandíbula) y explica por qué comparar ambos lados ayuda a detectar disfunción temporomandibular temprana.",
-      "formato": "Carrusel 6 slides"
+      "hook": "¿Sabías que la realidad virtual puede acelerar la recuperación respiratoria post-cirugía?",
+      "idea": "Reel dinámico mostrando el uso de tecnologías inmersivas. Slide 1: Gancho clínico en paciente crítico/quirúrgico, Slide 2: Explicación del estudio de Allam et al. sobre excursión diafragmática, Slide 3: Llamado a la acción para compartir con colegas de UCI.",
+      "formato": "Reel 30 s",
+      "base": "Allam NM, Abdel-Aal NM, Abd El-Azeim AS - Phys Ther (2026)",
+      "id": "idea-2"
     },
     {
-      "id": "idea-3",
-      "base": "Diferenciador de atención a domicilio",
-      "hook": "No siempre tienes que venir tú a nosotros",
-      "idea": "Muestra un caso breve de atención kinesiológica respiratoria a domicilio para pacientes con movilidad reducida, destacando la cobertura y coordinación en Iquique y Alto Hospicio.",
-      "formato": "Reel 30 s"
+      "hook": "¿Respirar mal puede empeorar el dolor en tu hombro?",
+      "idea": "Carrusel explicando la conexión entre la mecánica respiratoria y la capsulitis adhesiva. Slide 1: Pregunta retórica, Slide 2: El rol del diafragma y la cintura escapular, Slide 3: Resultados del estudio de Çelik Benli & Akçay Genal (2026), Slide 4: Ejercicio clave, Slide 5: Beneficios, Slide 6: CTA guardando el post.",
+      "formato": "Carrusel 6 slides",
+      "base": "Çelik Benli S, Akçay Genal B - J Back Musculoskelet Rehabil (2026)",
+      "id": "idea-3"
     },
     {
-      "id": "idea-4",
-      "base": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation in Oral Mucosa and Facial Skin of Young Adult Participants",
-      "hook": "Movilizar antes, no después",
-      "idea": "Explica por qué la rehabilitación motora temprana en pacientes de alta complejidad mejora el pronóstico funcional a largo plazo.",
-      "formato": "Carrusel 6 slides"
+      "hook": "¿Por qué duele tanto la cara ante cambios de temperatura?",
+      "idea": "Reel explicando la sensibilidad trigeminal y la estimulación térmico-mecánica basada en Urata et al. (2027). Incluye demostración práctica de evaluación clínica y CTA para agendar hora en consulta.",
+      "formato": "Reel 30 s",
+      "base": "Urata K, Castrillon EE, Exposto FG - Eur J Pain (2027)",
+      "id": "idea-4"
     }
   ],
   "papers": [
     {
-      "id": "paper-1",
-      "titulo": "Conditioned pain modulation is associated with anesthesia efficacy in patients with temporomandibular disorder",
-      "titulo_original": "Conditioned pain modulation is associated with anesthesia efficacy in patients with temporomandibular disorder",
-      "revista": "Braz Oral Res",
-      "doi": "https://doi.org/10.1590/1807-3107bor-2026.vol40.092",
-      "translateUrl": "https://translate.google.com/translate?sl=auto&tl=es&u=https%3A%2F%2Fdoi.org%2F10.1590%2F1807-3107bor-2026.vol40.092",
-      "resumen": "Analiza mecanismos de inflamación y sobrecarga tisular en la articulación temporomandibular y su impacto en el dolor orofacial crónico.",
-      "aplicacion": "Refuerza intervenir tempranamente el componente inflamatorio/oxidativo en pacientes con disfunción de ATM, antes de que avance el daño articular."
+      "titulo": "Ultrasonido terapéutico en el manejo del dolor por trastornos temporomandibulares",
+      "titulo_original": "Therapeutic Ultrasound for Pain Management in Temporomandibular Disorders: A Systematic Review of Clinical Evidence From Controlled and Prospective Studies",
+      "resumen": "Esta revisión sistemática analiza la efectividad del ultrasonido terapéutico para aliviar el dolor en pacientes con trastornos temporomandibulares. Los resultados sugieren beneficios clínicos en la reducción de la sintomatología dolorosa en la región maxilofacial.",
+      "objetivo": "Evaluar la evidencia clínica actual sobre el uso de ultrasonido terapéutico para el manejo del dolor en trastornos temporomandibulares.",
+      "metodologia": "Revisión sistemática de estudios clínicos controlados y prospectivos.",
+      "hallazgos": "Se observa una reducción significativa del dolor tras la aplicación de ultrasonido terapéutico en los trastornos de la ATM.",
+      "aplicacion": "Integra el ultrasonido terapéutico como coadyuvante en la clínica kinésica para el manejo inicial del dolor en pacientes con disfunción temporomandibular.",
+      "revista": "Ultrasound Med Biol",
+      "doi": "https://doi.org/10.1016/j.ultrasmedbio.2026.09.009",
+      "id": "paper-1"
     },
     {
-      "id": "paper-2",
-      "titulo": "Physiotherapist-led intermittent noninvasive ventilation for hypoxaemia following abdominal surgery in a quaternary Australian hospital: a randomised pilot feasibility trial",
-      "titulo_original": "Physiotherapist-led intermittent noninvasive ventilation for hypoxaemia following abdominal surgery in a quaternary Australian hospital: a randomised pilot feasibility trial",
-      "revista": "BJA Open",
-      "doi": "https://doi.org/10.1016/j.bjao.2026.100571",
-      "translateUrl": "https://translate.google.com/translate?sl=auto&tl=es&u=https%3A%2F%2Fdoi.org%2F10.1016%2Fj.bjao.2026.100571",
-      "resumen": "Estudio reciente publicado en BJA Open sobre nuevos biomarcadores y abordajes funcionales en la práctica kinésica.",
-      "aplicacion": "Evaluar la respuesta funcional del paciente en consulta y ajustar la dosificación de la carga de ejercicio terapéutico."
+      "titulo": "Impacto de la realidad virtual en la función pulmonar y diafragmática post cirugía abdominal",
+      "titulo_original": "Impact of virtual reality training on quality of life, diaphragmatic excursion, pulmonary function, and respiratory muscle strength after upper abdominal surgeries: a randomized controlled study",
+      "resumen": "Este ensayo clínico evaluó el entrenamiento con realidad virtual tras cirugías abdominales altas, demostrando mejoras significativas en la excursión diafragmática y la fuerza muscular respiratoria. Los pacientes intervenidos también mostraron una mejor calidad de vida y función pulmonar recuperada.",
+      "objetivo": "Determinar el impacto del entrenamiento con realidad virtual sobre la función pulmonar, la fuerza muscular respiratoria y la excursión diafragmática post-cirugía.",
+      "metodologia": "Estudio clínico aleatorizado y controlado en pacientes sometidos a cirugía abdominal superior.",
+      "hallazgos": "La realidad virtual mejora la excursión diafragmática, la fuerza muscular respiratoria y la calidad de vida postoperatoria.",
+      "aplicacion": "Utiliza herramientas inmersivas como la realidad virtual para motivar y potenciar la rehabilitación respiratoria en pacientes postquirúrgicos o críticos.",
+      "revista": "Phys Ther",
+      "doi": "https://doi.org/10.1093/ptj/pzag106",
+      "id": "paper-2"
     },
     {
-      "id": "paper-3",
-      "titulo": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation in Oral Mucosa and Facial Skin of Young Adult Participants",
+      "titulo": "Efecto de los ejercicios respiratorios en la rehabilitación del hombro congelado",
+      "titulo_original": "The effect of breathing exercises on pain, range of motion and quality of life in frozen shoulder rehabilitation: A randomized controlled study",
+      "resumen": "Este estudio aleatorizado demostró que integrar ejercicios respiratorios en la terapia física para el hombro congelado disminuye el dolor y mejora el rango de movimiento. Además, se evidenció un impacto positivo en la calidad de vida global de los pacientes.",
+      "objetivo": "Investigar el efecto de la inclusión de ejercicios respiratorios sobre el dolor, la movilidad y la calidad de vida en pacientes con hombro congelado.",
+      "metodologia": "Ensayo clínico aleatorizado controlado enfocado en pacientes con capsulitis adhesiva.",
+      "hallazgos": "La incorporación de patrones respiratorios específicos acelera la ganancia de rango articular y disminuye el dolor de hombro.",
+      "aplicacion": "Combina el control respiratorio con la terapia manual de hombro para modular el sistema nervioso autónomo y optimizar la relajación muscular.",
+      "revista": "J Back Musculoskelet Rehabil",
+      "doi": "https://doi.org/10.1177/10538127261500497",
+      "id": "paper-3"
+    },
+    {
+      "titulo": "Efectos de la estimulación térmica y mecánica combinada en la sensibilidad al dolor facial",
       "titulo_original": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation in Oral Mucosa and Facial Skin of Young Adult Participants",
+      "resumen": "La investigación evaluó cómo la estimulación térmica y mecánica combinada altera la percepción de la sensibilidad al dolor en la mucosa oral y la piel facial. Los hallazgos aportan nueva evidencia sobre la modulación sensorial en estructuras craneofaciales.",
+      "objetivo": "Analizar los efectos de la estimulación termo-mecánica combinada sobre la sensibilidad al dolor y la sumación temporal en la región facial y oral.",
+      "metodologia": "Estudio experimental y prospectivo en participantes adultos jóvenes sanos.",
+      "hallazgos": "La estimulación combinada altera de forma medible la sumación temporal y los umbrales de dolor en la zona trigeminal.",
+      "aplicacion": "Considera enfoques de estimulación sensitiva multimodal al diseñar estrategias de desensibilización para pacientes con dolor orofacial crónico.",
       "revista": "Eur J Pain",
       "doi": "https://doi.org/10.1002/ejp.70471",
-      "translateUrl": "https://translate.google.com/translate?sl=auto&tl=es&u=https%3A%2F%2Fdoi.org%2F10.1002%2Fejp.70471",
-      "resumen": "Estudio reciente publicado en Eur J Pain sobre nuevos biomarcadores y abordajes funcionales en la práctica kinésica.",
-      "aplicacion": "Evaluar la respuesta funcional del paciente en consulta y ajustar la dosificación de la carga de ejercicio terapéutico."
-    },
-    {
-      "id": "paper-4",
-      "titulo": "Methodological and Clinical Considerations in a Trial of One Nostril Inspiration for Pain Management Following Thoracic Trauma",
-      "titulo_original": "Methodological and Clinical Considerations in a Trial of One Nostril Inspiration for Pain Management Following Thoracic Trauma",
-      "revista": "Physiother Res Int",
-      "doi": "https://doi.org/10.1002/pri.70382",
-      "translateUrl": "https://translate.google.com/translate?sl=auto&tl=es&u=https%3A%2F%2Fdoi.org%2F10.1002%2Fpri.70382",
-      "resumen": "Estudio reciente publicado en Physiother Res Int sobre nuevos biomarcadores y abordajes funcionales en la práctica kinésica.",
-      "aplicacion": "Evaluar la respuesta funcional del paciente en consulta y ajustar la dosificación de la carga de ejercicio terapéutico."
+      "id": "paper-4"
     }
   ],
   "noticias": [
@@ -128,13 +143,13 @@ export const initialBriefData = {
     },
     {
       "id": "news-4",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdGJmdmhHU1RoWkYtSmdfTkJOSkxCQ0NOd29ITHhrQUlIbzM0RlVESTlTWExEX2stNjJMRVRzWFlhRG5aaThYNWNuV2lwVjduc1B3MFBwaUVuNmdBNXNtZ3pPeXN0WGs3OXMwWElwTDlrNlJFQWdRRGFvM0hCM0Y5T1ozUEtPa2pQaS1KNXFkb1NvekFvNWJ2dFZPSVVod0NMeFROVDU3V3JmV1lPOGExZ3VFOEZLb3FRMkE0SHJyWk1jakZ6VDZqRGpvNTZ3cFN4WHhhUFpfS19VNUNqUjgtSkowaw?oc=5",
-      "fuente": "Santo Tomás en Línea",
-      "titulo": "Kinesiología UST promueve el envejecimiento activo junto a personas mayores de Iquique",
-      "detalle": "Información de actualidad en norte grande según Santo Tomás en Línea.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLW5hRnpQaHhTbkRVR1dmY09tZURxb2NyVTdvd2lUOGU2V3lfLXc2UnFtcm10V2x5ZHNEVVdfdVJ0OW82UUpTUWhwTEZlb2ozRWE3alhISTlTeXBoOTJ1ZnZOZlZUcVhhZ1l2SjdEZHVrVXFBSnRXTFJ3SmtEZUkxRVVhejdqXzloSnNWVDhubmdyeHhyZ0E?oc=5",
+      "fuente": "Teletón",
+      "titulo": "Encuentro deportivo reunió a 30 usuarios de Teletón Arica e Iquique",
+      "detalle": "Información de actualidad en norte grande según Teletón.",
       "categoria": "Norte Grande",
       "borderGradient": "from-purple-500 to-pink-500"
     }
   ],
-  "creado_en": "2026-12-21T19:21:25.259Z"
+  "creado_en": "2026-12-22T17:07:25.056Z"
 };
