@@ -1,32 +1,25 @@
 export const initialBriefData = {
-  "fecha": "2026-12-22",
+  "fecha": "2026-12-23",
   "usuario": "Franco",
   "subtitulo": "Brief diario · rehabilita.me",
-  "ciclo": "Día 2 · Turno Noche",
-  "ciclo_detalle": "Ingreso 20:00 – Guardia nocturna",
+  "ciclo": "Día 3 · Saliente / Libre",
+  "ciclo_detalle": "Recuperación y fichas clínicas",
   "versiculo": {
-    "id": "verse-1",
-    "texto": "Mira que te mando que te esfuerces y seas valiente; no temas ni desmayes, porque Jehová tu Dios estará contigo en dondequiera que vayas.",
-    "referencia": "Josué 1:9",
-    "reflexion": "En guardia nocturna: lucidez, paciencia y protección durante las horas de mayor demanda y vigilancia."
+    "id": "verse-2",
+    "texto": "Pero los que esperan a Jehová tendrán nuevas fuerzas; levantarán alas como las águilas; correrán, y no se cansarán; caminarán, y no se fatigarán.",
+    "referencia": "Isaías 40:31",
+    "reflexion": "Día saliente de guardia: tiempo para descansar el cuerpo, renovar el espíritu y organizar fichas clínicas con calma."
   },
   "agenda": [
     {
-      "id": "agenda-20261222-1-disponibilidad",
-      "hora": "09:00 – 13:00",
-      "tipo": "disponibilidad",
+      "id": "agenda-20261223-1-personal",
+      "hora": "08:00 – 08:15",
+      "tipo": "personal",
       "lugar": "",
-      "titulo": "Cupo disponible"
+      "titulo": "Compromiso personal"
     },
     {
-      "id": "agenda-20261222-2-clinica",
-      "hora": "20:00 – 08:00",
-      "tipo": "clinica",
-      "lugar": "",
-      "titulo": "Atención clínica"
-    },
-    {
-      "id": "agenda-20261222-3-clinica",
+      "id": "agenda-20261223-2-clinica",
       "hora": "Todo el día",
       "tipo": "clinica",
       "lugar": "",
@@ -35,81 +28,81 @@ export const initialBriefData = {
   ],
   "ideas": [
     {
-      "hook": "¿Sientes la mandíbula trabada y mucho dolor al masticar?",
-      "idea": "Carrusel de 6 slides explicando cómo el ultrasonido terapéutico reduce el dolor en la ATM según la ciencia reciente. Slide 1: Gancho, Slide 2: El problema de la ATM, Slide 3: Qué dice el estudio de Zhou et al. (2027), Slide 4: Cómo actúa el ultrasonido, Slide 5: Beneficios clínicos, Slide 6: CTA comentando 'ATM'.",
+      "hook": "¿Tu mandíbula duele más cuando estás estresado?",
+      "idea": "Carrusel de 5 láminas explicando cómo la reactividad al estrés altera el tono muscular de la ATM y por qué la fisioterapia debe incluir manejo de la tensión.",
       "formato": "Carrusel 6 slides",
-      "base": "Zhou X, Wang D, Jiang F - Ultrasound Med Biol (2027)",
+      "base": "De-La-Hoz et al., 2027 (Cranio)",
       "id": "idea-1"
     },
     {
-      "hook": "¿Sabías que la realidad virtual puede acelerar la recuperación respiratoria post-cirugía?",
-      "idea": "Reel dinámico mostrando el uso de tecnologías inmersivas. Slide 1: Gancho clínico en paciente crítico/quirúrgico, Slide 2: Explicación del estudio de Allam et al. sobre excursión diafragmática, Slide 3: Llamado a la acción para compartir con colegas de UCI.",
+      "hook": "¿Sabías que la electroterapia no es solo para el TENS tradicional?",
+      "idea": "Video corto comparando diferentes corrientes analgésicas y su aplicación en la neuromodulación clínica.",
       "formato": "Reel 30 s",
-      "base": "Allam NM, Abdel-Aal NM, Abd El-Azeim AS - Phys Ther (2026)",
+      "base": "Tedla et al., 2026 (PLoS One)",
       "id": "idea-2"
     },
     {
-      "hook": "¿Respirar mal puede empeorar el dolor en tu hombro?",
-      "idea": "Carrusel explicando la conexión entre la mecánica respiratoria y la capsulitis adhesiva. Slide 1: Pregunta retórica, Slide 2: El rol del diafragma y la cintura escapular, Slide 3: Resultados del estudio de Çelik Benli & Akçay Genal (2026), Slide 4: Ejercicio clave, Slide 5: Beneficios, Slide 6: CTA guardando el post.",
-      "formato": "Carrusel 6 slides",
-      "base": "Çelik Benli S, Akçay Genal B - J Back Musculoskelet Rehabil (2026)",
+      "hook": "¿Te duele toda la mandíbula o solo un punto específico?",
+      "idea": "Reel demostrando con un algómetro cómo varía la sensibilidad a la presión dentro del mismo músculo masetero en pacientes con dolor crónico.",
+      "formato": "Reel 30 s",
+      "base": "Oyarzo et al., 2026 (Eur J Pain)",
       "id": "idea-3"
     },
     {
-      "hook": "¿Por qué duele tanto la cara ante cambios de temperatura?",
-      "idea": "Reel explicando la sensibilidad trigeminal y la estimulación térmico-mecánica basada en Urata et al. (2027). Incluye demostración práctica de evaluación clínica y CTA para agendar hora en consulta.",
-      "formato": "Reel 30 s",
-      "base": "Urata K, Castrillon EE, Exposto FG - Eur J Pain (2027)",
+      "hook": "¿Puede respirar bien tu diafragma evitar molestias digestivas?",
+      "idea": "Carrusel explicando la relación directa entre el patrón respiratorio diafragmático, la presión intraabdominal y la salud visceral.",
+      "formato": "Carrusel 6 slides",
+      "base": "Semwal et al., 2026 (Adv Mind Body Med)",
       "id": "idea-4"
     }
   ],
   "papers": [
     {
-      "titulo": "Ultrasonido terapéutico en el manejo del dolor por trastornos temporomandibulares",
-      "titulo_original": "Therapeutic Ultrasound for Pain Management in Temporomandibular Disorders: A Systematic Review of Clinical Evidence From Controlled and Prospective Studies",
-      "resumen": "Esta revisión sistemática analiza la efectividad del ultrasonido terapéutico para aliviar el dolor en pacientes con trastornos temporomandibulares. Los resultados sugieren beneficios clínicos en la reducción de la sintomatología dolorosa en la región maxilofacial.",
-      "objetivo": "Evaluar la evidencia clínica actual sobre el uso de ultrasonido terapéutico para el manejo del dolor en trastornos temporomandibulares.",
-      "metodologia": "Revisión sistemática de estudios clínicos controlados y prospectivos.",
-      "hallazgos": "Se observa una reducción significativa del dolor tras la aplicación de ultrasonido terapéutico en los trastornos de la ATM.",
-      "aplicacion": "Integra el ultrasonido terapéutico como coadyuvante en la clínica kinésica para el manejo inicial del dolor en pacientes con disfunción temporomandibular.",
-      "revista": "Ultrasound Med Biol",
-      "doi": "https://doi.org/10.1016/j.ultrasmedbio.2026.09.009",
+      "titulo": "Reactividad al estrés y dolor miofascial masticatorio",
+      "titulo_original": "Stress reactivity, but not stressful life events, is associated with treatment selection and clinical outcomes in masticatory myofascial pain patients. A pilot study",
+      "resumen": "Este estudio piloto evaluó cómo la reactividad al estrés influye en los resultados clínicos de pacientes con dolor miofascial masticatorio. Los hallazgos demuestran que la forma en que el paciente reacciona fisiológicamente al estrés condiciona el éxito terapéutico en la ATM.",
+      "objetivo": "Determinar la asociación entre la reactividad al estrés y la selección de tratamientos en pacientes con dolor miofascial masticatorio.",
+      "metodologia": "Estudio piloto con pacientes diagnosticados de dolor miofascial masticatorio evaluados mediante pruebas de reactividad al estrés.",
+      "hallazgos": "La reactividad al estrés se asoció significativamente con la selección del tratamiento y la evolución clínica de los pacientes.",
+      "aplicacion": "En la consulta kinesiológica de ATM, debemos evaluar el perfil de estrés del paciente para personalizar el abordaje terapéutico y mejorar los resultados.",
+      "revista": "Cranio",
+      "doi": "https://doi.org/10.1080/08869634.2026.2700944",
       "id": "paper-1"
     },
     {
-      "titulo": "Impacto de la realidad virtual en la función pulmonar y diafragmática post cirugía abdominal",
-      "titulo_original": "Impact of virtual reality training on quality of life, diaphragmatic excursion, pulmonary function, and respiratory muscle strength after upper abdominal surgeries: a randomized controlled study",
-      "resumen": "Este ensayo clínico evaluó el entrenamiento con realidad virtual tras cirugías abdominales altas, demostrando mejoras significativas en la excursión diafragmática y la fuerza muscular respiratoria. Los pacientes intervenidos también mostraron una mejor calidad de vida y función pulmonar recuperada.",
-      "objetivo": "Determinar el impacto del entrenamiento con realidad virtual sobre la función pulmonar, la fuerza muscular respiratoria y la excursión diafragmática post-cirugía.",
-      "metodologia": "Estudio clínico aleatorizado y controlado en pacientes sometidos a cirugía abdominal superior.",
-      "hallazgos": "La realidad virtual mejora la excursión diafragmática, la fuerza muscular respiratoria y la calidad de vida postoperatoria.",
-      "aplicacion": "Utiliza herramientas inmersivas como la realidad virtual para motivar y potenciar la rehabilitación respiratoria en pacientes postquirúrgicos o críticos.",
-      "revista": "Phys Ther",
-      "doi": "https://doi.org/10.1093/ptj/pzag106",
+      "titulo": "Corrientes diadinámicas versus TENS en estimulación tibial",
+      "titulo_original": "Efficacy of diadynamic currents versus transcutaneous electrical nerve stimulation for transcutaneous tibial nerve stimulation in subjects with overactive bladder syndrome: A double-blind randomized controlled trial",
+      "resumen": "Este ensayo clínico controlado comparó la efectividad de las corrientes diadinámicas frente al TENS en pacientes con síndrome de vejiga hiperactiva. Los resultados aportan evidencia sobre el uso de electroterapia en disfunciones del piso pélvico.",
+      "objetivo": "Evaluar la eficacia de las corrientes diadinámicas en comparación con el TENS para la estimulación nerviosa tibial transcutánea.",
+      "metodologia": "Ensayo clínico aleatorizado y doble ciego realizado en sujetos con síndrome de vejiga hiperactiva.",
+      "hallazgos": "Se observaron diferencias clínicas relevantes en la modulación neuroflectora según la corriente utilizada.",
+      "aplicacion": "Considerar la optimización de parámetros de electroterapia al tratar disfunciones autonómicas y neuromusculares complejas.",
+      "revista": "PLoS One",
+      "doi": "https://doi.org/10.1371/journal.pone.0362118",
       "id": "paper-2"
     },
     {
-      "titulo": "Efecto de los ejercicios respiratorios en la rehabilitación del hombro congelado",
-      "titulo_original": "The effect of breathing exercises on pain, range of motion and quality of life in frozen shoulder rehabilitation: A randomized controlled study",
-      "resumen": "Este estudio aleatorizado demostró que integrar ejercicios respiratorios en la terapia física para el hombro congelado disminuye el dolor y mejora el rango de movimiento. Además, se evidenció un impacto positivo en la calidad de vida global de los pacientes.",
-      "objetivo": "Investigar el efecto de la inclusión de ejercicios respiratorios sobre el dolor, la movilidad y la calidad de vida en pacientes con hombro congelado.",
-      "metodologia": "Ensayo clínico aleatorizado controlado enfocado en pacientes con capsulitis adhesiva.",
-      "hallazgos": "La incorporación de patrones respiratorios específicos acelera la ganancia de rango articular y disminuye el dolor de hombro.",
-      "aplicacion": "Combina el control respiratorio con la terapia manual de hombro para modular el sistema nervioso autónomo y optimizar la relajación muscular.",
-      "revista": "J Back Musculoskelet Rehabil",
-      "doi": "https://doi.org/10.1177/10538127261500497",
+      "titulo": "Sensibilidad a la presión en músculos masticatorios crónicos",
+      "titulo_original": "Assessment of Variations of Pressure Sensitivity Within and Between Chronic Painful Jaw Muscles-A Case-Control Clinical Study",
+      "resumen": "Este estudio clínico analizó las variaciones en la sensibilidad a la presión dentro de los músculos masticatorios dolorosos crónicos. Los datos muestran patrones específicos de hiperalgesia en pacientes con trastornos temporomandibulares crónicos.",
+      "objetivo": "Evaluar las variaciones de la sensibilidad a la presión intramuscular y entre diferentes músculos mandibulares dolorosos crónicos.",
+      "metodologia": "Estudio clínico de casos y controles enfocado en la medición algométrica de la musculatura masticatoria.",
+      "hallazgos": "Existen diferencias topográficas significativas en la sensibilidad a la presión dentro de los mismos músculos afectados por dolor crónico.",
+      "aplicacion": "Realizar una palpación algométrica detallada y localizada en la clínica permite identificar puntos gatillo específicos para un tratamiento miofascial más preciso.",
+      "revista": "Eur J Pain",
+      "doi": "https://doi.org/10.1002/ejp.70423",
       "id": "paper-3"
     },
     {
-      "titulo": "Efectos de la estimulación térmica y mecánica combinada en la sensibilidad al dolor facial",
-      "titulo_original": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation in Oral Mucosa and Facial Skin of Young Adult Participants",
-      "resumen": "La investigación evaluó cómo la estimulación térmica y mecánica combinada altera la percepción de la sensibilidad al dolor en la mucosa oral y la piel facial. Los hallazgos aportan nueva evidencia sobre la modulación sensorial en estructuras craneofaciales.",
-      "objetivo": "Analizar los efectos de la estimulación termo-mecánica combinada sobre la sensibilidad al dolor y la sumación temporal en la región facial y oral.",
-      "metodologia": "Estudio experimental y prospectivo en participantes adultos jóvenes sanos.",
-      "hallazgos": "La estimulación combinada altera de forma medible la sumación temporal y los umbrales de dolor en la zona trigeminal.",
-      "aplicacion": "Considera enfoques de estimulación sensitiva multimodal al diseñar estrategias de desensibilización para pacientes con dolor orofacial crónico.",
-      "revista": "Eur J Pain",
-      "doi": "https://doi.org/10.1002/ejp.70471",
+      "titulo": "Respiración diafragmática en el reflujo gastroesofágico",
+      "titulo_original": "Diaphragmatic Breathing as an Adjunctive Approach in Gastroesophageal Reflux Disease: Narrative Review of Its Mechanistic Basis and Clinical Evidence",
+      "resumen": "Esta revisión narrativa examina el rol de la respiración diafragmática como terapia complementaria en el manejo del reflujo gastroesofágico. Se destaca el impacto biomecánico del diafragma sobre la unión esofagogástrica.",
+      "objetivo": "Revisar las bases mecánicas y la evidencia clínica de la respiración diafragmática en pacientes con enfermedad por reflujo gastroesofágico.",
+      "metodologia": "Revisión narrativa de la literatura científica sobre la función respiratoria y gastrointestinal.",
+      "hallazgos": "El entrenamiento de los músculos respiratorios mejora la presión del esfínter esofágico inferior y reduce los síntomas de reflujo.",
+      "aplicacion": "Integrar ejercicios de reeducación respiratoria diafragmática en pacientes críticos o con patologías asociadas para mejorar la estabilidad del tronco y la presión abdominal.",
+      "revista": "Adv Mind Body Med",
+      "doi": "https://pubmed.ncbi.nlm.nih.gov/42735091/",
       "id": "paper-4"
     }
   ],
@@ -143,13 +136,13 @@ export const initialBriefData = {
     },
     {
       "id": "news-4",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLW5hRnpQaHhTbkRVR1dmY09tZURxb2NyVTdvd2lUOGU2V3lfLXc2UnFtcm10V2x5ZHNEVVdfdVJ0OW82UUpTUWhwTEZlb2ozRWE3alhISTlTeXBoOTJ1ZnZOZlZUcVhhZ1l2SjdEZHVrVXFBSnRXTFJ3SmtEZUkxRVVhejdqXzloSnNWVDhubmdyeHhyZ0E?oc=5",
-      "fuente": "Teletón",
-      "titulo": "Encuentro deportivo reunió a 30 usuarios de Teletón Arica e Iquique",
-      "detalle": "Información de actualidad en norte grande según Teletón.",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSTlGNmh6VFpzQktHeTR0aW80bjhoNlFvSWI3bHY0MllBX0xnLU1jMWtKNTJBLVVpUU9wZ0pnSGlrb0thUTJ0cGNxRXlBVFl3dGRrU21udmstaHJBRTVZOWlrVUtIZ05BME1KWWotZ0xyeWh6MXBQZFBUQUZING1PTmx0dWxWZkZucFNRZFFCNGIwUHJXN2JVOW5FNGRsdG5rczQxOC1xRmMtZw?oc=5",
+      "fuente": "Colegio de Profesores",
+      "titulo": "GREMIO DOCENTE SE REÚNE CON DIRECTOR EJECUTIVO SLEP IQUIQUE",
+      "detalle": "Información de actualidad en norte grande según Colegio de Profesores.",
       "categoria": "Norte Grande",
       "borderGradient": "from-purple-500 to-pink-500"
     }
   ],
-  "creado_en": "2026-12-22T17:07:25.056Z"
+  "creado_en": "2026-12-23T16:49:43.240Z"
 };
