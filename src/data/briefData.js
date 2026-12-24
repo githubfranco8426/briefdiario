@@ -1,118 +1,111 @@
 export const initialBriefData = {
-  "fecha": "2026-12-23",
+  "fecha": "2026-12-24",
   "usuario": "Franco",
   "subtitulo": "Brief diario · rehabilita.me",
-  "ciclo": "Día 3 · Saliente / Libre",
-  "ciclo_detalle": "Recuperación y fichas clínicas",
+  "ciclo": "Día 4 · Segundo libre",
+  "ciclo_detalle": "Consultas 09:00–19:00",
   "versiculo": {
-    "id": "verse-2",
-    "texto": "Pero los que esperan a Jehová tendrán nuevas fuerzas; levantarán alas como las águilas; correrán, y no se cansarán; caminarán, y no se fatigarán.",
-    "referencia": "Isaías 40:31",
-    "reflexion": "Día saliente de guardia: tiempo para descansar el cuerpo, renovar el espíritu y organizar fichas clínicas con calma."
+    "id": "verse-3",
+    "texto": "Todo lo puedo en Cristo que me fortalece.",
+    "referencia": "Filipenses 4:13",
+    "reflexion": "Para enfrentar los casos más desafiantes en UPC, consulta o a domicilio: cuentas con respaldo y templanza inquebrantable."
   },
   "agenda": [
     {
-      "id": "agenda-20261223-1-personal",
-      "hora": "08:00 – 08:15",
-      "tipo": "personal",
+      "id": "agenda-20261224-1-disponibilidad",
+      "hora": "09:00 – 13:00",
+      "tipo": "disponibilidad",
       "lugar": "",
-      "titulo": "Compromiso personal"
-    },
-    {
-      "id": "agenda-20261223-2-clinica",
-      "hora": "Todo el día",
-      "tipo": "clinica",
-      "lugar": "",
-      "titulo": "Atención clínica"
+      "titulo": "Cupo disponible"
     }
   ],
   "ideas": [
     {
-      "hook": "¿Tu mandíbula duele más cuando estás estresado?",
-      "idea": "Carrusel de 5 láminas explicando cómo la reactividad al estrés altera el tono muscular de la ATM y por qué la fisioterapia debe incluir manejo de la tensión.",
+      "hook": "¿Sabías que preparar tus pulmones puede mejorar tu rodilla?",
+      "idea": "Carrusel explicando el estudio de osteoartritis y IMT: Slide 1 Gancho, Slide 2 El problema de la espera quirúrgica, Slide 3 Qué es el entrenamiento inspiratorio, Slide 4 Resultados clave del estudio, Slide 5 Aplicación clínica en Chile, Slide 6 CTA invitando a evaluar tu función respiratoria.",
       "formato": "Carrusel 6 slides",
-      "base": "De-La-Hoz et al., 2027 (Cranio)",
+      "base": "Paper PMID 42002253",
       "id": "idea-1"
     },
     {
-      "hook": "¿Sabías que la electroterapia no es solo para el TENS tradicional?",
-      "idea": "Video corto comparando diferentes corrientes analgésicas y su aplicación en la neuromodulación clínica.",
+      "hook": "La clave para salvar la vida de un paciente crítico no solo está en el corazón, ¡sino en sus piernas!",
+      "idea": "Reel dinámico hablando sobre la importancia de la marcha precoz tras soporte circulatorio mecánico en infarto, explicando el análisis de 14 días y cerrando con llamado a agendar evaluación kinésica intensiva.",
       "formato": "Reel 30 s",
-      "base": "Tedla et al., 2026 (PLoS One)",
+      "base": "Paper PMID 42523488",
       "id": "idea-2"
     },
     {
-      "hook": "¿Te duele toda la mandíbula o solo un punto específico?",
-      "idea": "Reel demostrando con un algómetro cómo varía la sensibilidad a la presión dentro del mismo músculo masetero en pacientes con dolor crónico.",
-      "formato": "Reel 30 s",
-      "base": "Oyarzo et al., 2026 (Eur J Pain)",
+      "hook": "¿Sigues fatigado meses después del COVID? La ciencia tiene una respuesta",
+      "idea": "Carrusel desglosando la revisión sistemática de Long COVID: Slide 1 Gancho, Slide 2 El desafío del Long COVID, Slide 3 Qué dice la evidencia reciente, Slide 4 Importancia del pacing y la kinesiología, Slide 5 Cómo estructurar la rehabilitación, Slide 6 CTA para agenda profesional.",
+      "formato": "Carrusel 6 slides",
+      "base": "Paper PMID 42630997",
       "id": "idea-3"
     },
     {
-      "hook": "¿Puede respirar bien tu diafragma evitar molestias digestivas?",
-      "idea": "Carrusel explicando la relación directa entre el patrón respiratorio diafragmático, la presión intraabdominal y la salud visceral.",
-      "formato": "Carrusel 6 slides",
-      "base": "Semwal et al., 2026 (Adv Mind Body Med)",
+      "hook": "¿Se puede hacer kinesiología respiratoria en pacientes con trasplante de células madre?",
+      "idea": "Reel explicando cómo la fisioterapia acompaña toda la trayectoria de un trasplante alogénico para evitar complicaciones pulmonares, terminando con un llamado a la acción para derivación temprana.",
+      "formato": "Reel 30 s",
+      "base": "Paper PMID 42567275",
       "id": "idea-4"
     }
   ],
   "papers": [
     {
-      "titulo": "Reactividad al estrés y dolor miofascial masticatorio",
-      "titulo_original": "Stress reactivity, but not stressful life events, is associated with treatment selection and clinical outcomes in masticatory myofascial pain patients. A pilot study",
-      "resumen": "Este estudio piloto evaluó cómo la reactividad al estrés influye en los resultados clínicos de pacientes con dolor miofascial masticatorio. Los hallazgos demuestran que la forma en que el paciente reacciona fisiológicamente al estrés condiciona el éxito terapéutico en la ATM.",
-      "objetivo": "Determinar la asociación entre la reactividad al estrés y la selección de tratamientos en pacientes con dolor miofascial masticatorio.",
-      "metodologia": "Estudio piloto con pacientes diagnosticados de dolor miofascial masticatorio evaluados mediante pruebas de reactividad al estrés.",
-      "hallazgos": "La reactividad al estrés se asoció significativamente con la selección del tratamiento y la evolución clínica de los pacientes.",
-      "aplicacion": "En la consulta kinesiológica de ATM, debemos evaluar el perfil de estrés del paciente para personalizar el abordaje terapéutico y mejorar los resultados.",
-      "revista": "Cranio",
-      "doi": "https://doi.org/10.1080/08869634.2026.2700944",
+      "titulo": "El Rol de la Fisioterapia en el Trasplante de Células Madre Hematopoyéticas Alogénicas",
+      "titulo_original": "The Role of Physical Therapy Across the Transplant Trajectory in Allogeneic Hematopoietic Stem Cell Transplantation, A Systematic Review and Clinical Framework",
+      "resumen": "Esta revisión sistemática examina cómo la fisioterapia optimiza la recuperación funcional y respiratoria durante todo el proceso de trasplante celular. Establece un marco clínico para guiar la intervención kinesiológica en pacientes altamente complejos.",
+      "objetivo": "Evaluar la evidencia sobre el impacto de la terapia física en pacientes sometidos a trasplante alogénico de células madre.",
+      "metodologia": "Revisión sistemática de la literatura científica enfocada en la trayectoria del trasplante de células madre y la intervención física.",
+      "hallazgos": "La integración temprana de la fisioterapia mejora la capacidad funcional y reduce las complicaciones pulmonares post-trasplante.",
+      "aplicacion": "Implementa programas de movilización y acondicionamiento respiratorio desde el diagnóstico en pacientes hematológicos complejos.",
+      "revista": "Transplant Cell Ther",
+      "doi": "https://doi.org/10.1016/j.jtct.2026.07.024",
       "id": "paper-1"
     },
     {
-      "titulo": "Corrientes diadinámicas versus TENS en estimulación tibial",
-      "titulo_original": "Efficacy of diadynamic currents versus transcutaneous electrical nerve stimulation for transcutaneous tibial nerve stimulation in subjects with overactive bladder syndrome: A double-blind randomized controlled trial",
-      "resumen": "Este ensayo clínico controlado comparó la efectividad de las corrientes diadinámicas frente al TENS en pacientes con síndrome de vejiga hiperactiva. Los resultados aportan evidencia sobre el uso de electroterapia en disfunciones del piso pélvico.",
-      "objetivo": "Evaluar la eficacia de las corrientes diadinámicas en comparación con el TENS para la estimulación nerviosa tibial transcutánea.",
-      "metodologia": "Ensayo clínico aleatorizado y doble ciego realizado en sujetos con síndrome de vejiga hiperactiva.",
-      "hallazgos": "Se observaron diferencias clínicas relevantes en la modulación neuroflectora según la corriente utilizada.",
-      "aplicacion": "Considerar la optimización de parámetros de electroterapia al tratar disfunciones autonómicas y neuromusculares complejas.",
-      "revista": "PLoS One",
-      "doi": "https://doi.org/10.1371/journal.pone.0362118",
+      "titulo": "Efectos del Entrenamiento Muscular Inspiratorio en Pacientes con Osteoartritis de Rodilla",
+      "titulo_original": "Feasibility and Preliminary Effects of Inspiratory Muscle Training in Patients With Knee Osteoarthritis Awaiting Total Knee Arthroplasty: An 8-Week, Pilot Randomized Controlled Trial",
+      "resumen": "Este ensayo clínico piloto demuestra que 8 semanas de entrenamiento muscular inspiratorio son factibles y mejoran la condición física en pacientes que esperan artroplastia de rodilla. Destaca la conexión entre la capacidad respiratoria y la funcionalidad musculoesquelética.",
+      "objetivo": "Determinar la viabilidad y los efectos preliminares del entrenamiento de los músculos inspiratorios en la espera de cirugía de rodilla.",
+      "metodologia": "Ensayo clínico controlado aleatorizado piloto de 8 semanas de duración en pacientes con osteoartritis de rodilla.",
+      "hallazgos": "El entrenamiento inspiratorio mejoró significativamente la función respiratoria y la preparación general de los pacientes para la cirugía.",
+      "aplicacion": "Incorpora la rehabilitación respiratoria con umbrales de carga inspiratoria en pacientes prequirúrgicos ortopédicos.",
+      "revista": "Arch Phys Med Rehabil",
+      "doi": "https://doi.org/10.1016/j.apmr.2026.04.011",
       "id": "paper-2"
     },
     {
-      "titulo": "Sensibilidad a la presión en músculos masticatorios crónicos",
-      "titulo_original": "Assessment of Variations of Pressure Sensitivity Within and Between Chronic Painful Jaw Muscles-A Case-Control Clinical Study",
-      "resumen": "Este estudio clínico analizó las variaciones en la sensibilidad a la presión dentro de los músculos masticatorios dolorosos crónicos. Los datos muestran patrones específicos de hiperalgesia en pacientes con trastornos temporomandibulares crónicos.",
-      "objetivo": "Evaluar las variaciones de la sensibilidad a la presión intramuscular y entre diferentes músculos mandibulares dolorosos crónicos.",
-      "metodologia": "Estudio clínico de casos y controles enfocado en la medición algométrica de la musculatura masticatoria.",
-      "hallazgos": "Existen diferencias topográficas significativas en la sensibilidad a la presión dentro de los mismos músculos afectados por dolor crónico.",
-      "aplicacion": "Realizar una palpación algométrica detallada y localizada en la clínica permite identificar puntos gatillo específicos para un tratamiento miofascial más preciso.",
-      "revista": "Eur J Pain",
-      "doi": "https://doi.org/10.1002/ejp.70423",
+      "titulo": "Significado Pronóstico de la Recuperación de la Marcha Tras Soporte Circulatorio Mecánico",
+      "titulo_original": "Prognostic Significance of Gait Recovery after Mechanical Circulatory Support Weaning in Acute Myocardial Infarction: A 14-Day Landmark Analysis",
+      "resumen": "Este estudio analiza cómo la recuperación temprana de la marcha tras el destete de soporte circulatorio marca el pronóstico vital en infarto agudo de miocardio. Subraya la importancia crítica de la kinesiología motora precoz en la unidad de paciente crítico.",
+      "objetivo": "Evaluar el valor pronóstico de la recuperación de la marcha a los 14 días tras el retiro de soporte circulatorio mecánico por infarto.",
+      "metodologia": "Análisis de puntos de referencia (landmark analysis) a 14 días en pacientes con infarto agudo de miocardio y soporte circulatorio previo.",
+      "hallazgos": "Una recuperación temprana de la marcha se asocia con mejores resultados clínicos a mediano plazo en pacientes críticos cardiovasculares.",
+      "aplicacion": "Evalúa y entrena la sedestación y bipedestación de forma precoz en pacientes críticos cardiovasculares post-soporte mecánico.",
+      "revista": "Prog Rehabil Med",
+      "doi": "https://doi.org/10.2490/prm.20260038",
       "id": "paper-3"
     },
     {
-      "titulo": "Respiración diafragmática en el reflujo gastroesofágico",
-      "titulo_original": "Diaphragmatic Breathing as an Adjunctive Approach in Gastroesophageal Reflux Disease: Narrative Review of Its Mechanistic Basis and Clinical Evidence",
-      "resumen": "Esta revisión narrativa examina el rol de la respiración diafragmática como terapia complementaria en el manejo del reflujo gastroesofágico. Se destaca el impacto biomecánico del diafragma sobre la unión esofagogástrica.",
-      "objetivo": "Revisar las bases mecánicas y la evidencia clínica de la respiración diafragmática en pacientes con enfermedad por reflujo gastroesofágico.",
-      "metodologia": "Revisión narrativa de la literatura científica sobre la función respiratoria y gastrointestinal.",
-      "hallazgos": "El entrenamiento de los músculos respiratorios mejora la presión del esfínter esofágico inferior y reduce los síntomas de reflujo.",
-      "aplicacion": "Integrar ejercicios de reeducación respiratoria diafragmática en pacientes críticos o con patologías asociadas para mejorar la estabilidad del tronco y la presión abdominal.",
-      "revista": "Adv Mind Body Med",
-      "doi": "https://pubmed.ncbi.nlm.nih.gov/42735091/",
+      "titulo": "Revisión Sistemática de Ensayos Clínicos para el Tratamiento del Síndrome de Long COVID",
+      "titulo_original": "Systematic Review of Randomized Clinical Trials for the Treatment of Long COVID Syndrome",
+      "resumen": "Esta revisión analiza la efectividad de los ensayos clínicos enfocados en mitigar los síntomas persistentes del Long COVID. Aporta evidencia clave para el abordaje kinésico integral de la fatiga crónica y la disfunción respiratoria post-viral.",
+      "objetivo": "Sintetizar la evidencia de ensayos clínicos aleatorizados sobre las opciones terapéuticas para el síndrome de Long COVID.",
+      "metodologia": "Revisión sistemática de ensayos clínicos aleatorizados orientados al manejo de pacientes con síndrome de Long COVID.",
+      "hallazgos": "Las intervenciones multicéntricas y el ejercicio graduado supervisado muestran beneficios en la calidad de vida de los pacientes.",
+      "aplicacion": "Diseña programas de pacing y readaptación al esfuerzo personalizados para tus pacientes con secuelas prolongadas de COVID-19.",
+      "revista": "J Community Hosp Intern Med Perspect",
+      "doi": "https://doi.org/10.55729/2000-9666.1612",
       "id": "paper-4"
     }
   ],
   "noticias": [
     {
       "id": "news-1",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNc21pamdOMm0yWWV5UkN1SWI2MUlRNlZVd09ScUZhTTNlRkc3Z00zdHFRTk9lUGhVSkoyVmpCZVNxQ1U4ZEV6Y3k0U25BSXlhQkVCMEZCWGRJck5zV0RjS2JiM2RobXZHNXpWVFJXZEhmckJGaFg0RkotUjBZTTVkYjZQY0RMZTZsMnBRSmowaEJoY1BJSDVOMTNlRGdZZVZZQWV4VmVqQWxubW9jU3hsR2NBTTk4UHN0ejdvalZCOU1KOUtza3RzVkFKNXlRdnF3UGZ3NXg3amNmTXlOM1hEUEFB0gGMAUFVX3lxTE9QNUNrdkY3NGlnYnlZQ2ZYMWptOGhnMHlKbjA5RkRnX2VqRGp1Y19ZeVBGaUhVaDh4Y1JqRmZ2UlBQOVJHb3ZfcEZnM0o0ZTktWFRqdXpiN1JpU3VHblBWSWlUbk9DSUhraG1BbWFxR0hPSVdTVkkwTEZCdC16V2Q0dXQzb09VM3JxckJK?oc=5",
-      "fuente": "Cooperativa",
-      "titulo": "José de Gregorio: \"Quiroz es el principal responsable del deterioro de la economía chilena este año\"",
-      "detalle": "Información de actualidad en economía · chile según Cooperativa.",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaFZhZFk3WFR0VkpPVllZekVYNkJHQVZnYUJ1RC1RUUNMZVpkeE5nTnJvdE9HbXNxV0dmbllMaGo4cnVDLVVMdTB6di1uaEFYZ3Y2Nk9Od0I0Zjh6RndHeHgzckMtTG5pMEhsSXBhNm4zQVF1ZzVrYXBQdXFmN0JqWlhQTUd3dWRDVFNFZjBtSVptZWhuY0R4UUZ5dnBJQzBHeUQzaGI0N2FHUzdNbTRZay1ZazB4NnVURmxxdk5PdDFVTk120gHmAUFVX3lxTFBrb2toM044NzBKXzVYWDVldDZmU3VPSVY1Z3pmRFdkQXNwVVBnRjlOSWFHUFJBM3BaZnRJaXJKLXYwMG9fUzZrWjJ0WklUWEN6SzdUb3VDcWo2V21CdW5KU2tXbjItdnVObmpKMHdRa2llNkxiSHlzcTVySUVmN1FDT3pDMzROX1pSem9QU3lOMUF1LWE5WTZaRnlYRV9SRG15b2dBem5kOVphWE1EQ2RSQkUxb2NVSEt5Y1Y5X0ZOUnNCMnRRQ1I5VmtXOXhqUWZjbVV4R1RoOEJvVFBwNndpSmNhQmNn?oc=5",
+      "fuente": "La Tercera",
+      "titulo": "Último IPoM del año: ¿qué proyecta el Banco Central para la economía chilena en 2027?",
+      "detalle": "Información de actualidad en economía · chile según La Tercera.",
       "categoria": "Economía · Chile",
       "borderGradient": "from-emerald-400 to-teal-500"
     },
@@ -136,13 +129,13 @@ export const initialBriefData = {
     },
     {
       "id": "news-4",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSTlGNmh6VFpzQktHeTR0aW80bjhoNlFvSWI3bHY0MllBX0xnLU1jMWtKNTJBLVVpUU9wZ0pnSGlrb0thUTJ0cGNxRXlBVFl3dGRrU21udmstaHJBRTVZOWlrVUtIZ05BME1KWWotZ0xyeWh6MXBQZFBUQUZING1PTmx0dWxWZkZucFNRZFFCNGIwUHJXN2JVOW5FNGRsdG5rczQxOC1xRmMtZw?oc=5",
-      "fuente": "Colegio de Profesores",
-      "titulo": "GREMIO DOCENTE SE REÚNE CON DIRECTOR EJECUTIVO SLEP IQUIQUE",
-      "detalle": "Información de actualidad en norte grande según Colegio de Profesores.",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS2NCRnc4MEpRMWhBWXRVZXNKODBqSnNzWHFkb0hqNTlKZkxWTjNhU1E3YmkyVlhXb3pRLXZyNnhidEVnQ2ZwNEpnSFltRGc1T0psaTNqaUNGcFRhZnJuTmZMeld1VFpXQTBoYzRfZHo2WUEyV3R4MmJIVzJTaHJlUmEwYTNLUTNQclMyVjNGd1ZIenRiemFiUGFMSTNPaEJ1bGItQXc5TUZYSEZNeHZQU3JFd0Jobk0wMk5z?oc=5",
+      "fuente": "Teletrece",
+      "titulo": "Conmoción en vípsera de Navidad en Iquique: niña de dos años murió tras presentar cuadro severo de desnutrición",
+      "detalle": "Información de actualidad en norte grande según Teletrece.",
       "categoria": "Norte Grande",
       "borderGradient": "from-purple-500 to-pink-500"
     }
   ],
-  "creado_en": "2026-12-23T16:49:43.240Z"
+  "creado_en": "2026-12-24T16:45:32.538Z"
 };
