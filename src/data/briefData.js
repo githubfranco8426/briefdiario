@@ -1,111 +1,111 @@
 export const initialBriefData = {
-  "fecha": "2026-12-24",
+  "fecha": "2026-12-25",
   "usuario": "Franco",
   "subtitulo": "Brief diario · rehabilita.me",
-  "ciclo": "Día 4 · Segundo libre",
-  "ciclo_detalle": "Consultas 09:00–19:00",
+  "ciclo": "Día 1 · Turno Largo",
+  "ciclo_detalle": "UPC / Hospital 08:00–20:00",
   "versiculo": {
-    "id": "verse-3",
-    "texto": "Todo lo puedo en Cristo que me fortalece.",
-    "referencia": "Filipenses 4:13",
-    "reflexion": "Para enfrentar los casos más desafiantes en UPC, consulta o a domicilio: cuentas con respaldo y templanza inquebrantable."
+    "id": "verse-4",
+    "texto": "Alzaré mis ojos a los montes; ¿de dónde vendrá mi socorro? Mi socorro viene de Jehová, que hizo los cielos y la tierra.",
+    "referencia": "Salmos 121:1-2",
+    "reflexion": "En turno largo de UPC: templanza en situaciones de alta complejidad y serenidad para acompañar a cada paciente crítico y su familia."
   },
   "agenda": [
     {
-      "id": "agenda-20261224-1-disponibilidad",
-      "hora": "09:00 – 13:00",
-      "tipo": "disponibilidad",
+      "id": "agenda-20261225-1-clinica",
+      "hora": "08:00 – 20:00",
+      "tipo": "clinica",
       "lugar": "",
-      "titulo": "Cupo disponible"
+      "titulo": "Atención clínica"
     }
   ],
   "ideas": [
     {
-      "hook": "¿Sabías que preparar tus pulmones puede mejorar tu rodilla?",
-      "idea": "Carrusel explicando el estudio de osteoartritis y IMT: Slide 1 Gancho, Slide 2 El problema de la espera quirúrgica, Slide 3 Qué es el entrenamiento inspiratorio, Slide 4 Resultados clave del estudio, Slide 5 Aplicación clínica en Chile, Slide 6 CTA invitando a evaluar tu función respiratoria.",
+      "hook": "¿Sabías que la nueva guía ASSOBRAFIR cambia la forma en que movemos al paciente crítico en la UCI?",
+      "idea": "Slide 1: Hook impactante. Slide 2: El problema de la debilidad en UCI. Slide 3: Qué recomienda la nueva guía 2026. Slide 4: Beneficios de la movilización precoz. Slide 5: El rol clave del kinesiólogo intensivist. Slide 6: Guárdatelo y compártelo. CTA: Comenta 'GUÍA' para recibir el resumen.",
       "formato": "Carrusel 6 slides",
-      "base": "Paper PMID 42002253",
+      "base": "ASSOBRAFIR clinical practice guidelines in intensive care physical therapy (PMID: 42710394)",
       "id": "idea-1"
     },
     {
-      "hook": "La clave para salvar la vida de un paciente crítico no solo está en el corazón, ¡sino en sus piernas!",
-      "idea": "Reel dinámico hablando sobre la importancia de la marcha precoz tras soporte circulatorio mecánico en infarto, explicando el análisis de 14 días y cerrando con llamado a agendar evaluación kinésica intensiva.",
+      "hook": "¿Te duele la mandíbula y sientes la cara ultra sensible? Podría ser tu ATM.",
+      "idea": "Inicio mostrando la zona trigeminal. Explicar cómo un nuevo estudio mide los umbrales de dolor facial. Mostrar autoevaluación básica de presión. Importancia de la fisioterapia cráneo-cervical. CTA: Agenda tu evaluación de ATM en Santiago conmigo.",
       "formato": "Reel 30 s",
-      "base": "Paper PMID 42523488",
+      "base": "Facial pressure pain thresholds in healthy Chinese adults (PMID: 42703050)",
       "id": "idea-2"
     },
     {
-      "hook": "¿Sigues fatigado meses después del COVID? La ciencia tiene una respuesta",
-      "idea": "Carrusel desglosando la revisión sistemática de Long COVID: Slide 1 Gancho, Slide 2 El desafío del Long COVID, Slide 3 Qué dice la evidencia reciente, Slide 4 Importancia del pacing y la kinesiología, Slide 5 Cómo estructurar la rehabilitación, Slide 6 CTA para agenda profesional.",
+      "hook": "¿Pacientes con traqueostomía entrenando brazos? Sí, y esto revoluciona su respiración.",
+      "idea": "Slide 1: Titular fuerte. Slide 2: El desafío de la traqueostomía prolongada. Slide 3: ¿Qué dice el estudio de BMC Pulmonary Med? Slide 4: Cómo entrenar extremidades superiores mejora el aire. Slide 5: Impacto directo en la calidad de vida. Slide 6: Sígueme para más evidencia clínica. CTA: Etiqueta a un colega kinesiólogo.",
       "formato": "Carrusel 6 slides",
-      "base": "Paper PMID 42630997",
+      "base": "Evaluating the impact of upper limb training on respiratory function in long-term tracheostomy patients (PMID: 42934624)",
       "id": "idea-3"
     },
     {
-      "hook": "¿Se puede hacer kinesiología respiratoria en pacientes con trasplante de células madre?",
-      "idea": "Reel explicando cómo la fisioterapia acompaña toda la trayectoria de un trasplante alogénico para evitar complicaciones pulmonares, terminando con un llamado a la acción para derivación temprana.",
+      "hook": "Esto es lo último en el manejo del paciente crítico post-cirugía cardíaca.",
+      "idea": "Video dinámico explicando los puntos clave del bypass cardiopulmonar en UCI. Enfoque en la oxigenación y el destete ventilatorio precoz. Importancia del equipo multidisciplinario en Chile. Cierre con reflexión profesional. CTA: Déjame tus dudas en comentarios.",
       "formato": "Reel 30 s",
-      "base": "Paper PMID 42567275",
+      "base": "Update in the ICU management of cardiac surgery patients undergoing cardio-pulmonary bypass-related procedures (PMID: 43216976)",
       "id": "idea-4"
     }
   ],
   "papers": [
     {
-      "titulo": "El Rol de la Fisioterapia en el Trasplante de Células Madre Hematopoyéticas Alogénicas",
-      "titulo_original": "The Role of Physical Therapy Across the Transplant Trajectory in Allogeneic Hematopoietic Stem Cell Transplantation, A Systematic Review and Clinical Framework",
-      "resumen": "Esta revisión sistemática examina cómo la fisioterapia optimiza la recuperación funcional y respiratoria durante todo el proceso de trasplante celular. Establece un marco clínico para guiar la intervención kinesiológica en pacientes altamente complejos.",
-      "objetivo": "Evaluar la evidencia sobre el impacto de la terapia física en pacientes sometidos a trasplante alogénico de células madre.",
-      "metodologia": "Revisión sistemática de la literatura científica enfocada en la trayectoria del trasplante de células madre y la intervención física.",
-      "hallazgos": "La integración temprana de la fisioterapia mejora la capacidad funcional y reduce las complicaciones pulmonares post-trasplante.",
-      "aplicacion": "Implementa programas de movilización y acondicionamiento respiratorio desde el diagnóstico en pacientes hematológicos complejos.",
-      "revista": "Transplant Cell Ther",
-      "doi": "https://doi.org/10.1016/j.jtct.2026.07.024",
+      "titulo": "Guías de práctica clínica de ASSOBRAFIR para la rehabilitación en adultos críticamente enfermos",
+      "titulo_original": "ASSOBRAFIR clinical practice guidelines in intensive care physical therapy: Rehabilitation strategies in critically ill adults",
+      "resumen": "Estas directrices actualizan las estrategias de movilización y rehabilitación física basadas en evidencia para pacientes adultos en unidades de cuidados intensivos. Establecen recomendaciones clave para prevenir la debilidad adquirida en UCI y mejorar la funcionalidad post-alta.",
+      "objetivo": "Proveer recomendaciones clínicas basadas en evidencia para optimizar las estrategias de rehabilitación en adultos críticamente enfermos.",
+      "metodologia": "Revisión sistemática y consenso de expertos enfocado en la elaboración de guías de práctica clínica para fisioterapia en pacientes críticos adultos.",
+      "hallazgos": "Se estandarizaron protocolos actualizados sobre movilización precoz y manejo respiratorio en el paciente crítico para acelerar su recuperación.",
+      "aplicacion": "Implementa estos protocolos basados en guías internacionales en tu práctica diaria en la UCI para estandarizar el cuidado y mejorar la sobrevida funcional.",
+      "revista": "Braz J Phys Ther",
+      "doi": "https://doi.org/10.1016/j.bjpt.2026.101635",
       "id": "paper-1"
     },
     {
-      "titulo": "Efectos del Entrenamiento Muscular Inspiratorio en Pacientes con Osteoartritis de Rodilla",
-      "titulo_original": "Feasibility and Preliminary Effects of Inspiratory Muscle Training in Patients With Knee Osteoarthritis Awaiting Total Knee Arthroplasty: An 8-Week, Pilot Randomized Controlled Trial",
-      "resumen": "Este ensayo clínico piloto demuestra que 8 semanas de entrenamiento muscular inspiratorio son factibles y mejoran la condición física en pacientes que esperan artroplastia de rodilla. Destaca la conexión entre la capacidad respiratoria y la funcionalidad musculoesquelética.",
-      "objetivo": "Determinar la viabilidad y los efectos preliminares del entrenamiento de los músculos inspiratorios en la espera de cirugía de rodilla.",
-      "metodologia": "Ensayo clínico controlado aleatorizado piloto de 8 semanas de duración en pacientes con osteoartritis de rodilla.",
-      "hallazgos": "El entrenamiento inspiratorio mejoró significativamente la función respiratoria y la preparación general de los pacientes para la cirugía.",
-      "aplicacion": "Incorpora la rehabilitación respiratoria con umbrales de carga inspiratoria en pacientes prequirúrgicos ortopédicos.",
-      "revista": "Arch Phys Med Rehabil",
-      "doi": "https://doi.org/10.1016/j.apmr.2026.04.011",
+      "titulo": "Umbrales de dolor a la presión facial en adultos sanos: distribución y factores asociados",
+      "titulo_original": "Facial pressure pain thresholds in healthy Chinese adults: Distributions and associated factors",
+      "resumen": "Este estudio analiza los valores normativos y factores asociados de los umbrales de dolor a la presión en la musculatura facial y zonas relacionadas con la ATM. Los resultados permiten comprender mejor la sensibilidad craneofacial para una evaluación clínica más precisa.",
+      "objetivo": "Determinar la distribución y los factores asociados a los umbrales de dolor por presión facial en adultos sanos.",
+      "metodologia": "Estudio transversal observacional evaluando umbrales de dolor por presión en la región facial de una cohorte de adultos sanos.",
+      "hallazgos": "Se identificaron diferencias significativas en los umbrales según el sexo y las zonas anatómicas específicas evaluadas en la región craneofacial.",
+      "aplicacion": "Utiliza estos parámetros normativos de sensibilidad facial para mejorar la precisión diagnóstica en pacientes con trastornos temporomandibulares (ATM).",
+      "revista": "Cranio",
+      "doi": "https://doi.org/10.1080/08869634.2026.2725144",
       "id": "paper-2"
     },
     {
-      "titulo": "Significado Pronóstico de la Recuperación de la Marcha Tras Soporte Circulatorio Mecánico",
-      "titulo_original": "Prognostic Significance of Gait Recovery after Mechanical Circulatory Support Weaning in Acute Myocardial Infarction: A 14-Day Landmark Analysis",
-      "resumen": "Este estudio analiza cómo la recuperación temprana de la marcha tras el destete de soporte circulatorio marca el pronóstico vital en infarto agudo de miocardio. Subraya la importancia crítica de la kinesiología motora precoz en la unidad de paciente crítico.",
-      "objetivo": "Evaluar el valor pronóstico de la recuperación de la marcha a los 14 días tras el retiro de soporte circulatorio mecánico por infarto.",
-      "metodologia": "Análisis de puntos de referencia (landmark analysis) a 14 días en pacientes con infarto agudo de miocardio y soporte circulatorio previo.",
-      "hallazgos": "Una recuperación temprana de la marcha se asocia con mejores resultados clínicos a mediano plazo en pacientes críticos cardiovasculares.",
-      "aplicacion": "Evalúa y entrena la sedestación y bipedestación de forma precoz en pacientes críticos cardiovasculares post-soporte mecánico.",
-      "revista": "Prog Rehabil Med",
-      "doi": "https://doi.org/10.2490/prm.20260038",
+      "titulo": "Impacto del entrenamiento de extremidades superiores en la función respiratoria de pacientes con traqueostomía prolongada",
+      "titulo_original": "Evaluating the impact of upper limb training on respiratory function in long-term tracheostomy patients: a preliminary single-center, randomized crossover study",
+      "resumen": "Evalúa cómo un programa específico de entrenamiento de miembros superiores influye positivamente en los parámetros de la función respiratoria en pacientes con traqueostomía crónica. Demuestra que la rehabilitación combinada mejora la tolerancia al esfuerzo y el rendimiento ventilatorio.",
+      "objetivo": "Evaluar el impacto clínico del entrenamiento de extremidades superiores sobre la función respiratoria en pacientes con traqueostomía de larga evolución.",
+      "metodologia": "Estudio piloto cruzado y aleatorizado realizado en un solo centro con pacientes portadores de traqueostomía prolongada.",
+      "hallazgos": "El entrenamiento muscular de extremidades superiores mejoró significativamente la mecánica respiratoria y la capacidad funcional de los pacientes.",
+      "aplicacion": "Incorpora ejercicios de extremidades superiores en el plan de rehabilitación de tus pacientes con traqueostomía para potenciar su recuperación respiratoria.",
+      "revista": "BMC Pulm Med",
+      "doi": "https://doi.org/10.1186/s12890-026-04533-3",
       "id": "paper-3"
     },
     {
-      "titulo": "Revisión Sistemática de Ensayos Clínicos para el Tratamiento del Síndrome de Long COVID",
-      "titulo_original": "Systematic Review of Randomized Clinical Trials for the Treatment of Long COVID Syndrome",
-      "resumen": "Esta revisión analiza la efectividad de los ensayos clínicos enfocados en mitigar los síntomas persistentes del Long COVID. Aporta evidencia clave para el abordaje kinésico integral de la fatiga crónica y la disfunción respiratoria post-viral.",
-      "objetivo": "Sintetizar la evidencia de ensayos clínicos aleatorizados sobre las opciones terapéuticas para el síndrome de Long COVID.",
-      "metodologia": "Revisión sistemática de ensayos clínicos aleatorizados orientados al manejo de pacientes con síndrome de Long COVID.",
-      "hallazgos": "Las intervenciones multicéntricas y el ejercicio graduado supervisado muestran beneficios en la calidad de vida de los pacientes.",
-      "aplicacion": "Diseña programas de pacing y readaptación al esfuerzo personalizados para tus pacientes con secuelas prolongadas de COVID-19.",
-      "revista": "J Community Hosp Intern Med Perspect",
-      "doi": "https://doi.org/10.55729/2000-9666.1612",
+      "titulo": "Actualización en el manejo en UCI de pacientes de cirugía cardíaca sometidos a bypass cardiopulmonar",
+      "titulo_original": "Update in the ICU management of cardiac surgery patients undergoing cardio-pulmonary bypass-related procedures",
+      "resumen": "Revisa las últimas tendencias y cuidados críticos integrales en el manejo de pacientes post-cirugía cardíaca con circulación extracorpórea. Destaca la importancia del rol kinésico temprano para prevenir complicaciones pulmonares y hemodinámicas.",
+      "objetivo": "Actualizar las estrategias de manejo interdisciplinario en UCI para pacientes adultos sometidos a procedimientos de cirugía cardíaca con bypass.",
+      "metodologia": "Revisión narrativa clínica de la literatura reciente enfocada en el paciente crítico post-cirugía cardíaca.",
+      "hallazgos": "Se identificaron prácticas óptimas de soporte ventilatorio y deshabituación temprana tras la cirugía cardíaca compleja.",
+      "aplicacion": "Actualiza tus protocolos de ventilación mecánica y destete en pacientes post-cirugía cardíaca para reducir su estancia en la unidad de cuidados intensivos.",
+      "revista": "Curr Opin Crit Care",
+      "doi": "https://doi.org/10.1097/MCC.0000000000001458",
       "id": "paper-4"
     }
   ],
   "noticias": [
     {
       "id": "news-1",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaFZhZFk3WFR0VkpPVllZekVYNkJHQVZnYUJ1RC1RUUNMZVpkeE5nTnJvdE9HbXNxV0dmbllMaGo4cnVDLVVMdTB6di1uaEFYZ3Y2Nk9Od0I0Zjh6RndHeHgzckMtTG5pMEhsSXBhNm4zQVF1ZzVrYXBQdXFmN0JqWlhQTUd3dWRDVFNFZjBtSVptZWhuY0R4UUZ5dnBJQzBHeUQzaGI0N2FHUzdNbTRZay1ZazB4NnVURmxxdk5PdDFVTk120gHmAUFVX3lxTFBrb2toM044NzBKXzVYWDVldDZmU3VPSVY1Z3pmRFdkQXNwVVBnRjlOSWFHUFJBM3BaZnRJaXJKLXYwMG9fUzZrWjJ0WklUWEN6SzdUb3VDcWo2V21CdW5KU2tXbjItdnVObmpKMHdRa2llNkxiSHlzcTVySUVmN1FDT3pDMzROX1pSem9QU3lOMUF1LWE5WTZaRnlYRV9SRG15b2dBem5kOVphWE1EQ2RSQkUxb2NVSEt5Y1Y5X0ZOUnNCMnRRQ1I5VmtXOXhqUWZjbVV4R1RoOEJvVFBwNndpSmNhQmNn?oc=5",
-      "fuente": "La Tercera",
-      "titulo": "Último IPoM del año: ¿qué proyecta el Banco Central para la economía chilena en 2027?",
-      "detalle": "Información de actualidad en economía · chile según La Tercera.",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWk5XN1NqZGswZHhuOHFvX2kwV1UyLS1BLXI4TlZPUGg5RjZXWEFkQXFQd19rUTJOWmhlWGtqSTA4UENoeTlETER1SVQ4ZEo3aVF6Zi11TjlSUThEakt6Ti1OY1NQenJZM0dxMnA4eTV2OW1OQ09sS3J5ZlpOdHFyZEExOVZhTDI4TFd4bXBhYlVZSUJwSnZKanlCSW42V1F6am1nNEdtbG9hTkdoTGRtOEUzekVxa2o3YU1hYjBRYkdabUU3YzZpdkU3SGt1NTdJc3NsYnhHaVctVnAtRktZVV9KVWJWTG9RTGExVjJGVFBXTUpZRzlVY3I0ZGJOTjRxZ254UDFn?oc=5",
+      "fuente": "BioBioChile",
+      "titulo": "Betano suspende operaciones en Chile: \"Todas las apuestas abiertas han sido liquidadas o reembolsadas\"",
+      "detalle": "Información de actualidad en economía · chile según BioBioChile.",
       "categoria": "Economía · Chile",
       "borderGradient": "from-emerald-400 to-teal-500"
     },
@@ -129,13 +129,13 @@ export const initialBriefData = {
     },
     {
       "id": "news-4",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS2NCRnc4MEpRMWhBWXRVZXNKODBqSnNzWHFkb0hqNTlKZkxWTjNhU1E3YmkyVlhXb3pRLXZyNnhidEVnQ2ZwNEpnSFltRGc1T0psaTNqaUNGcFRhZnJuTmZMeld1VFpXQTBoYzRfZHo2WUEyV3R4MmJIVzJTaHJlUmEwYTNLUTNQclMyVjNGd1ZIenRiemFiUGFMSTNPaEJ1bGItQXc5TUZYSEZNeHZQU3JFd0Jobk0wMk5z?oc=5",
-      "fuente": "Teletrece",
-      "titulo": "Conmoción en vípsera de Navidad en Iquique: niña de dos años murió tras presentar cuadro severo de desnutrición",
-      "detalle": "Información de actualidad en norte grande según Teletrece.",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWTN1VzgxMHFkaE9uekVaTVFHRDd6U3lIQ2laYkNZOENpbmgxU0Fqd29iOFFmRDRrcVVGT2tQdUItSEVkZEdPbndld1ZNTGp0LXhfc0E5cTJaMTFxZTkxbXdHbVhNamhfVnFTVWpPbmtoNGVuQTFhOG4zcEJ0eXV3MFR4RGpsdmF4WG1WTHVxLUwxSnBzS1VGc01MdTc2ZFFGNllXWGtFQUZlcU5pT2lhVDRzRC16WWR4UUtRUXhFVXRVY2lJR3c4dzVZeWNZaVRiREs1RVpHVUhwakVoM09yUU1rWdIB9wFBVV95cUxPRDMwbm1LclNoZURRbEFJVFhjNUNnMFFKY1dRWTgtVW1Ua2FrMHBmU2U2VWk2T1RDc2dYUDhmeFUzNEZTcHVNYlF5MlJBSnl6TWMwd2JWMnppXzFfcmxUdTFvLWV5M0M1cnpzRmNfN21XcENndGQxV09IMGFwX1NIUHlyYVNJcEhmSHZEWGVNbjc2WW81YmRIYXRVSjRYcVNkSk9abi1QdWtvWXBwOVUyejM0Q3dsMWtCay15TFN5TDdyV09QWHE2ZWNwdHJnOXFYd2YzdjlJNTRtU2JGSmFNX2Z1eGdrMVdsVUpIS0tqem1pM3N4eFR3?oc=5",
+      "fuente": "ADN Radio",
+      "titulo": "Habla el padre de la niña fallecida por desnutrición en Iquique: aseguró que nunca tuvo vacunas ni atención médica",
+      "detalle": "Información de actualidad en norte grande según ADN Radio.",
       "categoria": "Norte Grande",
       "borderGradient": "from-purple-500 to-pink-500"
     }
   ],
-  "creado_en": "2026-12-24T16:45:32.538Z"
+  "creado_en": "2026-12-25T16:47:01.318Z"
 };
