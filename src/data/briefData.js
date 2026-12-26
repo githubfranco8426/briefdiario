@@ -1,19 +1,33 @@
 export const initialBriefData = {
-  "fecha": "2026-12-25",
+  "fecha": "2026-12-26",
   "usuario": "Franco",
   "subtitulo": "Brief diario · rehabilita.me",
-  "ciclo": "Día 1 · Turno Largo",
-  "ciclo_detalle": "UPC / Hospital 08:00–20:00",
+  "ciclo": "Día 2 · Turno Noche",
+  "ciclo_detalle": "Ingreso 20:00 – Guardia nocturna",
   "versiculo": {
-    "id": "verse-4",
-    "texto": "Alzaré mis ojos a los montes; ¿de dónde vendrá mi socorro? Mi socorro viene de Jehová, que hizo los cielos y la tierra.",
-    "referencia": "Salmos 121:1-2",
-    "reflexion": "En turno largo de UPC: templanza en situaciones de alta complejidad y serenidad para acompañar a cada paciente crítico y su familia."
+    "id": "verse-5",
+    "texto": "El corazón alegre es buena medicina; mas el espíritu triste seca los huesos.",
+    "referencia": "Proverbios 17:22",
+    "reflexion": "En guardia nocturna: lucidez, paciencia y protección durante las horas de mayor demanda y vigilancia."
   },
   "agenda": [
     {
-      "id": "agenda-20261225-1-clinica",
-      "hora": "08:00 – 20:00",
+      "id": "agenda-20261226-1-disponibilidad",
+      "hora": "09:00 – 13:00",
+      "tipo": "disponibilidad",
+      "lugar": "",
+      "titulo": "Cupo disponible"
+    },
+    {
+      "id": "agenda-20261226-2-clinica",
+      "hora": "20:00 – 08:00",
+      "tipo": "clinica",
+      "lugar": "",
+      "titulo": "Atención clínica"
+    },
+    {
+      "id": "agenda-20261226-3-clinica",
+      "hora": "Todo el día",
       "tipo": "clinica",
       "lugar": "",
       "titulo": "Atención clínica"
@@ -21,79 +35,79 @@ export const initialBriefData = {
   ],
   "ideas": [
     {
-      "hook": "¿Sabías que la nueva guía ASSOBRAFIR cambia la forma en que movemos al paciente crítico en la UCI?",
-      "idea": "Slide 1: Hook impactante. Slide 2: El problema de la debilidad en UCI. Slide 3: Qué recomienda la nueva guía 2026. Slide 4: Beneficios de la movilización precoz. Slide 5: El rol clave del kinesiólogo intensivist. Slide 6: Guárdatelo y compártelo. CTA: Comenta 'GUÍA' para recibir el resumen.",
+      "hook": "¿Sabías que la kinesiología también puede tratar el estreñimiento infantil?",
+      "idea": "Carrusel explicando cómo la terapia física abdominal y del suelo pélvico ayuda a niños con estreñimiento crónico según nueva evidencia. CTA: Guarda este post si eres mamá o papá.",
       "formato": "Carrusel 6 slides",
-      "base": "ASSOBRAFIR clinical practice guidelines in intensive care physical therapy (PMID: 42710394)",
+      "base": "PMID: 43065665",
       "id": "idea-1"
     },
     {
-      "hook": "¿Te duele la mandíbula y sientes la cara ultra sensible? Podría ser tu ATM.",
-      "idea": "Inicio mostrando la zona trigeminal. Explicar cómo un nuevo estudio mide los umbrales de dolor facial. Mostrar autoevaluación básica de presión. Importancia de la fisioterapia cráneo-cervical. CTA: Agenda tu evaluación de ATM en Santiago conmigo.",
+      "hook": "¿Cómo frenar el deterioro respiratorio en pacientes con ELA?",
+      "idea": "Video corto explicando los hallazgos de un reciente metaanálisis sobre el entrenamiento de la musculatura respiratoria. CTA: Comenta 'ELA' para recibir el resumen clínico.",
       "formato": "Reel 30 s",
-      "base": "Facial pressure pain thresholds in healthy Chinese adults (PMID: 42703050)",
+      "base": "PMID: 42455190",
       "id": "idea-2"
     },
     {
-      "hook": "¿Pacientes con traqueostomía entrenando brazos? Sí, y esto revoluciona su respiración.",
-      "idea": "Slide 1: Titular fuerte. Slide 2: El desafío de la traqueostomía prolongada. Slide 3: ¿Qué dice el estudio de BMC Pulmonary Med? Slide 4: Cómo entrenar extremidades superiores mejora el aire. Slide 5: Impacto directo en la calidad de vida. Slide 6: Sígueme para más evidencia clínica. CTA: Etiqueta a un colega kinesiólogo.",
+      "hook": "¿Sigues fatigado meses después del COVID? La fisioterapia tiene la clave",
+      "idea": "Carrusel con los enfoques actuales basados en evidencia para tratar el Long-COVID sin provocar recaídas por fatiga. CTA: Escríbenos para agendar tu evaluación.",
       "formato": "Carrusel 6 slides",
-      "base": "Evaluating the impact of upper limb training on respiratory function in long-term tracheostomy patients (PMID: 42934624)",
+      "base": "PMID: 42320154",
       "id": "idea-3"
     },
     {
-      "hook": "Esto es lo último en el manejo del paciente crítico post-cirugía cardíaca.",
-      "idea": "Video dinámico explicando los puntos clave del bypass cardiopulmonar en UCI. Enfoque en la oxigenación y el destete ventilatorio precoz. Importancia del equipo multidisciplinario en Chile. Cierre con reflexión profesional. CTA: Déjame tus dudas en comentarios.",
+      "hook": "Lo último en la recuperación del paciente crítico cardíaco en UCI",
+      "idea": "Video explicando la importancia del manejo kinésico respiratorio precoz tras una cirugía con bypass cardiopulmonar. CTA: Sígueme para más evidencia en paciente crítico.",
       "formato": "Reel 30 s",
-      "base": "Update in the ICU management of cardiac surgery patients undergoing cardio-pulmonary bypass-related procedures (PMID: 43216976)",
+      "base": "PMID: 43216976",
       "id": "idea-4"
     }
   ],
   "papers": [
     {
-      "titulo": "Guías de práctica clínica de ASSOBRAFIR para la rehabilitación en adultos críticamente enfermos",
-      "titulo_original": "ASSOBRAFIR clinical practice guidelines in intensive care physical therapy: Rehabilitation strategies in critically ill adults",
-      "resumen": "Estas directrices actualizan las estrategias de movilización y rehabilitación física basadas en evidencia para pacientes adultos en unidades de cuidados intensivos. Establecen recomendaciones clave para prevenir la debilidad adquirida en UCI y mejorar la funcionalidad post-alta.",
-      "objetivo": "Proveer recomendaciones clínicas basadas en evidencia para optimizar las estrategias de rehabilitación en adultos críticamente enfermos.",
-      "metodologia": "Revisión sistemática y consenso de expertos enfocado en la elaboración de guías de práctica clínica para fisioterapia en pacientes críticos adultos.",
-      "hallazgos": "Se estandarizaron protocolos actualizados sobre movilización precoz y manejo respiratorio en el paciente crítico para acelerar su recuperación.",
-      "aplicacion": "Implementa estos protocolos basados en guías internacionales en tu práctica diaria en la UCI para estandarizar el cuidado y mejorar la sobrevida funcional.",
-      "revista": "Braz J Phys Ther",
-      "doi": "https://doi.org/10.1016/j.bjpt.2026.101635",
+      "titulo": "Efectos de la fisioterapia adjunta en niños con estreñimiento funcional",
+      "titulo_original": "Effects of Adjunctive Physiotherapy on Clinical Outcomes in Children with Functional Constipation: A Randomized Controlled Study",
+      "resumen": "Este estudio evaluó el impacto de intervenciones fisioterapéuticas complementarias en la mejoría clínica de niños con estreñimiento funcional crónico. Los resultados demuestran una notable mejoría en la sintomatología y calidad de vida de los pacientes pediátricos tratados.",
+      "objetivo": "Determinar los efectos clínicos de la fisioterapia adjunta en el manejo del estreñimiento funcional infantil.",
+      "metodologia": "Estudio clínico aleatorizado y controlado en población pediátrica diagnosticada con estreñimiento funcional.",
+      "hallazgos": "La inclusión de fisioterapia mejoró significativamente los desenlaces clínicos en comparación con el manejo convencional solo.",
+      "aplicacion": "Considerar el abordaje físico y miofascial en pacientes pediátricos con trastornos evacuatorios complejos en la práctica clínica.",
+      "revista": "Pediatr Gastroenterol Hepatol Nutr",
+      "doi": "https://doi.org/10.5223/pghn.2026.29.6.492",
       "id": "paper-1"
     },
     {
-      "titulo": "Umbrales de dolor a la presión facial en adultos sanos: distribución y factores asociados",
-      "titulo_original": "Facial pressure pain thresholds in healthy Chinese adults: Distributions and associated factors",
-      "resumen": "Este estudio analiza los valores normativos y factores asociados de los umbrales de dolor a la presión en la musculatura facial y zonas relacionadas con la ATM. Los resultados permiten comprender mejor la sensibilidad craneofacial para una evaluación clínica más precisa.",
-      "objetivo": "Determinar la distribución y los factores asociados a los umbrales de dolor por presión facial en adultos sanos.",
-      "metodologia": "Estudio transversal observacional evaluando umbrales de dolor por presión en la región facial de una cohorte de adultos sanos.",
-      "hallazgos": "Se identificaron diferencias significativas en los umbrales según el sexo y las zonas anatómicas específicas evaluadas en la región craneofacial.",
-      "aplicacion": "Utiliza estos parámetros normativos de sensibilidad facial para mejorar la precisión diagnóstica en pacientes con trastornos temporomandibulares (ATM).",
-      "revista": "Cranio",
-      "doi": "https://doi.org/10.1080/08869634.2026.2725144",
+      "titulo": "Entrenamiento de la musculatura respiratoria en esclerosis lateral amiotrófica",
+      "titulo_original": "Effects of respiratory muscle training on respiratory function in patients with amyotrophic lateral sclerosis: a systematic review and meta-analysis",
+      "resumen": "Esta revisión sistemática y metaanálisis analizó el rol del entrenamiento muscular respiratorio sobre la función pulmonar en pacientes con ELA. Se evidenció un beneficio potencial en la preservación de la capacidad respiratoria durante la progresión de la enfermedad.",
+      "objetivo": "Evaluar la eficacia del entrenamiento muscular respiratorio sobre la función respiratoria en pacientes con esclerosis lateral amiotrófica.",
+      "metodologia": "Revisión sistemática con metaanálisis de ensayos clínicos enfocados en pacientes con ELA sometidos a entrenamiento respiratorio.",
+      "hallazgos": "El entrenamiento respiratorio demostró mejoras significativas en los parámetros de función pulmonar y fuerza muscular.",
+      "aplicacion": "Implementar protocolos personalizados de entrenamiento de músculos respiratorios en pacientes neuromusculares crónicos para retrasar el deterioro ventilatorio.",
+      "revista": "J Neurol",
+      "doi": "https://doi.org/10.1007/s00415-026-13982-z",
       "id": "paper-2"
     },
     {
-      "titulo": "Impacto del entrenamiento de extremidades superiores en la función respiratoria de pacientes con traqueostomía prolongada",
-      "titulo_original": "Evaluating the impact of upper limb training on respiratory function in long-term tracheostomy patients: a preliminary single-center, randomized crossover study",
-      "resumen": "Evalúa cómo un programa específico de entrenamiento de miembros superiores influye positivamente en los parámetros de la función respiratoria en pacientes con traqueostomía crónica. Demuestra que la rehabilitación combinada mejora la tolerancia al esfuerzo y el rendimiento ventilatorio.",
-      "objetivo": "Evaluar el impacto clínico del entrenamiento de extremidades superiores sobre la función respiratoria en pacientes con traqueostomía de larga evolución.",
-      "metodologia": "Estudio piloto cruzado y aleatorizado realizado en un solo centro con pacientes portadores de traqueostomía prolongada.",
-      "hallazgos": "El entrenamiento muscular de extremidades superiores mejoró significativamente la mecánica respiratoria y la capacidad funcional de los pacientes.",
-      "aplicacion": "Incorpora ejercicios de extremidades superiores en el plan de rehabilitación de tus pacientes con traqueostomía para potenciar su recuperación respiratoria.",
-      "revista": "BMC Pulm Med",
-      "doi": "https://doi.org/10.1186/s12890-026-04533-3",
+      "titulo": "Manejo fisioterapéutico basado en evidencia para el Long-COVID",
+      "titulo_original": "Physiotherapy management of Long-COVID: an evidence-based approach",
+      "resumen": "Este artículo revisa las estrategias de fisioterapia basadas en evidencia para el abordaje integral de pacientes con COVID prolongado. Destaca la importancia de la rehabilitación cardiorrespiratoria dosificada y el manejo de la fatiga crónica.",
+      "objetivo": "Proporcionar un enfoque de manejo fisioterapéutico basado en evidencia para los síntomas persistentes de Long-COVID.",
+      "metodologia": "Revisión bibliográfica basada en la evidencia actual sobre pautas de rehabilitación para el síndrome post-COVID.",
+      "hallazgos": "Se establecieron guías claras para evitar el sobreesfuerzo y optimizar la recuperación funcional en pacientes con fatiga post-viral.",
+      "aplicacion": "Diseñar programas de rehabilitación respiratoria y física graduados, adaptados específicamente a la tolerancia del paciente con Long-COVID.",
+      "revista": "Braz J Phys Ther",
+      "doi": "https://doi.org/10.1016/j.bjpt.2026.101609",
       "id": "paper-3"
     },
     {
-      "titulo": "Actualización en el manejo en UCI de pacientes de cirugía cardíaca sometidos a bypass cardiopulmonar",
+      "titulo": "Actualización en el manejo en UCI de pacientes de cirugía cardíaca con bypass",
       "titulo_original": "Update in the ICU management of cardiac surgery patients undergoing cardio-pulmonary bypass-related procedures",
-      "resumen": "Revisa las últimas tendencias y cuidados críticos integrales en el manejo de pacientes post-cirugía cardíaca con circulación extracorpórea. Destaca la importancia del rol kinésico temprano para prevenir complicaciones pulmonares y hemodinámicas.",
-      "objetivo": "Actualizar las estrategias de manejo interdisciplinario en UCI para pacientes adultos sometidos a procedimientos de cirugía cardíaca con bypass.",
-      "metodologia": "Revisión narrativa clínica de la literatura reciente enfocada en el paciente crítico post-cirugía cardíaca.",
-      "hallazgos": "Se identificaron prácticas óptimas de soporte ventilatorio y deshabituación temprana tras la cirugía cardíaca compleja.",
-      "aplicacion": "Actualiza tus protocolos de ventilación mecánica y destete en pacientes post-cirugía cardíaca para reducir su estancia en la unidad de cuidados intensivos.",
+      "resumen": "Esta actualización clínica examina los estándares actuales en el manejo en cuidados intensivos para pacientes sometidos a cirugías cardíacas con circulación extracorpórea. Se enfatiza el rol clave del equipo multidisciplinario en la prevención de complicaciones pulmonares.",
+      "objetivo": "Actualizar las directrices de manejo crítico en UCI para pacientes post-cirugía cardíaca con bypass cardiopulmonar.",
+      "metodologia": "Revisión de la literatura reciente enfocada en protocolos de manejo para pacientes críticos post-quirúrgicos cardiovasculares.",
+      "hallazgos": "La optimización de los cuidados ventilatorios y hemodinámicos reduce de manera importante la estancia en UCI y la morbimortalidad.",
+      "aplicacion": "Aplicar estrategias de destete ventilatorio precoz y movilización temprana en pacientes críticos post-quirúrgicos cardíacos.",
       "revista": "Curr Opin Crit Care",
       "doi": "https://doi.org/10.1097/MCC.0000000000001458",
       "id": "paper-4"
@@ -102,9 +116,9 @@ export const initialBriefData = {
   "noticias": [
     {
       "id": "news-1",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWk5XN1NqZGswZHhuOHFvX2kwV1UyLS1BLXI4TlZPUGg5RjZXWEFkQXFQd19rUTJOWmhlWGtqSTA4UENoeTlETER1SVQ4ZEo3aVF6Zi11TjlSUThEakt6Ti1OY1NQenJZM0dxMnA4eTV2OW1OQ09sS3J5ZlpOdHFyZEExOVZhTDI4TFd4bXBhYlVZSUJwSnZKanlCSW42V1F6am1nNEdtbG9hTkdoTGRtOEUzekVxa2o3YU1hYjBRYkdabUU3YzZpdkU3SGt1NTdJc3NsYnhHaVctVnAtRktZVV9KVWJWTG9RTGExVjJGVFBXTUpZRzlVY3I0ZGJOTjRxZ254UDFn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUzN2STYyUzRGWG5RU2REZTJaSTN4QzQ0Z01hVWtnQ3N1SjM4T29RUjd6NTR2enFUb1liMFVKdU8tQTBGWDRfczlnZ0J0UXk1WnJsY25Lc3NSZXBxb3FZdi0zLWQtZzR3a0x1NmxHek1XODB6SFpBSllOQVhVN3JQaVkya1Fob0JpajRkXzQwc3lQWkpsZU55blY5SDlJeUVNVWxBNFhHVm1XOVRjMzBIUnQxMC1lb2hGUDhpY2lWTWFzS0ZGRmJCMEpvOExaZ1Y4TDlMaHhDNXYwX3MxZ09fTEgtRjlJSzltdUtJcDZwTVJaT0xx?oc=5",
       "fuente": "BioBioChile",
-      "titulo": "Betano suspende operaciones en Chile: \"Todas las apuestas abiertas han sido liquidadas o reembolsadas\"",
+      "titulo": "Los factores que tienen a extranjeros con un desempleo menor al de los chilenos",
       "detalle": "Información de actualidad en economía · chile según BioBioChile.",
       "categoria": "Economía · Chile",
       "borderGradient": "from-emerald-400 to-teal-500"
@@ -129,13 +143,13 @@ export const initialBriefData = {
     },
     {
       "id": "news-4",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWTN1VzgxMHFkaE9uekVaTVFHRDd6U3lIQ2laYkNZOENpbmgxU0Fqd29iOFFmRDRrcVVGT2tQdUItSEVkZEdPbndld1ZNTGp0LXhfc0E5cTJaMTFxZTkxbXdHbVhNamhfVnFTVWpPbmtoNGVuQTFhOG4zcEJ0eXV3MFR4RGpsdmF4WG1WTHVxLUwxSnBzS1VGc01MdTc2ZFFGNllXWGtFQUZlcU5pT2lhVDRzRC16WWR4UUtRUXhFVXRVY2lJR3c4dzVZeWNZaVRiREs1RVpHVUhwakVoM09yUU1rWdIB9wFBVV95cUxPRDMwbm1LclNoZURRbEFJVFhjNUNnMFFKY1dRWTgtVW1Ua2FrMHBmU2U2VWk2T1RDc2dYUDhmeFUzNEZTcHVNYlF5MlJBSnl6TWMwd2JWMnppXzFfcmxUdTFvLWV5M0M1cnpzRmNfN21XcENndGQxV09IMGFwX1NIUHlyYVNJcEhmSHZEWGVNbjc2WW81YmRIYXRVSjRYcVNkSk9abi1QdWtvWXBwOVUyejM0Q3dsMWtCay15TFN5TDdyV09QWHE2ZWNwdHJnOXFYd2YzdjlJNTRtU2JGSmFNX2Z1eGdrMVdsVUpIS0tqem1pM3N4eFR3?oc=5",
-      "fuente": "ADN Radio",
-      "titulo": "Habla el padre de la niña fallecida por desnutrición en Iquique: aseguró que nunca tuvo vacunas ni atención médica",
-      "detalle": "Información de actualidad en norte grande según ADN Radio.",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZXJocG5HUEp6Z2ZjWkREZHFON3NGdXNOUFhTcllKYXNMLTVkLXczWUNwdEgwZXZBQVhJVEpfWFNCSEx4R2ZFeHJHUjFhcWpBMzZHZFBQYXVOcGdKYXRZc1M0R2pvcXZZaE13RUhkRUV0UUd3WWRPM182bWcwWEpuMWdXRENoZ1piRXN3ZTF2ZDNhdkFUZmZJX2xNZzRBc0t2U1B2WW1ESXcyTGpZYmYzdW93V21nSXZpV1p3eS1BWXRvMlRXeE53MjlQdmNWcjJFdEs3VzZDaG1GdHN5ME1wY3JKcFdmalpmUUhBZTVQOE9sRnoyZE9jWFBha0dJbW1TbkdQXy03TjRFNVBPS0E?oc=5",
+      "fuente": "BioBioChile",
+      "titulo": "En prisión preventiva quedan padres de niña de dos años que murió por desnutrición severa en Iquique",
+      "detalle": "Información de actualidad en norte grande según BioBioChile.",
       "categoria": "Norte Grande",
       "borderGradient": "from-purple-500 to-pink-500"
     }
   ],
-  "creado_en": "2026-12-25T16:47:01.318Z"
+  "creado_en": "2026-12-26T15:50:15.261Z"
 };
