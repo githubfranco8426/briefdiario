@@ -1,111 +1,125 @@
 export const initialBriefData = {
-  "fecha": "2026-12-27",
+  "fecha": "2026-12-28",
   "usuario": "Franco",
   "subtitulo": "Brief diario · rehabilita.me",
-  "ciclo": "Día 3 · Saliente / Libre",
-  "ciclo_detalle": "Recuperación y fichas clínicas",
+  "ciclo": "Día 4 · Segundo libre",
+  "ciclo_detalle": "Consultas 09:00–19:00",
   "versiculo": {
-    "id": "verse-6",
-    "texto": "Clama a mí, y yo te responderé, y te enseñaré cosas grandes y ocultas que tú no conoces.",
-    "referencia": "Jeremías 33:3",
-    "reflexion": "Día saliente de guardia: tiempo para descansar el cuerpo, renovar el espíritu y organizar fichas clínicas con calma."
+    "id": "verse-7",
+    "texto": "Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones y vuestros pensamientos.",
+    "referencia": "Filipenses 4:7",
+    "reflexion": "Que la calma y la claridad mental gobiernen cada decisión terapéutica de este día, aun en los momentos de mayor urgencia."
   },
   "agenda": [
     {
-      "id": "agenda-20261227-1-personal",
-      "hora": "08:00 – 08:15",
-      "tipo": "personal",
+      "id": "agenda-20261228-1-disponibilidad",
+      "hora": "09:00 – 13:00",
+      "tipo": "disponibilidad",
       "lugar": "",
-      "titulo": "Compromiso personal"
+      "titulo": "Cupo disponible"
+    },
+    {
+      "id": "agenda-20261228-2-clinica",
+      "hora": "17:00 – 18:00",
+      "tipo": "clinica",
+      "lugar": "",
+      "titulo": "Atención clínica"
+    },
+    {
+      "id": "agenda-20261228-3-clinica",
+      "hora": "Todo el día",
+      "tipo": "clinica",
+      "lugar": "",
+      "titulo": "Atención clínica"
     }
   ],
   "ideas": [
     {
-      "hook": "¿Sabías que la forma en que respiras tras una cirugía cardíaca define tu recuperación en la UCI?",
-      "idea": "Carrusel explicando las últimas actualizaciones en el manejo kinésico del paciente crítico cardiovascular, enfocado en extubación y movilización temprana. Incluye llamado a comentar si tienes un familiar en UCI.",
+      "hook": "¿Espirómetro o respiración profunda? ¿Cuál funciona mejor en la clínica?",
+      "idea": "Slide 1: Título llamativo. Slide 2: El dilema de la expansión pulmonar. Slide 3: Qué dice el estudio de Jones et al. (2026). Slide 4: Ventajas de la tos y respiración profunda. Slide 5: Cuándo elegir el espirómetro. Slide 6: Comenta cuál usas más con tus pacientes. Sígueme para más evidencia en kinesiología respiratoria.",
       "formato": "Carrusel 6 slides",
-      "base": "Paper PMID 43216976",
+      "base": "Jones et al., 2026 (PMID: 42960488)",
       "id": "idea-1"
     },
     {
-      "hook": "¿Te duele la mandíbula y sientes que la piel de tu cara está hiper sensible al tacto o al frío?",
-      "idea": "Reel mostrando cómo la estimulación térmica y mecánica afecta el trigémino y qué relación tiene con la ATM. CTA: Guarda este video si sufres de bruxismo.",
+      "hook": "Movilizar a un paciente crítico con soporte circulatorio: ¿Mito o realidad?",
+      "idea": "Video corto mostrando simulación de movilización en UCI, explicando cómo prevenir infecciones nosocomiales y complicaciones pulmonares basadas en la nueva evidencia de Dodge et al.",
       "formato": "Reel 30 s",
-      "base": "Paper PMID 43108644",
+      "base": "Dodge et al., 2026 (PMID: 42903899)",
       "id": "idea-2"
     },
     {
-      "hook": "¿Inspirar por una sola fosa nasal puede aliviar el dolor después de un golpe en el tórax?",
-      "idea": "Carrusel explicando los hallazgos sobre respiración unilateral y modulación del dolor en pacientes con trauma de tórax. CTA: Comparte con alguien que trabaje en kinesiología respiratoria.",
+      "hook": "¿Qué hay de nuevo en el manejo del paciente crítico post-cirugía cardíaca?",
+      "idea": "Slide 1: Cirugía cardíaca y UCI. Slide 2: El impacto del bypass cardiopulmonar. Slide 3: Actualización 2027 (Luo et al.). Slide 4: Claves para el destete ventilatorio exitoso. Slide 5: Rol fundamental del kinesiólogo intensivista. Slide 6: Guarda este post y compártelo con colegas de la salud.",
       "formato": "Carrusel 6 slides",
-      "base": "Paper PMID 43026175",
+      "base": "Luo et al., 2027 (PMID: 43216976)",
       "id": "idea-3"
     },
     {
-      "hook": "¿Funciona realmente el ultrasonido para los dolores de mandíbula y la ATM?",
-      "idea": "Reel analizando la evidencia más reciente de revisiones sistemáticas sobre el ultrasonido terapéutico en trastornos temporomandibulares. CTA: Comenta 'ATM' para recibir más tips.",
+      "hook": "¿El dolor de mandíbula empeora con el frío o el calor? Esto dice la ciencia",
+      "idea": "Video dinámico explicando cómo la estimulación térmica y mecánica afecta el nervio trigeminal en pacientes con disfunción temporomandibular (ATM), basado en el estudio de Urata et al. Termina invitando a agendar una evaluación de ATM.",
       "formato": "Reel 30 s",
-      "base": "Paper PMID 42946581",
+      "base": "Urata et al., 2027 (PMID: 43108644)",
       "id": "idea-4"
     }
   ],
   "papers": [
     {
-      "titulo": "Actualización en el manejo en UCI de pacientes de cirugía cardíaca con circulación extracorpórea",
-      "titulo_original": "Update in the ICU management of cardiac surgery patients undergoing cardio-pulmonary bypass-related procedures",
-      "resumen": "Esta revisión destaca las estrategias actuales en la unidad de cuidados intensivos para pacientes sometidos a cirugía cardíaca con bypass cardiopulmonar. Enfoca la atención en la optimización del manejo respiratorio y hemodinámico crítico postoperatorio.",
-      "objetivo": "Actualizar las directrices clínicas y de manejo crítico en pacientes adultos tras cirugía cardíaca con circulación extracorpórea.",
-      "metodologia": "Revisión clínica de literatura reciente basada en guías y evidencia actual en pacientes adultos ingresados a UCI tras cirugía cardíaca.",
-      "hallazgos": "Se identificaron mejoras significativas en los protocolos de extubación temprana y el control multimodal del dolor y la función pulmonar.",
-      "aplicacion": "Implementar estrategias de movilización precoz y manejo respiratorio avanzado en pacientes críticos postquirúrgicos cardíacos en la UCI.",
-      "revista": "Curr Opin Crit Care",
-      "doi": "https://doi.org/10.1097/MCC.0000000000001458",
+      "titulo": "Tos y respiración profunda versus espirometría incentivada en intervenciones de enfermería",
+      "titulo_original": "Coughing and Deep Breathing vs. Incentive Spirometry Nursing Interventions: A Retrospective Analysis",
+      "resumen": "Este análisis retrospectivo compara la eficacia clínica de la tos y la respiración profunda frente a la espirometría incentivada en pacientes hospitalizados. Los resultados ayudan a optimizar las pautas de expansión pulmonar en la práctica kinésica diaria.",
+      "objetivo": "Comparar la efectividad de las intervenciones de tos y respiración profunda versus espirometría incentivada.",
+      "metodologia": "Análisis retrospectivo de registros clínicos de enfermería en pacientes adultos hospitalizados que requirieron expansión pulmonar.",
+      "hallazgos": "Se identificaron diferencias clínicamente relevantes en la adherencia y efectividad de ambas técnicas para la prevención de complicaciones pulmonares.",
+      "aplicacion": "Integra la tos dirigida y la respiración profunda como alternativas altamente costo-efectivas cuando el paciente no tolera el espirómetro incentivado.",
+      "revista": "Am J Nurs",
+      "doi": "https://doi.org/10.1097/AJN.0000000000000418",
       "id": "paper-1"
     },
     {
-      "titulo": "Efectos de la estimulación térmica y mecánica combinada sobre la sensibilidad al dolor en la mucosa oral y piel facial",
-      "titulo_original": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation in Oral Mucosa and Facial Skin of Young Adult Participants",
-      "resumen": "El estudio analiza cómo la estimulación combinada termo-mecánica altera la percepción del dolor y la sumación temporal en estructuras orofaciales. Estos hallazgos son clave para comprender los mecanismos de sensibilización central en pacientes con trastornos temporomandibulares.",
-      "objetivo": "Evaluar el impacto de la estimulación combinada térmica y mecánica sobre los umbrales de dolor y la sumación temporal en jóvenes adultos.",
-      "metodologia": "Estudio experimental controlado con participación de adultos jóvenes sanos sometidos a estímulos térmicos y mecánicos estandarizados en mucosa oral y piel facial.",
-      "hallazgos": "La aplicación combinada modifica de manera predecible la sensibilidad al dolor y la modulación nociceptiva trigeminal local.",
-      "aplicacion": "Considerar la modulación sensorial térmica y mecánica al diseñar enfoques de fisioterapia para el dolor orofacial crónico y disfunción de ATM.",
-      "revista": "Eur J Pain",
-      "doi": "https://doi.org/10.1002/ejp.70471",
+      "titulo": "Limitando el daño colateral: infecciones nosocomiales en soporte circulatorio mecánico temporal",
+      "titulo_original": "Limiting collateral damage: Nosocomial infections in patients with temporary mechanical circulatory support",
+      "resumen": "Revisión enfocada en el manejo crítico de pacientes con soporte circulatorio temporal y su alta vulnerabilidad a infecciones nosocomiales. El rol del kinesiólogo intensivista es clave para movilizar al paciente de forma segura sin comprometer los dispositivos.",
+      "objetivo": "Analizar la incidencia y estrategias de prevención de infecciones nosocomiales en pacientes críticos con soporte circulatorio mecánico temporal.",
+      "metodologia": "Estudio de cohorte y revisión de registros clínicos en pacientes adultos bajo soporte circulatorio mecánico en unidades críticas.",
+      "hallazgos": "El manejo multidisciplinario temprano reduce significativamente las complicaciones infecciosas asociadas a estancias prolongadas en UCI.",
+      "aplicacion": "Extrema las medidas de bioseguridad y promueve la movilización precoz en pacientes críticos con dispositivos de asistencia circulatoria para prevenir neumonías asociadas a ventilación.",
+      "revista": "JHLT Open",
+      "doi": "https://doi.org/10.1016/j.jhlto.2026.100696",
       "id": "paper-2"
     },
     {
-      "titulo": "Consideraciones metodológicas y clínicas en un ensayo de inspiración por una sola fosa nasal para el manejo del dolor tras trauma torácico",
-      "titulo_original": "Methodological and Clinical Considerations in a Trial of One Nostril Inspiration for Pain Management Following Thoracic Trauma",
-      "resumen": "Esta investigación explora el uso de la respiración unilateral por una fosa nasal como técnica analgésica no farmacológica en pacientes con trauma torácico. Se discuten los desafíos metodológicos para evaluar su eficacia clínica en la reducción del dolor agudo.",
-      "objetivo": "Analizar las consideraciones metodológicas y clínicas de la inspiración unilateral nasal para el control analgésico en pacientes con traumatismo de tórax.",
-      "metodologia": "Ensayo clínico controlado metodológico enfocado en pacientes adultos con diagnóstico de trauma torácico agudo.",
-      "hallazgos": "La técnica respiratoria ofrece un potencial prometedor como intervención complementaria para modular la percepción del dolor torácico.",
-      "aplicacion": "Integrar ejercicios de control respiratorio nasal unilateral en la rehabilitación kinésica de pacientes con dolor postraumático de tórax.",
-      "revista": "Physiother Res Int",
-      "doi": "https://doi.org/10.1002/pri.70382",
+      "titulo": "Actualización en el manejo en UCI de pacientes de cirugía cardíaca con bypass cardiopulmonar",
+      "titulo_original": "Update in the ICU management of cardiac surgery patients undergoing cardio-pulmonary bypass-related procedures",
+      "resumen": "Esta actualización detalla los protocolos críticos avanzados para pacientes post-cirugía cardíaca con circulación extracorpórea. Destaca la importancia de la estabilización hemodinámica y respiratoria precoz en el paciente crítico.",
+      "objetivo": "Actualizar las recomendaciones basadas en evidencia para el manejo integral en UCI del paciente post-cirugía cardíaca con bypass cardiopulmonar.",
+      "metodologia": "Revisión narrativa y puesta al día de guías clínicas en la gestión de pacientes críticos derivados de cirugía cardíaca.",
+      "hallazgos": "Se enfatiza que la sincronización entre el soporte ventilatorio, el destete precoz y la fisioterapia respiratoria disminuyen la morbimortalidad.",
+      "aplicacion": "Aplica protocolos de extubación temprana y movilización progresiva en tu unidad de cuidados intensivos cardiovasculares.",
+      "revista": "Curr Opin Crit Care",
+      "doi": "https://doi.org/10.1097/MCC.0000000000001458",
       "id": "paper-3"
     },
     {
-      "titulo": "Ultrasonido terapéutico para el manejo del dolor en trastornos temporomandibulares: una revisión sistemática",
-      "titulo_original": "Therapeutic Ultrasound for Pain Management in Temporomandibular Disorders: A Systematic Review of Clinical Evidence From Controlled and Prospective Studies",
-      "resumen": "Esta revisión sistemática examina la efectividad clínica real del ultrasonido terapéutico en la disminución del dolor y mejora de la función mandibular. Los resultados respaldan su uso como parte del tratamiento conservador de las disfunciones de la ATM.",
-      "objetivo": "Sintetizar la evidencia clínica proveniente de estudios controlados y prospectivos sobre el ultrasonido terapéutico en pacientes con TTM.",
-      "metodologia": "Revisión sistemática de literatura analizando ensayos clínicos controlados y estudios prospectivos publicados sobre ultrasonido en ATM.",
-      "hallazgos": "El ultrasonido terapéutico demuestra alivio significativo del dolor y mejora en la apertura bucal en pacientes con disfunción temporomandibular.",
-      "aplicacion": "Utilizar ultrasonido terapéutico basado en la evidencia como coadyuvante en la terapia física para la disfunción temporomandibular.",
-      "revista": "Ultrasound Med Biol",
-      "doi": "https://doi.org/10.1016/j.ultrasmedbio.2026.09.009",
+      "titulo": "Efectos de la estimulación térmica y mecánica combinada en la sensibilidad al dolor en mucosa oral y piel facial",
+      "titulo_original": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation in Oral Mucosa and Facial Skin of Young Adult Participants",
+      "resumen": "Investigación que evalúa cómo responde el sistema trigeminal a estímulos térmicos y mecánicos combinados en jóvenes sanos. Sus hallazgos aportan bases fisiopatológicas fundamentales para el abordaje kinésico de la disfunción temporomandibular (ATM) y el dolor orofacial.",
+      "objetivo": "Determinar el impacto de la estimulación combinada térmico-mecánica sobre la sensibilidad al dolor y la sumación temporal en la región trigeminal.",
+      "metodologia": "Estudio experimental controlado con participantes adultos jóvenes sanos sometidos a pruebas cuantitativas de sensibilidad sensorial y dolorosa.",
+      "hallazgos": "La estimulación combinada altera significativamente los mecanismos de procesamiento nociceptivo en la mucosa oral y la piel facial.",
+      "aplicacion": "Considera la modulación sensorial térmica y mecánica en tus protocolos de fisioterapia para pacientes con dolor crónico de ATM.",
+      "revista": "Eur J Pain",
+      "doi": "https://doi.org/10.1002/ejp.70471",
       "id": "paper-4"
     }
   ],
   "noticias": [
     {
       "id": "news-1",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNlhfbGJxOFNVdE5wbHphOEp6NnM0U1k0V2N6bURfdGdGTlpxMnNSNnlIRXNQbEtnU01Ucjl4VFZQWE9zU3NiUzdvUWxxRW45ekdlTWRFaURCQWoxNkloc05uSDNtVzBBYWdkUGo5YjJSdXhGSHdxWWp2bGJMbGI4ZkNZaWU3dU1LZ3ZCSUkwT3d2SGVJWkhPX0pQMnRqN1V6QmRCVVZzV0FiLUlXRWZqTk8zZ3E5TGtlZFFxdG56M1dlNmhTbXVLdmpMM2ZYVC0xUWtYTWZmWm5fZWtJSUpmVHllRW5lUHRvNFZSWXBYUHg?oc=5",
-      "fuente": "CNN Chile",
-      "titulo": "¿Por qué la economía chilena vivió un 2026 tan complejo? Expertos apuntan a shocks externos junto a la menor producción minera",
-      "detalle": "Información de actualidad en economía · chile según CNN Chile.",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZG5DVUJUQXBIZkVjTTZaMnpqQ1hsRWRwN0YzQlpJUThxc0hFRWRRZDhrYzdtTjN2enI4TEJHQmFjSG4tWjhUQkc1QURSa21UXzd5R3dwcmRwaVpHMHBsQ1pldVp0dlNOdk00cVc3RWVqWUE0MmViQkJqdUN4QjRBeFotVTFteVFCT25sUDVnQnZwUXgxYTVUbTVkdmpOSlViUzNsT0hOOVNIa2NQbzBwYlc2MHRsSlVtVHQ3MzhveGRWcy1zd3VUU1NOU0RvckZXR3YxZFJR?oc=5",
+      "fuente": "El Mostrador",
+      "titulo": "Chile envejece y su economía podría crecer menos: las nueve medidas que propone la CNEP",
+      "detalle": "Información de actualidad en economía · chile según El Mostrador.",
       "categoria": "Economía · Chile",
       "borderGradient": "from-emerald-400 to-teal-500"
     },
@@ -129,13 +143,13 @@ export const initialBriefData = {
     },
     {
       "id": "news-4",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQcDNaY2RKVnZXaFlMSGZjN3VkN0g1dkx6ckY3QzdQUTZJQW9VUXh1NE14U0FabG85MEM5TVJEY0VPa2NBdHlleC1tQzc4VFZnWWo2WktoMDVFZWpldTNmMHpJdUxhNmJRemI0Mnk0TWJWcU1VclhULUhvRWFyMVkxbUhicFE0akxHLU41TkgxMDRMYlFWdXY0SEgzNlJSS01tVnRncnoyeDh1TXd5bm9aWnZPV2NDOHlJWnY3ODdkdmdDTjR5VExBTkJUbm5NLUUzb1lSWlAyX0VHUUJ4aml0RUp4YUtwR2dhMC00RWdPX2c?oc=5",
-      "fuente": "La Hora",
-      "titulo": "Niña muerta desnutrida en Iquique: quiénes son los padres",
-      "detalle": "Información de actualidad en norte grande según La Hora.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQckY4NTR1aEF2TGVoUS1mb1UxZjBfVHZnMlVuems1MGpnRm4wYk5HRmttUVl2Nnh2QVFSR0pFeWsweWdhX1drVU1wbVAwVVZNbkZwam1fZ3p0OHBQOWViTlJQMjBKS0lqVlR1OFNCRHJfdFAzR0ppY2FmcEhwX2dOXy0zSDU1czI4MmI2ZXp1dEFlTHFZUEJqUjZhUkRYV1ZaY3fSAacBQVVfeXFMT3FzZy0wNjNmaEZaYmYzYkQ3WEVRTkt6WnJyU1ZyUWhJb19sTUlrZlQzTURZRmF2YTVUcThFSFlyM3FhTHRiYmF3cUYwSHlTNFNJVVRSWkhVNGltOGtqaW5FU0gxNlVCeGNkeHhfNi1vSHV4TFFpaktPWEtMTTFCbHJsVGl2OS0zX2wtVlBDcjZaWVdTR0o0RVlPaU9ORDFlbFVqcmoya3M?oc=5",
+      "fuente": "24horas",
+      "titulo": "Pesaba 2,4 kilos: lo que se sabe de la niña que murió por desnutrición en Iquique",
+      "detalle": "Información de actualidad en norte grande según 24horas.",
       "categoria": "Norte Grande",
       "borderGradient": "from-purple-500 to-pink-500"
     }
   ],
-  "creado_en": "2026-12-27T16:30:19.746Z"
+  "creado_en": "2026-12-28T20:16:01.828Z"
 };
