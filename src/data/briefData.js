@@ -1,33 +1,19 @@
 export const initialBriefData = {
-  "fecha": "2026-12-28",
+  "fecha": "2026-12-29",
   "usuario": "Franco",
   "subtitulo": "Brief diario · rehabilita.me",
-  "ciclo": "Día 4 · Segundo libre",
-  "ciclo_detalle": "Consultas 09:00–19:00",
+  "ciclo": "Día 1 · Turno Largo",
+  "ciclo_detalle": "UPC / Hospital 08:00–20:00",
   "versiculo": {
-    "id": "verse-7",
-    "texto": "Y la paz de Dios, que sobrepasa todo entendimiento, guardará vuestros corazones y vuestros pensamientos.",
-    "referencia": "Filipenses 4:7",
-    "reflexion": "Que la calma y la claridad mental gobiernen cada decisión terapéutica de este día, aun en los momentos de mayor urgencia."
+    "id": "verse-1",
+    "texto": "Mira que te mando que te esfuerces y seas valiente; no temas ni desmayes, porque Jehová tu Dios estará contigo en dondequiera que vayas.",
+    "referencia": "Josué 1:9",
+    "reflexion": "En turno largo de UPC: templanza en situaciones de alta complejidad y serenidad para acompañar a cada paciente crítico y su familia."
   },
   "agenda": [
     {
-      "id": "agenda-20261228-1-disponibilidad",
-      "hora": "09:00 – 13:00",
-      "tipo": "disponibilidad",
-      "lugar": "",
-      "titulo": "Cupo disponible"
-    },
-    {
-      "id": "agenda-20261228-2-clinica",
-      "hora": "17:00 – 18:00",
-      "tipo": "clinica",
-      "lugar": "",
-      "titulo": "Atención clínica"
-    },
-    {
-      "id": "agenda-20261228-3-clinica",
-      "hora": "Todo el día",
+      "id": "agenda-20261229-1-clinica",
+      "hora": "08:00 – 20:00",
       "tipo": "clinica",
       "lugar": "",
       "titulo": "Atención clínica"
@@ -35,91 +21,91 @@ export const initialBriefData = {
   ],
   "ideas": [
     {
-      "hook": "¿Espirómetro o respiración profunda? ¿Cuál funciona mejor en la clínica?",
-      "idea": "Slide 1: Título llamativo. Slide 2: El dilema de la expansión pulmonar. Slide 3: Qué dice el estudio de Jones et al. (2026). Slide 4: Ventajas de la tos y respiración profunda. Slide 5: Cuándo elegir el espirómetro. Slide 6: Comenta cuál usas más con tus pacientes. Sígueme para más evidencia en kinesiología respiratoria.",
+      "hook": "¿Sufres de endometriosis y dolor durante las relaciones? La fisioterapia de suelo pélvico tiene la respuesta",
+      "idea": "Carrusel explicativo de 6 slides detallando qué es la dispareunia, cómo afecta la endometriosis y cómo la fisioterapia pélvica reduce el tono muscular y el dolor crónico. CTA: Comenta 'PISO PÉLVICO' para recibir una guía de ejercicios hipopresivos.",
       "formato": "Carrusel 6 slides",
-      "base": "Jones et al., 2026 (PMID: 42960488)",
+      "base": "pmid: 43252367",
       "id": "idea-1"
     },
     {
-      "hook": "Movilizar a un paciente crítico con soporte circulatorio: ¿Mito o realidad?",
-      "idea": "Video corto mostrando simulación de movilización en UCI, explicando cómo prevenir infecciones nosocomiales y complicaciones pulmonares basadas en la nueva evidencia de Dodge et al.",
+      "hook": "¿Te truena la mandíbula y sientes que la anestesia no te hace efecto? Esto dice la ciencia de la ATM",
+      "idea": "Video corto estilo Reel mostrando test clínicos de dolor y explicando cómo el sistema nervioso central procesa el dolor mandibular en pacientes con trastornos de la ATM. CTA: Guarda este video si tienes bruxismo.",
       "formato": "Reel 30 s",
-      "base": "Dodge et al., 2026 (PMID: 42903899)",
+      "base": "pmid: 43017982",
       "id": "idea-2"
     },
     {
-      "hook": "¿Qué hay de nuevo en el manejo del paciente crítico post-cirugía cardíaca?",
-      "idea": "Slide 1: Cirugía cardíaca y UCI. Slide 2: El impacto del bypass cardiopulmonar. Slide 3: Actualización 2027 (Luo et al.). Slide 4: Claves para el destete ventilatorio exitoso. Slide 5: Rol fundamental del kinesiólogo intensivista. Slide 6: Guarda este post y compártelo con colegas de la salud.",
+      "hook": "El rol vital del kinesiólogo respiratorio evitando la intubación tras una cirugía de abdomen",
+      "idea": "Carrusel de 6 slides mostrando el uso de ventilación no invasiva intermitente (VNI) liderada por kinesiólogos en pacientes críticos postquirúrgicos para combatir la hipoxemia. CTA: Comparte esto con colegas de la salud.",
       "formato": "Carrusel 6 slides",
-      "base": "Luo et al., 2027 (PMID: 43216976)",
+      "base": "pmid: 42518491",
       "id": "idea-3"
     },
     {
-      "hook": "¿El dolor de mandíbula empeora con el frío o el calor? Esto dice la ciencia",
-      "idea": "Video dinámico explicando cómo la estimulación térmica y mecánica afecta el nervio trigeminal en pacientes con disfunción temporomandibular (ATM), basado en el estudio de Urata et al. Termina invitando a agendar una evaluación de ATM.",
+      "hook": "¿Cómo manejamos al paciente crítico post-cirugía cardíaca en la UCI?",
+      "idea": "Reel dinámico de 30 segundos explicando los retos del destete ventilatorio y la importancia de la kinesiología respiratoria avanzada tras la circulación extracorpórea. CTA: Sígueme para más evidencia en paciente crítico.",
       "formato": "Reel 30 s",
-      "base": "Urata et al., 2027 (PMID: 43108644)",
+      "base": "pmid: 43216976",
       "id": "idea-4"
     }
   ],
   "papers": [
     {
-      "titulo": "Tos y respiración profunda versus espirometría incentivada en intervenciones de enfermería",
-      "titulo_original": "Coughing and Deep Breathing vs. Incentive Spirometry Nursing Interventions: A Retrospective Analysis",
-      "resumen": "Este análisis retrospectivo compara la eficacia clínica de la tos y la respiración profunda frente a la espirometría incentivada en pacientes hospitalizados. Los resultados ayudan a optimizar las pautas de expansión pulmonar en la práctica kinésica diaria.",
-      "objetivo": "Comparar la efectividad de las intervenciones de tos y respiración profunda versus espirometría incentivada.",
-      "metodologia": "Análisis retrospectivo de registros clínicos de enfermería en pacientes adultos hospitalizados que requirieron expansión pulmonar.",
-      "hallazgos": "Se identificaron diferencias clínicamente relevantes en la adherencia y efectividad de ambas técnicas para la prevención de complicaciones pulmonares.",
-      "aplicacion": "Integra la tos dirigida y la respiración profunda como alternativas altamente costo-efectivas cuando el paciente no tolera el espirómetro incentivado.",
-      "revista": "Am J Nurs",
-      "doi": "https://doi.org/10.1097/AJN.0000000000000418",
+      "titulo": "Eficacia de la fisioterapia de piso pélvico en la dispareunia por endometriosis",
+      "titulo_original": "Efficacy of pelvic floor physiotherapy and instrumental physical therapy on dyspareunia in women with endometriosis: systematic review and meta-analysis",
+      "resumen": "Esta revisión sistemática y metaanálisis evalúa el impacto de la fisioterapia en mujeres que sufren dolor durante las relaciones sexuales debido a la endometriosis. Los resultados demuestran una reducción significativa del dolor tras la intervención kinésica.",
+      "objetivo": "Evaluar la eficacia de la fisioterapia de suelo pélvico y terapia física instrumental sobre la dispareunia en mujeres con endometriosis.",
+      "metodologia": "Revisión sistemática y metaanálisis de literatura científica previa sobre intervenciones en suelo pélvico.",
+      "hallazgos": "La fisioterapia de suelo pélvico disminuye de manera efectiva el dolor y mejora la función en pacientes con endometriosis.",
+      "aplicacion": "Considerar el abordaje del suelo pélvico en pacientes con dolor pélvico crónico asociado a endometriosis en nuestra práctica clínica.",
+      "revista": "Disabil Rehabil",
+      "doi": "https://doi.org/10.1080/09638288.2026.2781377",
       "id": "paper-1"
     },
     {
-      "titulo": "Limitando el daño colateral: infecciones nosocomiales en soporte circulatorio mecánico temporal",
-      "titulo_original": "Limiting collateral damage: Nosocomial infections in patients with temporary mechanical circulatory support",
-      "resumen": "Revisión enfocada en el manejo crítico de pacientes con soporte circulatorio temporal y su alta vulnerabilidad a infecciones nosocomiales. El rol del kinesiólogo intensivista es clave para movilizar al paciente de forma segura sin comprometer los dispositivos.",
-      "objetivo": "Analizar la incidencia y estrategias de prevención de infecciones nosocomiales en pacientes críticos con soporte circulatorio mecánico temporal.",
-      "metodologia": "Estudio de cohorte y revisión de registros clínicos en pacientes adultos bajo soporte circulatorio mecánico en unidades críticas.",
-      "hallazgos": "El manejo multidisciplinario temprano reduce significativamente las complicaciones infecciosas asociadas a estancias prolongadas en UCI.",
-      "aplicacion": "Extrema las medidas de bioseguridad y promueve la movilización precoz en pacientes críticos con dispositivos de asistencia circulatoria para prevenir neumonías asociadas a ventilación.",
-      "revista": "JHLT Open",
-      "doi": "https://doi.org/10.1016/j.jhlto.2026.100696",
+      "titulo": "Modulación condicionada del dolor y eficacia de la anestesia en trastornos temporomandibulares",
+      "titulo_original": "Conditioned pain modulation is associated with anesthesia efficacy in patients with temporomandibular disorder",
+      "resumen": "Este estudio investiga cómo la capacidad de modulación del dolor se relaciona con la respuesta a la anestesia en pacientes con disfunción temporomandibular (ATM). Los hallazgos sugieren que el perfil de procesamiento central del dolor afecta los tratamientos clínicos.",
+      "objetivo": "Determinar la asociación entre la modulación condicionada del dolor y la eficacia de la anestesia en pacientes con trastornos temporomandibular.",
+      "metodologia": "Estudio clínico observacional en pacientes diagnosticados con disfunción temporomandibular (ATM).",
+      "hallazgos": "Existe una correlación directa entre los mecanismos endógenos de control del dolor y el éxito anestésico en la ATM.",
+      "aplicacion": "Evaluar el perfil de sensibilización central en pacientes con dolor de ATM severo antes de planificar intervenciones kinésicas invasivas.",
+      "revista": "Braz Oral Res",
+      "doi": "https://doi.org/10.1590/1807-3107bor-2026.vol40.092",
       "id": "paper-2"
     },
     {
-      "titulo": "Actualización en el manejo en UCI de pacientes de cirugía cardíaca con bypass cardiopulmonar",
-      "titulo_original": "Update in the ICU management of cardiac surgery patients undergoing cardio-pulmonary bypass-related procedures",
-      "resumen": "Esta actualización detalla los protocolos críticos avanzados para pacientes post-cirugía cardíaca con circulación extracorpórea. Destaca la importancia de la estabilización hemodinámica y respiratoria precoz en el paciente crítico.",
-      "objetivo": "Actualizar las recomendaciones basadas en evidencia para el manejo integral en UCI del paciente post-cirugía cardíaca con bypass cardiopulmonar.",
-      "metodologia": "Revisión narrativa y puesta al día de guías clínicas en la gestión de pacientes críticos derivados de cirugía cardíaca.",
-      "hallazgos": "Se enfatiza que la sincronización entre el soporte ventilatorio, el destete precoz y la fisioterapia respiratoria disminuyen la morbimortalidad.",
-      "aplicacion": "Aplica protocolos de extubación temprana y movilización progresiva en tu unidad de cuidados intensivos cardiovasculares.",
-      "revista": "Curr Opin Crit Care",
-      "doi": "https://doi.org/10.1097/MCC.0000000000001458",
+      "titulo": "Ventilación no invasiva intermitente guiada por fisioterapia tras cirugía abdominal",
+      "titulo_original": "Physiotherapist-led intermittent noninvasive ventilation for hypoxaemia following abdominal surgery in a quaternary Australian hospital: a randomised pilot feasibility trial",
+      "resumen": "Este ensayo piloto evaluó la aplicación de ventilación no invasiva intermitente liderada por fisioterapeutas en pacientes con hipoxemia postquirúrgica abdominal. Los resultados apoyan la viabilidad y seguridad de este rol avanzado en pacientes críticos y postoperados.",
+      "objetivo": "Evaluar la factibilidad y eficacia de la ventilación no invasiva intermitente guiada por fisioterapia para tratar la hipoxemia tras cirugía abdominal.",
+      "metodologia": "Ensayo clínico controlado aleatorizado de tipo piloto realizado en un hospital de alta complejidad en Australia.",
+      "hallazgos": "La implementación de soporte ventilatorio no invasivo por parte de kinesiólogos es factible y mejora la oxigenación postquirúrgica.",
+      "aplicacion": "Incorporar protocolos de ventilación no invasiva intermitente en el manejo kinésico respiratorio del paciente post-abdominal en UCI.",
+      "revista": "BJA Open",
+      "doi": "https://doi.org/10.1016/j.bjao.2026.100571",
       "id": "paper-3"
     },
     {
-      "titulo": "Efectos de la estimulación térmica y mecánica combinada en la sensibilidad al dolor en mucosa oral y piel facial",
-      "titulo_original": "Effects of Combined Thermal-Mechanical Stimulation on Pain Sensitivity and Temporal Summation in Oral Mucosa and Facial Skin of Young Adult Participants",
-      "resumen": "Investigación que evalúa cómo responde el sistema trigeminal a estímulos térmicos y mecánicos combinados en jóvenes sanos. Sus hallazgos aportan bases fisiopatológicas fundamentales para el abordaje kinésico de la disfunción temporomandibular (ATM) y el dolor orofacial.",
-      "objetivo": "Determinar el impacto de la estimulación combinada térmico-mecánica sobre la sensibilidad al dolor y la sumación temporal en la región trigeminal.",
-      "metodologia": "Estudio experimental controlado con participantes adultos jóvenes sanos sometidos a pruebas cuantitativas de sensibilidad sensorial y dolorosa.",
-      "hallazgos": "La estimulación combinada altera significativamente los mecanismos de procesamiento nociceptivo en la mucosa oral y la piel facial.",
-      "aplicacion": "Considera la modulación sensorial térmica y mecánica en tus protocolos de fisioterapia para pacientes con dolor crónico de ATM.",
-      "revista": "Eur J Pain",
-      "doi": "https://doi.org/10.1002/ejp.70471",
+      "titulo": "Actualización en el manejo en UCI de pacientes de cirugía cardíaca con circulación extracorpórea",
+      "titulo_original": "Update in the ICU management of cardiac surgery patients undergoing cardio-pulmonary bypass-related procedures",
+      "resumen": "Esta revisión analiza las estrategias actuales en la unidad de cuidados intensivos para pacientes sometidos a cirugía cardíaca con bomba de circulación extracorpórea. Se enfatiza el manejo respiratorio y hemodinámico integral en el postoperatorio inmediato.",
+      "objetivo": "Actualizar las directrices y enfoques de manejo crítico en UCI para pacientes post-cirugía cardíaca.",
+      "metodologia": "Revisión narrativa y de actualización clínica basada en la evidencia reciente en medicina intensiva.",
+      "hallazgos": "El manejo multidisciplinario y la monitorización avanzada reducen las complicaciones pulmonares y sistémicas post-circulación extracorpórea.",
+      "aplicacion": "Actualizar los protocolos de movilización temprana y desvinculación de la ventilación mecánica en pacientes críticos cardiovasculares.",
+      "revista": "Curr Opin Crit Care",
+      "doi": "https://doi.org/10.1097/MCC.0000000000001458",
       "id": "paper-4"
     }
   ],
   "noticias": [
     {
       "id": "news-1",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOZG5DVUJUQXBIZkVjTTZaMnpqQ1hsRWRwN0YzQlpJUThxc0hFRWRRZDhrYzdtTjN2enI4TEJHQmFjSG4tWjhUQkc1QURSa21UXzd5R3dwcmRwaVpHMHBsQ1pldVp0dlNOdk00cVc3RWVqWUE0MmViQkJqdUN4QjRBeFotVTFteVFCT25sUDVnQnZwUXgxYTVUbTVkdmpOSlViUzNsT0hOOVNIa2NQbzBwYlc2MHRsSlVtVHQ3MzhveGRWcy1zd3VUU1NOU0RvckZXR3YxZFJR?oc=5",
-      "fuente": "El Mostrador",
-      "titulo": "Chile envejece y su economía podría crecer menos: las nueve medidas que propone la CNEP",
-      "detalle": "Información de actualidad en economía · chile según El Mostrador.",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOejF2a3Z2MnhIYk5HZkhMWjNTOWJPZV9YN1Fyc1JIbU00aXQ3Q09EbHZ5ZUc1ejZjT08zVl9SaXo2Z1U0U0g4cFRacFBjWFpqY1BrX01HU2R1MEZtbVlJMXZYQ05rbTJubGx0YUV1Zy0zWnBibFBNakVENk5xYjNNUFozRkpRNDBGY3hscnUwRi1ESC1NRE1ocl9fNzFiLThSU1pCa1ZVS0x3QmNWZDdlX3poX21WV0RTb1pvUDgzZ2ItVEpja1VpMVhFNVNOYUNnejJLbXNkRko?oc=5",
+      "fuente": "CNN Chile",
+      "titulo": "Economía de los creadores gana terreno en Chile: L’Oréal Groupe y Mercado Libre lanzan Rally de Afiliados",
+      "detalle": "Información de actualidad en economía · chile según CNN Chile.",
       "categoria": "Economía · Chile",
       "borderGradient": "from-emerald-400 to-teal-500"
     },
@@ -143,13 +129,13 @@ export const initialBriefData = {
     },
     {
       "id": "news-4",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQckY4NTR1aEF2TGVoUS1mb1UxZjBfVHZnMlVuems1MGpnRm4wYk5HRmttUVl2Nnh2QVFSR0pFeWsweWdhX1drVU1wbVAwVVZNbkZwam1fZ3p0OHBQOWViTlJQMjBKS0lqVlR1OFNCRHJfdFAzR0ppY2FmcEhwX2dOXy0zSDU1czI4MmI2ZXp1dEFlTHFZUEJqUjZhUkRYV1ZaY3fSAacBQVVfeXFMT3FzZy0wNjNmaEZaYmYzYkQ3WEVRTkt6WnJyU1ZyUWhJb19sTUlrZlQzTURZRmF2YTVUcThFSFlyM3FhTHRiYmF3cUYwSHlTNFNJVVRSWkhVNGltOGtqaW5FU0gxNlVCeGNkeHhfNi1vSHV4TFFpaktPWEtMTTFCbHJsVGl2OS0zX2wtVlBDcjZaWVdTR0o0RVlPaU9ORDFlbFVqcmoya3M?oc=5",
-      "fuente": "24horas",
-      "titulo": "Pesaba 2,4 kilos: lo que se sabe de la niña que murió por desnutrición en Iquique",
-      "detalle": "Información de actualidad en norte grande según 24horas.",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVXkxSDdBbmFqd2xMQ3JzbWN2dkZlMG4yaGY4TDZOSTFqc01ZeVVmaFlWektTaXZuYlBPNjNjR18yNEExbXBIdDdoMVpNOXI3ZS1KbkE3TnhBOTFrOTdKTEZrOWx2UEpRc2tpMHhjME5CQzhEcy15M2dkdjQwQWlPSEEwNnUyRnFkRUF6aks5eHl1LUNSbXBvcTZvTFItWDVIT0psVTlUSkhHVGFBZkM0WWUxVE9RR0xGMzd1ZTJLc2hCSEhW?oc=5",
+      "fuente": "portal.inacap.cl",
+      "titulo": "Estudiantes de INACAP Iquique transforman vehículo a combustión en uno 100% eléctrico",
+      "detalle": "Información de actualidad en norte grande según portal.inacap.cl.",
       "categoria": "Norte Grande",
       "borderGradient": "from-purple-500 to-pink-500"
     }
   ],
-  "creado_en": "2026-12-28T20:16:01.828Z"
+  "creado_en": "2026-12-29T17:29:20.499Z"
 };
